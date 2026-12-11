@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رادار المستقبل الصحي 2041 — مؤسسة الإمارات للخدمات الصحية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0F1E2E; --navy:#1D3349; --blue:#315378; --blue2:#526288;
+  --green:#78AC89; --green-d:#3E7257; --mint:#B7DCC4;
+  --ink:#263041; --muted:#6F7888; --line:#DCE2E9; --paper:#F5F7F9; --tint:#EDF5F0; --btint:#E9EFF5;
+  --max:1180px;
+  --font:"Loew Next Arabic","IBM Plex Sans Arabic","Tajawal",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:600}
+p{margin:0}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(15,30,46,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;height:70px;gap:clamp(10px,1.4vw,20px);max-width:1520px}
+.brand{display:flex;align-items:center;text-decoration:none;justify-self:start;color:#fff}
+.brand .lg{height:clamp(20px,1.6vw,26px);width:auto;display:block}
+.tabs-nav{display:flex;justify-content:center;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.tabs-nav::-webkit-scrollbar{display:none}
+.tabs-nav a{text-decoration:none;font-size:clamp(12.5px,1.05vw,14px);font-weight:500;padding:9px clamp(8px,1.1vw,16px);border-radius:10px;color:rgba(255,255,255,.78);white-space:nowrap;position:relative;transition:color .2s,background .2s;flex:0 0 auto}
+.tabs-nav a:hover{background:rgba(255,255,255,.07);color:#fff}
+.tabs-nav a.on{color:#fff;font-weight:600}
+.tabs-nav a.on:after{content:"";position:absolute;bottom:2px;inset-inline:clamp(8px,1.1vw,16px);height:2px;border-radius:2px;background:var(--green)}
+.tools{display:flex;align-items:center;gap:clamp(8px,1vw,12px);justify-self:end}
+.lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:3px;gap:2px}
+.lang button{border:0;background:transparent;color:rgba(255,255,255,.75);font-size:12.5px;padding:5px 12px;border-radius:999px;font-weight:600}
+.lang button.on{background:var(--green);color:var(--deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border-radius:999px;padding:11px 20px;font-weight:600;font-size:14px;text-decoration:none;border:1.5px solid transparent;transition:transform .15s ease,background .2s ease,border-color .2s ease;cursor:pointer}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:var(--green);color:var(--deep)}
+.btn.p:hover{background:var(--mint)}
+.btn.o{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn.o:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.dark:hover{background:var(--blue)}
+.btn.ghost{border-color:var(--line);color:var(--navy);background:#fff}
+.btn.ghost:hover{border-color:var(--navy)}
+.btn svg{width:16px;height:16px;flex:none}
+.nav .btn{padding:8px clamp(9px,1vw,15px);font-size:clamp(11.5px,0.92vw,13px)}
+.burger{display:none;background:none;border:0;color:#fff;padding:6px}
+.burger svg{width:24px;height:24px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 700px at 70% 40%,#274866 0%,var(--navy) 40%,var(--deep) 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(183,220,196,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(183,220,196,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 60% 50%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 60% 50%,#000 30%,transparent 75%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:calc(100vh - 70px);padding-top:56px;padding-bottom:56px}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:var(--mint);margin-bottom:22px}
+.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(120,172,137,.7)}100%{box-shadow:0 0 0 12px rgba(120,172,137,0)}}
+.hero h1{font-size:clamp(34px,4.6vw,56px);line-height:1.2;font-weight:700;letter-spacing:-.01em;max-width:14ch}
+.hero .lead{font-size:17px;color:rgba(255,255,255,.82);margin:22px 0 30px;max-width:56ch;line-height:1.85}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.stats div b{display:block;font-size:26px;font-weight:700;line-height:1.1;color:var(--mint)}
+.stats div span{font-size:12.5px;color:rgba(255,255,255,.7)}
+.homecards{padding:72px 0}
+.homecards .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.hc{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:26px 24px;background:#fff;transition:border-color .2s,transform .2s}
+.hc:hover{border-color:var(--green);transform:translateY(-2px)}
+.hc .n{font-size:12.5px;color:var(--green-d);font-weight:600;margin-bottom:8px}
+.hc h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+.hc p{font-size:13.5px;color:var(--muted);line-height:1.65}
+
+/* ---------- radar ---------- */
+.radarbox{position:relative;aspect-ratio:1;max-width:560px;margin-inline:auto;width:100%}
+.radar{width:100%;height:100%;display:block;overflow:visible}
+.radar text{font-family:var(--font)}
+.sweep{transform-origin:300px 300px;animation:sweep 8s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.blip{cursor:pointer}
+.blip .core{transition:r .2s ease}
+.blip .halo{animation:halo 8s ease-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes halo{0%{opacity:.85;transform:scale(1)}18%{opacity:0;transform:scale(3.2)}100%{opacity:0;transform:scale(3.2)}}
+.blip:hover .core,.blip.on .core{r:8.5}
+.blip .lbl{font-size:11px;fill:#fff;opacity:0;transition:opacity .2s;pointer-events:none;font-weight:600}
+.blip:hover .lbl,.blip.on .lbl{opacity:1}
+.ringtag rect{fill:#0F1E2E;stroke:rgba(183,220,196,.45);stroke-width:1;opacity:.92}
+.ringtag text{font-size:11.5px;font-weight:600;fill:#B7DCC4;letter-spacing:.03em}
+.seclbl{font-size:14px;fill:#DDE9E1;font-weight:600;letter-spacing:.04em}
+.legend{display:flex;gap:18px;justify-content:center;margin-top:14px;font-size:12px;color:rgba(255,255,255,.75);flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.hint{text-align:center;font-size:12.5px;color:var(--mint);margin-top:6px;opacity:.9}
+@media (prefers-reduced-motion:reduce){.sweep,.blip .halo,.hero .eyebrow i,.fade{animation:none}.blip .halo{opacity:.35}}
+
+/* ---------- page shell ---------- */
+.pagehead{background:var(--deep);color:#fff;padding:56px 0 48px;position:relative;overflow:hidden}
+.pagehead:before{content:"";position:absolute;inset-inline-end:-120px;top:-160px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(120,172,137,.25);pointer-events:none}
+.pagehead:after{content:"";position:absolute;inset-inline-end:-40px;top:-80px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(120,172,137,.18);pointer-events:none}
+.pagehead .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px;align-items:end}
+.pagehead .k{font-size:13px;color:var(--mint);margin-bottom:10px}
+.pagehead h1{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.pagehead p{font-size:16px;color:rgba(255,255,255,.75);line-height:1.8}
+section{padding:72px 0}
+section.alt{background:var(--paper)}
+section.dark{background:var(--deep);color:#fff}
+.sub{font-size:22px;color:var(--navy);margin-bottom:22px;padding-top:16px;position:relative}
+.sub:before{content:"";position:absolute;top:0;inset-inline-start:0;width:40px;height:4px;border-radius:2px;background:var(--green)}
+.dark .sub{color:#fff}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:28px 0 56px}
+.pager a{text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:14px 18px;min-width:220px;transition:border-color .2s;justify-self:start;grid-column:1}
+.pager a:hover{border-color:var(--green)}
+.pager a small{display:block;font-size:12px;color:var(--muted)}
+.pager a b{font-size:15px;color:var(--navy)}
+.pager a.next{text-align:end;justify-self:end;grid-column:2}
+
+/* cascade */
+.cascade{display:grid;gap:10px}
+.tier{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:18px 24px;border-radius:12px;color:#fff;cursor:pointer;border:0;text-align:start;transition:filter .2s}
+.tier:hover{filter:brightness(1.08)}
+.tier:nth-child(1){background:var(--deep);width:100%}
+.tier:nth-child(2){background:var(--navy);width:92%}
+.tier:nth-child(3){background:var(--blue);width:84%}
+.tier:nth-child(4){background:var(--green-d);width:76%}
+.tier .yr{font-size:22px;font-weight:700;letter-spacing:.02em;min-width:64px}
+.tier h3{font-size:17px}
+.tier p{font-size:13.5px;color:rgba(255,255,255,.78);margin-top:4px;max-height:0;overflow:hidden;transition:max-height .35s ease}
+.tier.open p{max-height:140px}
+.chev{width:22px;height:22px;transition:transform .3s;flex:none}
+.tier.open .chev{transform:rotate(180deg)}
+.natgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.nat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.nat h4{font-size:15px;color:var(--navy);margin-bottom:6px}
+.nat p{font-size:13.5px;color:var(--muted);line-height:1.7}
+
+/* drivers */
+.drivers{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.drv{border-bottom:1px solid var(--line)}
+.drv button{width:100%;background:none;border:0;display:flex;gap:16px;align-items:center;padding:18px 0;text-align:start;color:var(--ink)}
+.drv .n{width:38px;height:38px;border-radius:50%;background:var(--tint);color:var(--green-d);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;font-size:14px}
+.drv h3{font-size:16px;flex:1}
+.drv .chev{width:20px;height:20px;color:var(--muted)}
+.drv.open .chev{transform:rotate(180deg)}
+.drv .body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.drv.open .body{max-height:280px}
+.drv .body div{padding:0 54px 20px;display:grid;gap:10px}
+.drv .body p{font-size:14px;color:var(--muted);line-height:1.7}
+.drv .body p b{color:var(--green-d);font-weight:600}
+.impact{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.imp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 18px;border-top:3px solid var(--green)}
+.imp h4{font-size:14.5px;color:var(--navy);min-height:44px;margin-bottom:8px}
+.imp p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:11.5px;background:var(--paper);border:1px solid var(--line);color:var(--green-d);border-radius:999px;padding:3px 10px;font-weight:500}
+
+/* scenarios */
+.scen{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+.matrix{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto 1fr auto;gap:10px 12px;align-items:center;justify-items:center}
+.matrix .ax{font-size:12px;color:var(--mint);text-align:center;line-height:1.4;max-width:96px}
+.matrix .ax b{display:block;font-weight:600;font-size:13px;color:#fff}
+.matrix .ax.top{grid-column:2;grid-row:1}
+.matrix .ax.bottom{grid-column:2;grid-row:3}
+.matrix .ax.left{grid-column:1;grid-row:2}
+.matrix .ax.right{grid-column:3;grid-row:2}
+.quad{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.q{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);border-radius:12px;padding:20px 22px;color:#fff;text-align:start;cursor:pointer;display:flex;flex-direction:row;align-items:center;gap:14px;transition:background .25s,border-color .25s;min-height:96px}
+.q.hotq{border-color:rgba(242,197,124,.55);background:rgba(242,197,124,.08)}
+.q.hotq h3{color:#F6D9A2}
+.q.hotq:hover{background:rgba(242,197,124,.16)}
+.q.hotq.on{background:rgba(242,197,124,.2);border-color:#F2C57C}
+.hotdot{width:12px;height:12px;border-radius:3px;background:rgba(242,197,124,.25);border:1.5px solid #F2C57C;display:inline-block}
+.sgrid ul.neg li:before{background:#F19A8E}
+.spanel.qhead{min-height:0;padding:26px 30px;display:flex;flex-direction:column;justify-content:center}
+.qtbl{border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;margin-top:26px;background:rgba(255,255,255,.03)}
+.qhd,.qrow{display:grid;grid-template-columns:190px 1fr 1fr}
+.qhd{background:rgba(255,255,255,.1)}
+.qhd div{padding:14px 20px;font-weight:600;font-size:14px;color:#fff}
+.qhd div+div,.qrow .qc{border-inline-start:1px solid rgba(255,255,255,.1)}
+.qrow{border-top:1px solid rgba(255,255,255,.1)}
+.qdim{background:rgba(255,255,255,.06);font-weight:600;font-size:14px;color:var(--mint);display:flex;align-items:center;padding:16px 20px;line-height:1.5}
+.qc{padding:16px 20px}
+.qc ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.qc li{font-size:13.5px;color:rgba(255,255,255,.85);padding-inline-start:16px;position:relative;line-height:1.65}
+.qc li:before{content:"";position:absolute;inset-inline-start:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.qc ul.neg li:before{background:#F19A8E}
+.qnone{color:rgba(255,255,255,.35)}
+.q:hover{background:rgba(120,172,137,.12)}
+.q.on{background:rgba(120,172,137,.2);border-color:var(--green)}
+.q .k{font-size:11.5px;color:var(--mint);font-weight:500}
+.q h3{font-size:18px;line-height:1.3;margin:8px 0 0}
+.q .sig{display:flex;gap:5px;flex-wrap:wrap;margin-top:14px}
+.q .sig i{font-style:normal;font-size:10.5px;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.8);font-weight:500}
+.axnames{margin-top:18px;font-size:12px;color:rgba(255,255,255,.6);display:grid;gap:4px}
+.axnames b{color:var(--mint);font-weight:500}
+.spanel{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:32px;min-height:520px}
+.spanel .k{font-size:12.5px;color:var(--mint)}
+.spanel h3{font-size:30px;font-weight:700;margin:6px 0 16px;line-height:1.25}
+.spanel .story{font-size:15.5px;color:rgba(255,255,255,.85);line-height:1.85;max-width:64ch}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.spanel h4{font-size:13px;color:var(--mint);margin-bottom:8px;font-weight:500}
+.sgrid ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.sgrid li{font-size:13.5px;color:rgba(255,255,255,.85);padding-inline-start:16px;position:relative;line-height:1.6}
+.sgrid li:before{content:"";position:absolute;inset-inline-start:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.proj{display:flex;flex-wrap:wrap;gap:8px}
+.proj button{background:rgba(120,172,137,.15);border:1px solid rgba(120,172,137,.4);color:#fff;border-radius:10px;padding:8px 12px;font-size:12.5px;text-align:start;line-height:1.4}
+.proj button b{display:block;color:var(--mint);font-size:11px;font-weight:600}
+.proj button:hover{background:rgba(120,172,137,.3)}
+.proj button.sg{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2)}
+.robust{margin-top:40px;padding:26px 30px;border-radius:14px;background:rgba(255,255,255,.04);border:1px dashed rgba(120,172,137,.45)}
+.robust h4{font-size:15px;color:var(--mint);margin-bottom:12px}
+.robust ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.robust li{font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.6}
+.robust li b{display:block;color:#fff;font-weight:600;margin-bottom:2px}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* drivers matrix */
+.pmx{display:grid;grid-template-columns:auto auto 1fr;grid-template-rows:1fr auto auto auto;gap:8px 10px;align-items:stretch}
+.pmx .ylab{grid-column:1;grid-row:1;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--mint);font-weight:600}
+[dir=ltr] .pmx .ylab{transform:none}
+.pmx .yticks{grid-column:2;grid-row:1;display:grid;grid-template-rows:repeat(3,1fr);align-items:center;font-size:12px;color:rgba(255,255,255,.75)}
+.pmx .yticks span{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+[dir=ltr] .pmx .yticks span{transform:none}
+.pmx .plot{grid-column:3;grid-row:1;position:relative;aspect-ratio:1.45;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:linear-gradient(160deg,rgba(120,172,137,.10),rgba(255,255,255,.03) 45%)}
+.pmx .gl{position:absolute;background:rgba(255,255,255,.14)}
+.pmx .gl.v{top:0;bottom:0;width:1px}
+.pmx .gl.h{inset-inline:0;height:1px}
+.pmx .xticks{grid-column:3;grid-row:2;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:12px;color:rgba(255,255,255,.75)}
+.pmx .xlab{grid-column:3;grid-row:3;text-align:center;font-size:13px;color:var(--mint);font-weight:600}
+.dstar{position:absolute;transform:translate(var(--tx),-50%);background:none;border:0;color:#fff;display:flex;align-items:center;gap:7px;padding:4px 6px;border-radius:8px;transition:background .2s}
+[dir=rtl] .dstar{--tx:-10px}[dir=ltr] .dstar{--tx:10px}
+.dstar svg{width:19px;height:19px;fill:#B9C6D4;stroke:#0F1E2E;stroke-width:1.2;flex:none;transition:transform .2s}
+.dstar b{font-size:12.5px;font-weight:600;white-space:nowrap;text-shadow:0 1px 4px rgba(15,30,46,.8);color:rgba(255,255,255,.88)}
+.dstar.hot svg{width:23px;height:23px;fill:#F2C57C;filter:drop-shadow(0 0 8px rgba(242,197,124,.55))}
+.dstar.hot b{color:#F6D9A2;font-size:13.5px}
+.dstar:hover svg,.dstar.on svg{transform:scale(1.25)}
+.dstar.on{background:rgba(120,172,137,.18)}
+.mleg{grid-column:3;grid-row:4;display:flex;align-items:center;gap:8px;justify-content:center;font-size:12px;color:rgba(255,255,255,.75);margin-top:2px}
+.mleg svg{width:16px;height:16px;fill:#F2C57C;filter:drop-shadow(0 0 5px rgba(242,197,124,.5))}
+.msrc{margin-top:14px;font-size:11.5px;color:rgba(255,255,255,.55)}
+/* number-line axes for the scenario quad */
+.qmx{display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;gap:10px 12px}
+.qmx .quad{grid-column:2;grid-row:1}
+.axline{position:relative;color:rgba(255,255,255,.8);font-size:11.5px}
+.axline b{font-size:13px;color:var(--mint);font-weight:600}
+.axline i{position:absolute;background:rgba(255,255,255,.45)}
+.axline.y{grid-column:1;grid-row:1;width:64px}
+.axline.y i{top:10px;bottom:2px;inset-inline-start:32px;width:2px;border-radius:1px}
+.axline.y i:before{content:"";position:absolute;top:-9px;inset-inline-start:-4px;border:5px solid transparent;border-bottom:9px solid rgba(255,255,255,.6)}
+.axline.y .hi{position:absolute;top:8px;inset-inline-start:42px}
+.axline.y .lo{position:absolute;bottom:0;inset-inline-start:42px}
+.axline.y b{position:absolute;writing-mode:vertical-rl;white-space:nowrap;top:50%;transform:translateY(-50%)}
+[dir=ltr] .axline.y b{left:4px}
+[dir=rtl] .axline.y b{right:4px;transform:translateY(-50%) rotate(180deg)}
+.axline.x{grid-column:2;grid-row:2;height:40px}
+.axline.x i{inset-inline-start:2px;inset-inline-end:10px;top:8px;height:2px;border-radius:1px}
+.axline.x i:before{content:"";position:absolute;inset-inline-end:-9px;top:-4px;border:5px solid transparent;border-inline-start:9px solid rgba(255,255,255,.6)}
+.axline.x .lo{position:absolute;top:16px;inset-inline-start:2px}
+.axline.x .hi{position:absolute;top:16px;inset-inline-end:14px}
+.axline.x b{position:absolute;top:16px;inset-inline-start:50%;transform:translateX(50%)}
+[dir=ltr] .axline.x b{transform:translateX(-50%)}
+.ich{width:44px;height:44px;border-radius:11px;background:rgba(120,172,137,.15);color:var(--mint);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ich svg{width:22px;height:22px}
+.ich.gold{background:rgba(242,197,124,.15);color:#F6D9A2}
+.ich.sm{width:36px;height:36px;border-radius:9px}
+.ich.sm svg{width:18px;height:18px}
+.dph{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.dph h3{margin:0}
+.dph .k{margin-bottom:4px}
+.dph.light{margin-bottom:14px}
+
+.axi{display:inline-flex;width:17px;height:17px;vertical-align:-3px;margin-inline-end:7px;flex:none}
+.axi svg{width:100%;height:100%}
+.tbl .ax{display:flex;align-items:center}
+.dimi{display:inline-flex;width:19px;height:19px;margin-inline-end:10px;flex:none;color:var(--mint)}
+.dimi svg{width:100%;height:100%}
+.tbl .id small svg{width:11px;height:11px;vertical-align:-2px;margin-inline-end:4px}
+.tabs button .n svg{width:14px;height:14px}
+.filters button{display:inline-flex;align-items:center}
+.filters button .axi{width:15px;height:15px}
+.filters button.on .axi{color:#fff!important}
+.ti{display:inline-flex;width:13px;height:13px;flex:none;color:var(--green-d)}
+.ti svg{width:100%;height:100%}
+.ti.lg{width:16px;height:16px;color:var(--mint)}
+.legend em{display:inline-flex;width:15px;height:15px;font-style:normal}
+.legend em svg{width:100%;height:100%}
+/* aspirations */
+.statement{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:18px;padding:40px 44px;position:relative;overflow:hidden;margin-bottom:40px}
+.statement p{font-size:clamp(18px,2vw,23px);line-height:1.75;font-weight:600;max-width:40ch;position:relative}
+.statement .wm{position:absolute;inset-inline-end:24px;bottom:-34px;font-size:150px;font-weight:700;color:rgba(255,255,255,.06);line-height:1;letter-spacing:-.04em}
+.focus{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.fc{border:1px solid var(--line);border-radius:12px;padding:20px 18px;background:#fff;transition:border-color .2s}
+.fc:hover{border-color:var(--green)}
+.fc .ic{width:40px;height:40px;border-radius:10px;background:var(--tint);color:var(--green-d);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.fc .ic svg{width:20px;height:20px}
+.fc h4{font-size:14.5px;color:var(--navy);margin-bottom:6px}
+.fc p{font-size:12.5px;color:var(--muted);line-height:1.65}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:14px 16px;font-size:14.5px;font-weight:500;color:var(--muted);white-space:nowrap;margin-bottom:-1px;display:flex;align-items:center;gap:10px}
+.tabs button .n{width:28px;height:28px;border-radius:8px;background:var(--paper);display:inline-flex;align-items:center;justify-content:center;color:var(--blue)}
+.tabs button.on{color:var(--navy);border-color:var(--green);font-weight:600}
+.tabs button.on .n{background:var(--navy);color:#fff}
+.axis{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;padding:40px 0 0}
+.axis h3{font-size:26px;color:var(--navy);margin-bottom:14px}
+.axis .txt{font-size:15px;color:var(--muted);line-height:1.85}
+.pri{display:grid;gap:10px}
+.pri div{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:16px 18px;background:var(--paper);border-radius:10px;border-inline-start:3px solid var(--green)}
+.pri b{width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700;margin-top:2px}
+.pri h4{font-size:14.5px;color:var(--navy);margin-bottom:3px}
+.pri p{font-size:13px;color:var(--muted);line-height:1.6}
+
+/* register table */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px;color:var(--ink)}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tbl{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.tbl .hd,.tbl .row{display:grid;grid-template-columns:120px 1.1fr 1.5fr 170px;gap:18px;align-items:center;padding:16px 22px}
+.tbl .hd{background:var(--navy);color:#fff;font-size:13px;font-weight:600}
+.tbl .row{border-top:1px solid var(--line);cursor:pointer;transition:background .15s;background:none;border-inline:0;border-bottom:0;width:100%;text-align:start;font:inherit;color:var(--ink)}
+.tbl .row:hover{background:var(--paper)}
+.tbl .id{font-weight:700;color:var(--green-d);letter-spacing:.03em;font-size:13px}
+.tbl .id small{display:block;font-weight:500;color:var(--muted);font-size:11px;letter-spacing:0}
+.tbl .id small.cyc{margin-top:3px;background:var(--btint);color:var(--blue);border-radius:5px;padding:1px 6px;display:inline-block;font-weight:600;font-size:10.5px;letter-spacing:.02em}
+.tbl .sg{font-size:14.5px;line-height:1.45}
+.tbl .pj{font-size:13.5px;font-weight:600;color:var(--navy);line-height:1.45}
+.tbl .pj small{display:inline-block;background:var(--tint);color:var(--green-d);border-radius:6px;padding:1px 7px;font-size:11.5px;margin-inline-end:8px;font-weight:700}
+.tbl .pj small.pr{background:var(--btint);color:var(--blue)}
+.tbl .ds{font-size:13px;color:var(--muted);line-height:1.65}
+.tbl .ax{font-size:12.5px;color:var(--muted)}
+.tbl .ax i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px}
+.pline{display:flex;align-items:baseline;gap:8px;margin-bottom:5px;font-size:13px;line-height:1.5}
+.pline:last-child{margin-bottom:0}
+.pline small{flex:none}
+.pgrid.hd,.pgrid.row,.tbl .pgrid{grid-template-columns:70px 1.25fr 1.45fr 150px}
+.pname{display:block;font-weight:600;color:var(--navy);font-size:14px;line-height:1.5}
+.schips{display:flex;flex-wrap:wrap;gap:5px}
+.schips i{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.03em;color:var(--green-d);background:var(--tint);border-radius:6px;padding:2px 8px}
+.schips i.dim{color:var(--muted);background:var(--paper);font-weight:500;letter-spacing:0}
+.dim{color:var(--muted)}
+.schip{display:flex;gap:8px;align-items:baseline;text-align:start;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:12.5px;line-height:1.5;color:var(--ink);margin-bottom:5px;width:100%}
+.schip:last-child{margin-bottom:0}
+.schip b{color:var(--green-d);font-size:11px;font-weight:700;letter-spacing:.03em;flex:none}
+.schip:hover{border-color:var(--green);background:var(--tint)}
+.gr{cursor:default}
+.gr .id{color:var(--blue)}
+.pjlist{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.pjlist button,.pjlist span{display:flex;gap:8px;align-items:baseline;text-align:start;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.5;color:var(--ink)}
+.pjlist button b,.pjlist span b{color:var(--green-d);font-size:11.5px;font-weight:700;flex:none}
+.pjlist button:hover{border-color:var(--green);background:var(--tint)}
+.pjlist.gp span b{color:var(--blue)}
+.flow .pj .pjlist button{background:#fff}
+.tbl .ggrid{grid-template-columns:70px 1.3fr 1.6fr}
+.gr{cursor:default}
+.gr .pname{margin-bottom:0}
+.gr .id{color:var(--blue)}
+.plink{display:flex;gap:8px;align-items:baseline;text-align:start;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:12.5px;line-height:1.5;color:var(--ink);margin-bottom:5px;width:100%}
+.plink:last-child{margin-bottom:0}
+.plink small{color:var(--green-d);font-weight:700;flex:none}
+.plink:hover{border-color:var(--green);background:var(--tint)}
+.gwrap{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.gcard .id{font-weight:700;color:var(--blue);font-size:12px;letter-spacing:.04em;margin-bottom:6px}
+.gcard h4{font-size:14.5px;color:var(--navy);line-height:1.5;margin-bottom:10px}
+.gcard .cont{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.gcard .cont b{font-weight:500;width:100%}
+.gcard .cont button{display:inline-flex;gap:6px;align-items:baseline;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:5px 10px;font-size:12px;text-align:start;line-height:1.4;color:var(--ink)}
+.gcard .cont button small{color:var(--green-d);font-weight:700}
+.gcard .cont button:hover{border-color:var(--green)}
+.gcard .cont.ops{background:var(--paper);border-radius:8px;padding:8px 12px}
+.note{margin-top:18px;font-size:12.5px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.note span{display:inline-flex;align-items:center;gap:6px}
+.note small{display:inline-block;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:700}
+
+/* timeline */
+.tl{position:relative;padding:30px 0 10px}
+.tl .line{position:absolute;top:56px;inset-inline:6%;height:3px;border-radius:2px;background:linear-gradient(to var(--dirEnd),var(--navy),var(--blue) 45%,var(--green))}
+.tl .nodes{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.node{text-align:center;padding:0 8px}
+.node .yr{font-weight:700;color:var(--navy);font-size:16px}
+.node .dot{width:20px;height:20px;border-radius:50%;margin:12px auto;background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 5px #fff}
+.node.first .dot{background:var(--navy);border-color:var(--navy)}
+.node.last .dot{background:var(--green);border-color:var(--green)}
+.node .nm{font-size:12.5px;color:var(--muted)}
+.node .ds{font-size:14px;font-weight:600;color:var(--green-d);margin-top:2px}
+.node.first .ds{color:var(--navy)}
+.follow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.follow div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;font-size:13px;color:var(--ink);line-height:1.65}
+.follow div svg{width:22px;height:22px;color:var(--green-d);display:block;margin-bottom:10px}
+
+/* cta band + footer */
+.band{background:linear-gradient(120deg,var(--deep),var(--navy) 60%,var(--blue));color:#fff;padding:64px 0}
+.band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.band h2{font-size:clamp(24px,2.8vw,32px);font-weight:700}
+.band p{color:rgba(255,255,255,.78);margin-top:12px;font-size:15px;max-width:52ch;line-height:1.8}
+.band .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+
+/* drawer */
+.backdrop{position:fixed;inset:0;background:rgba(15,30,46,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
+.backdrop.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(480px,92vw);background:#fff;z-index:70;transform:translateX(var(--slide));transition:transform .35s cubic-bezier(.2,.7,.2,1);overflow:auto;box-shadow:0 0 40px rgba(15,30,46,.2)}
+[dir=rtl] .drawer{--slide:-105%}[dir=ltr] .drawer{--slide:105%}
+.drawer.on{transform:none}
+.drawer .top{background:var(--deep);color:#fff;padding:26px 28px 24px;position:relative}
+.drawer .close{position:absolute;top:16px;inset-inline-end:16px;background:rgba(255,255,255,.1);border:0;color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.drawer .close svg{width:16px;height:16px}
+.drawer .idl{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--mint);margin-bottom:10px}
+.drawer .idl b{font-size:13px;letter-spacing:.04em;background:rgba(120,172,137,.2);padding:2px 9px;border-radius:6px}
+.drawer h3{font-size:20px;font-weight:700;line-height:1.35}
+.drawer .meta{display:flex;gap:22px;margin-top:14px;font-size:12px;color:rgba(255,255,255,.7)}
+.drawer .meta b{display:block;color:#fff;font-weight:600;font-size:13px}
+.drawer .bd{padding:26px 28px;display:grid;gap:22px}
+.drawer h4{font-size:12.5px;color:var(--muted);font-weight:500;margin-bottom:6px}
+.drawer .bd p{font-size:14px;line-height:1.75}
+.drawer .metrics{display:flex;flex-wrap:wrap;gap:6px}
+.flow div{padding:14px 16px;border:1px solid var(--line);border-radius:10px;font-size:14px;position:relative}
+.flow div+div{margin-top:18px}
+.flow div+div:before{content:"";position:absolute;top:-18px;inset-inline-start:22px;width:2px;height:18px;background:var(--green)}
+.flow div b{display:block;font-size:11.5px;color:var(--muted);font-weight:500;margin-bottom:3px}
+.flow .pj{background:var(--tint);border-color:var(--mint);font-weight:600;color:var(--navy)}
+.flow .pr{background:var(--btint);border-color:#C5D3E2;font-weight:600;color:var(--navy)}
+.refs{display:grid;gap:8px}
+.refs a{display:flex;align-items:flex-start;gap:10px;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--navy);line-height:1.5;transition:border-color .2s,background .2s}
+.refs a:hover{border-color:var(--green);background:var(--tint)}
+.refs a svg{width:14px;height:14px;flex:none;margin-top:3px;color:var(--green-d)}
+
+/* responsive */
+@media (max-width:1320px){.nav .btn.si{display:none}}
+@media (max-width:1150px){.nav .btn.p span,.nav .btn.p{display:none}}
+@media (max-width:1240px){.lang button{padding:5px 10px}}
+@media (max-width:860px){
+  .nav .wrap{grid-template-columns:auto 1fr auto}
+  .tabs-nav{display:none}
+  .tabs-nav.open{display:flex;position:absolute;top:70px;inset-inline:0;background:var(--deep);flex-direction:column;padding:12px 20px 18px;border-bottom:1px solid rgba(255,255,255,.1);gap:4px}
+  .tabs-nav.open a.on:after{display:none}.tabs-nav.open a.on{background:rgba(120,172,137,.15)}
+  .burger{display:block;justify-self:center}
+  .nav .btn.p{display:none}
+  .brand .lg{height:24px}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;gap:36px}
+  .hero h1{max-width:none}
+  .pagehead .wrap,.scen,.axis,.band .wrap{grid-template-columns:1fr}
+  .natgrid,.impact,.focus,.follow,.homecards .grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .gwrap{grid-template-columns:1fr}
+  .tbl .pgrid,.tbl .ggrid{grid-template-columns:1fr}
+  .robust ul{grid-template-columns:1fr 1fr}
+  .drivers{grid-template-columns:1fr}
+  .tbl .hd{display:none}
+  .tbl .row{grid-template-columns:1fr;gap:6px}
+  .tl .nodes{grid-template-columns:1fr;gap:14px}.tl .line{display:none}.node{text-align:start;display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center}.node .dot{margin:0}
+  .band .acts{justify-content:flex-start}
+  .tier:nth-child(n){width:100%}
+}
+@media (max-width:560px){
+  .natgrid,.impact,.focus,.follow,.homecards .grid{grid-template-columns:1fr}
+  .robust ul,.sgrid{grid-template-columns:1fr}
+  .qhd{display:none}.qrow{grid-template-columns:1fr}.qrow .qc{border-inline-start:0;border-top:1px solid rgba(255,255,255,.08)}
+  .matrix{grid-template-columns:1fr;grid-template-rows:auto auto auto auto}
+  .matrix .ax{max-width:none}.matrix .ax.left,.matrix .ax.right{grid-column:1}.matrix .ax.left{grid-row:3}.matrix .ax.right{grid-row:4}.matrix .ax.bottom{grid-row:5}.quad{grid-column:1;grid-row:2}
+  section{padding:56px 0}
+  .wrap{padding:0 18px}
+  .pager{grid-template-columns:1fr}.pager a,.pager a.next{min-width:0;width:100%;grid-column:1}
+}
+.newtag{display:inline-block;margin-inline-start:8px;padding:1px 9px;border-radius:999px;background:var(--green);color:var(--deep);font-size:11px;font-weight:700;vertical-align:middle;line-height:1.7}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"></nav>
+<main id="app"></main>
+<div id="tail"></div>
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<script>
+/* =========================================================
+   CONTENT — every string exists in ar & en. Edit here.
+   ========================================================= */
+const LOGO = '<svg class="lg" viewBox="0 0 334 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.23489 4.56284C2.07472 6.77521 0.994629 9.5038 0.994629 12.6011V38.8545H35.7735V32.9549H6.68309V21.8931H35.7015V15.9934H6.68309V12.5274C6.68309 10.9787 7.18714 9.72503 8.26722 8.61885C9.34731 7.51267 10.6434 6.99645 12.0835 6.99645H35.7015V1.0968H12.1555C9.05929 1.17055 6.39507 2.27673 4.23489 4.56284Z" fill="currentColor"/><path d="M68.8245 16.0671H45.4946V1.17053H39.8062V38.8545H45.4946V21.893H68.8245V38.8545H74.513V1.17053H68.8245V16.0671Z" fill="currentColor"/><path d="M85.3137 8.10262C85.9618 7.43891 86.7539 7.07018 87.6899 7.07018H113.324V1.17053H87.6899C85.2417 1.17053 83.0816 2.05548 81.2814 3.89912C79.4813 5.74276 78.6172 7.95513 78.6172 10.4625V12.6011C78.6172 15.1822 79.4813 17.3946 81.2814 19.1645C83.0816 20.9344 85.2417 21.893 87.6899 21.893H104.251C105.187 21.893 105.979 22.188 106.627 22.9255C107.276 23.5892 107.636 24.4004 107.636 25.3591V29.6363C107.636 30.595 107.348 31.4062 106.627 32.0699C105.979 32.7337 105.187 33.1024 104.251 33.1024H78.6172V39.002H104.251C106.699 39.002 108.86 38.1171 110.66 36.2734C112.46 34.4298 113.324 32.2174 113.324 29.7101V25.4328C113.324 22.8517 112.46 20.6394 110.66 18.8695C108.86 17.0996 106.699 16.1409 104.251 16.1409H87.6899C86.7539 16.1409 85.9618 15.8459 85.3137 15.1085C84.6657 14.4447 84.3057 13.6335 84.3057 12.6748V10.5362C84.3777 9.50379 84.6657 8.76633 85.3137 8.10262Z" fill="currentColor"/><path d="M122.973 0.801758H121.533V37.7483H122.973V0.801758Z" fill="currentColor"/><path d="M139.318 11.2001C139.318 11.4951 139.246 11.6426 139.174 11.7163C139.102 11.7901 138.886 11.7901 138.67 11.7901H138.094C137.662 11.7901 137.302 11.7163 136.942 11.5688C136.654 11.4214 136.366 11.2001 136.222 10.9051H134.782C133.558 10.9051 132.622 10.6839 132.046 10.1677C131.47 9.65146 131.182 8.98775 131.182 8.02905C131.182 6.92287 131.542 6.11166 132.19 5.59544C132.838 5.07922 133.774 4.85798 134.998 4.85798C135.142 4.85798 135.286 4.85798 135.502 4.85798C135.718 4.85798 135.934 4.85798 136.15 4.93173C136.366 4.93173 136.582 4.93173 136.798 5.00548C137.014 5.00548 137.158 5.07922 137.302 5.07922V9.35647C137.302 9.7252 137.374 10.0202 137.518 10.2414C137.662 10.4627 137.95 10.6102 138.382 10.6102H138.742C138.958 10.6102 139.102 10.6102 139.174 10.6839C139.246 10.8314 139.318 10.9789 139.318 11.2001ZM132.55 7.95531C132.55 8.61902 132.766 9.13524 133.198 9.43022C133.63 9.7252 134.278 9.8727 135.07 9.8727H136.006V6.03791C135.79 6.03791 135.502 5.96417 135.358 5.96417C135.142 5.96417 134.998 5.96417 134.998 5.96417C134.278 5.96417 133.702 6.11166 133.27 6.40664C132.766 6.77537 132.55 7.2916 132.55 7.95531ZM132.694 2.9406C132.694 2.71936 132.766 2.49812 132.91 2.35063C133.054 2.20314 133.27 2.12939 133.486 2.12939C133.702 2.12939 133.918 2.20314 134.062 2.35063C134.206 2.49812 134.278 2.71936 134.278 2.9406C134.278 3.16183 134.206 3.38307 134.062 3.53056C133.918 3.67806 133.702 3.7518 133.486 3.7518C133.27 3.7518 133.054 3.67806 132.91 3.53056C132.766 3.38307 132.694 3.16183 132.694 2.9406ZM134.71 2.9406C134.71 2.71936 134.782 2.49812 134.926 2.35063C135.07 2.20314 135.286 2.12939 135.502 2.12939C135.718 2.12939 135.934 2.20314 136.078 2.35063C136.222 2.49812 136.294 2.71936 136.294 2.9406C136.294 3.16183 136.222 3.38307 136.078 3.53056C135.934 3.67806 135.718 3.7518 135.502 3.7518C135.286 3.7518 135.07 3.67806 134.926 3.53056C134.782 3.38307 134.71 3.16183 134.71 2.9406Z" fill="currentColor"/><path d="M138.742 11.7901C138.526 11.7901 138.382 11.7163 138.31 11.6426C138.238 11.5688 138.166 11.4213 138.166 11.2001C138.166 10.9051 138.238 10.7576 138.31 10.7576C138.382 10.6839 138.598 10.6839 138.814 10.6839H139.894C140.326 10.6839 140.614 10.6101 140.686 10.3889C140.83 10.1677 140.902 9.87268 140.902 9.43021V5.07922H142.198V10.1677C142.198 10.2414 142.198 10.3152 142.27 10.3889C142.342 10.4626 142.414 10.5364 142.558 10.5364C142.63 10.6101 142.774 10.6101 142.918 10.6101C143.062 10.6101 143.134 10.6101 143.278 10.6101H143.71C143.926 10.6101 144.07 10.6101 144.143 10.6839C144.215 10.7576 144.287 10.9051 144.287 11.1264C144.287 11.4213 144.215 11.5688 144.143 11.6426C144.07 11.7163 143.854 11.7163 143.638 11.7163H143.35C143.062 11.7163 142.774 11.6426 142.558 11.5688C142.342 11.4951 142.126 11.2738 141.982 11.0526C141.838 11.2001 141.694 11.3476 141.406 11.4951C141.118 11.6426 140.758 11.7163 140.182 11.7163H138.742V11.7901ZM139.534 13.7812C139.534 13.56 139.606 13.3387 139.75 13.1912C139.894 13.0437 140.11 12.97 140.326 12.97C140.542 12.97 140.758 13.0437 140.902 13.1912C141.046 13.3387 141.118 13.56 141.118 13.7812C141.118 14.0024 141.046 14.2237 140.902 14.3712C140.758 14.5186 140.542 14.5924 140.326 14.5924C140.11 14.5924 139.894 14.5186 139.75 14.3712C139.606 14.2237 139.534 14.0024 139.534 13.7812ZM141.55 13.7812C141.55 13.56 141.622 13.3387 141.766 13.1912C141.91 13.0437 142.126 12.97 142.342 12.97C142.558 12.97 142.774 13.0437 142.918 13.1912C143.062 13.3387 143.134 13.56 143.134 13.7812C143.134 14.0024 143.062 14.2237 142.918 14.3712C142.774 14.5186 142.558 14.5924 142.342 14.5924C142.126 14.5924 141.91 14.5186 141.766 14.3712C141.622 14.2237 141.55 14.0024 141.55 13.7812Z" fill="currentColor"/><path d="M148.679 10.6838C148.535 10.3888 148.391 10.0938 148.319 9.79885C148.247 9.43013 148.175 9.13515 148.175 8.76642C148.103 8.39769 148.103 8.10271 148.031 7.73398C147.959 7.439 147.887 7.14402 147.743 6.84904C147.599 6.55406 147.383 6.40656 147.167 6.25907C146.879 6.11158 146.591 6.03784 146.159 6.03784C145.727 6.03784 145.439 6.03784 145.151 6.11159C144.863 6.18533 144.647 6.25907 144.503 6.25907V5.22664C144.719 5.15289 144.935 5.07915 145.295 5.0054C145.655 4.93166 146.015 4.85791 146.447 4.85791C147.095 4.85791 147.671 4.93166 148.031 5.15289C148.463 5.37413 148.751 5.66911 148.967 5.96409C149.183 6.33282 149.327 6.70154 149.399 7.14402C149.471 7.58649 149.543 8.02896 149.615 8.39769C149.687 8.84016 149.759 9.20889 149.831 9.57762C149.903 9.94634 150.047 10.2413 150.263 10.5363H151.199C151.415 10.5363 151.559 10.5363 151.631 10.6101C151.703 10.6838 151.775 10.8313 151.775 11.0525C151.775 11.3475 151.703 11.495 151.631 11.5687C151.559 11.6425 151.343 11.6425 151.127 11.6425H143.711C143.279 11.6425 143.062 11.4213 143.062 10.9788C143.062 10.7575 143.135 10.6838 143.207 10.6101C143.279 10.5363 143.495 10.5363 143.711 10.5363H148.679V10.6838Z" fill="currentColor"/><path d="M154.296 5.66908C154.512 5.59533 154.8 5.52159 155.16 5.52159C155.52 5.44784 155.88 5.3741 156.24 5.30035C156.6 5.2266 156.96 5.22661 157.32 5.15286C157.68 5.07911 158.04 5.07912 158.328 5.07912C159.192 5.07912 159.912 5.15286 160.416 5.3741C160.992 5.59534 161.424 5.81657 161.712 6.1853C162 6.55403 162.216 6.92276 162.36 7.43898C162.504 7.9552 162.504 8.47142 162.504 9.06139V10.1676C162.504 10.2413 162.576 10.3151 162.648 10.3888C162.72 10.4626 162.792 10.5363 162.936 10.5363C163.008 10.61 163.152 10.61 163.296 10.61C163.44 10.61 163.512 10.61 163.656 10.61H163.944C164.16 10.61 164.304 10.61 164.376 10.6838C164.448 10.7575 164.52 10.905 164.52 11.1263C164.52 11.4212 164.448 11.5687 164.376 11.6425C164.304 11.7162 164.088 11.7162 163.872 11.7162H163.728C163.44 11.7162 163.152 11.6425 162.936 11.5687C162.72 11.495 162.504 11.2738 162.36 11.0525C162.216 11.2 162.072 11.3475 161.784 11.495C161.496 11.6425 161.136 11.7162 160.56 11.7162H150.983C150.767 11.7162 150.623 11.6425 150.551 11.5687C150.479 11.495 150.407 11.3475 150.407 11.1263C150.407 10.8313 150.479 10.6838 150.551 10.6838C150.623 10.61 150.839 10.61 151.055 10.61H153.071V5.00537H154.368V5.66908H154.296ZM161.28 9.28262C161.28 8.7664 161.208 8.25018 161.136 7.88145C161.064 7.51272 160.848 7.144 160.632 6.92276C160.416 6.62778 160.056 6.48028 159.624 6.33279C159.192 6.1853 158.688 6.11156 158.04 6.11156C157.752 6.11156 157.392 6.11156 157.104 6.1853C156.744 6.1853 156.456 6.25905 156.096 6.33279C155.736 6.40654 155.448 6.40654 155.16 6.48029C154.872 6.55403 154.584 6.62778 154.368 6.62778V10.6838H160.344C160.776 10.6838 161.064 10.61 161.136 10.3888C161.28 10.1676 161.352 9.87259 161.352 9.43012V9.28262H161.28Z" fill="currentColor"/><path d="M163.944 11.7901C163.728 11.7901 163.584 11.7163 163.512 11.6426C163.44 11.5688 163.368 11.4213 163.368 11.2001C163.368 10.9051 163.44 10.7576 163.512 10.7576C163.584 10.6839 163.8 10.6839 164.016 10.6839H165.96V0.359497H167.257V11.7901H163.944Z" fill="currentColor"/><path d="M170.713 0.359497V11.7901H169.417V0.359497H170.713Z" fill="currentColor"/><path d="M187.058 10.6838V5.07914H188.354V11.79H178.058C177.41 11.79 176.834 11.6425 176.473 11.2738C176.041 10.905 175.897 10.3888 175.897 9.57762V6.48031H177.194V9.43013C177.194 9.79886 177.266 10.0938 177.41 10.3151C177.554 10.5363 177.842 10.6838 178.274 10.6838H187.058ZM180.362 3.89922C180.362 3.67798 180.434 3.45674 180.578 3.30925C180.722 3.16176 180.938 3.08801 181.154 3.08801C181.37 3.08801 181.586 3.16176 181.73 3.30925C181.874 3.45674 181.946 3.67798 181.946 3.89922C181.946 4.12045 181.874 4.34169 181.73 4.48918C181.586 4.63667 181.37 4.71042 181.154 4.71042C180.938 4.71042 180.722 4.63667 180.578 4.48918C180.506 4.34169 180.362 4.12045 180.362 3.89922ZM182.378 3.89922C182.378 3.67798 182.45 3.45674 182.594 3.30925C182.738 3.16176 182.954 3.08801 183.17 3.08801C183.386 3.08801 183.602 3.16176 183.746 3.30925C183.89 3.45674 183.962 3.67798 183.962 3.89922C183.962 4.12045 183.89 4.34169 183.746 4.48918C183.602 4.63667 183.386 4.71042 183.17 4.71042C182.954 4.71042 182.738 4.63667 182.594 4.48918C182.45 4.34169 182.378 4.12045 182.378 3.89922Z" fill="currentColor"/><path d="M193.827 11.2001C193.827 11.4951 193.755 11.6426 193.683 11.7163C193.611 11.7901 193.395 11.7901 193.179 11.7901H192.603C191.954 11.7901 191.378 11.6426 191.018 11.2738C190.586 10.9051 190.442 10.3889 190.442 9.57769V0.359497H191.738V9.4302C191.738 9.87268 191.81 10.1677 191.954 10.3889C192.098 10.6101 192.386 10.6839 192.819 10.6839H193.251C193.467 10.6839 193.611 10.6839 193.755 10.7576C193.755 10.8314 193.827 10.9789 193.827 11.2001Z" fill="currentColor"/><path d="M195.411 10.6838C195.267 10.3888 195.123 10.0201 195.051 9.57762C194.907 9.13514 194.835 8.61893 194.835 8.10271C194.835 7.66023 194.907 7.29151 195.051 6.84903C195.195 6.4803 195.411 6.11157 195.699 5.81659C195.987 5.52161 196.347 5.30037 196.707 5.15288C197.139 5.00539 197.571 4.93164 198.147 4.93164C198.723 4.93164 199.227 5.00539 199.659 5.22662C200.091 5.44786 200.379 5.6691 200.667 6.03783C200.883 6.33281 201.1 6.70154 201.172 7.14401C201.316 7.51274 201.316 7.95522 201.316 8.32394C201.316 8.76642 201.244 9.20889 201.1 9.65136C200.955 10.0938 200.739 10.4626 200.523 10.7575C200.235 11.0525 199.947 11.3475 199.587 11.5687C199.227 11.79 198.723 11.8637 198.219 11.8637H193.251C193.035 11.8637 192.891 11.79 192.819 11.7162C192.747 11.6425 192.675 11.495 192.675 11.2738C192.675 10.9788 192.747 10.8313 192.819 10.8313C192.891 10.7575 193.107 10.7575 193.323 10.7575H195.411V10.6838ZM198.003 10.6838C198.363 10.6838 198.651 10.6101 198.867 10.4626C199.083 10.3151 199.299 10.1676 199.443 9.8726C199.587 9.65137 199.731 9.35638 199.803 9.0614C199.875 8.76642 199.875 8.47143 199.875 8.17645C199.875 7.51274 199.731 6.92278 199.371 6.55405C199.083 6.11157 198.579 5.89034 198.003 5.89034C197.787 5.89034 197.499 5.96408 197.283 6.03783C197.067 6.11157 196.851 6.25906 196.707 6.40655C196.563 6.55404 196.419 6.77528 196.275 7.07027C196.131 7.36525 196.131 7.66023 196.131 8.02896C196.131 8.32394 196.131 8.54518 196.203 8.84016C196.275 9.0614 196.275 9.35638 196.347 9.57762C196.419 9.79886 196.491 10.0201 196.563 10.1676C196.635 10.3151 196.707 10.5363 196.779 10.6101H198.003V10.6838Z" fill="currentColor"/><path d="M207.724 8.98773C207.724 8.54525 207.724 8.17652 207.652 7.88154C207.58 7.51281 207.508 7.21783 207.292 6.9966C207.076 6.77536 206.788 6.55412 206.356 6.40663C205.924 6.25914 205.42 6.18539 204.7 6.18539H203.476V5.15295H204.772C205.636 5.15295 206.356 5.2267 206.932 5.44794C207.508 5.59543 207.94 5.89041 208.228 6.18539C208.516 6.48038 208.732 6.84911 208.876 7.29158C209.02 7.73405 209.02 8.25027 209.02 8.76649V10.2414C209.02 10.3152 209.092 10.3889 209.164 10.4626C209.236 10.5364 209.308 10.6101 209.452 10.6101C209.596 10.6839 209.668 10.6839 209.812 10.6839C209.956 10.6839 210.028 10.6839 210.172 10.6839H210.46C210.676 10.6839 210.82 10.6839 210.892 10.7576C210.964 10.8314 211.036 10.9789 211.036 11.2001C211.036 11.4951 210.964 11.6426 210.892 11.7163C210.82 11.7901 210.604 11.7901 210.388 11.7901H210.244C209.956 11.7901 209.668 11.7163 209.452 11.6426C209.236 11.5688 209.02 11.3476 208.876 11.1264C208.732 11.2738 208.588 11.4213 208.3 11.5688C208.012 11.7163 207.652 11.7901 207.076 11.7901H202.54V10.6839H206.788C207.22 10.6839 207.508 10.6101 207.58 10.3889C207.724 10.1677 207.796 9.87268 207.796 9.4302V8.98773H207.724Z" fill="currentColor"/><path d="M215.5 10.6839C215.356 10.3889 215.212 10.0939 215.14 9.79893C215.068 9.4302 214.996 9.13522 214.996 8.76649C214.924 8.39776 214.924 8.10278 214.852 7.73405C214.78 7.43907 214.708 7.14409 214.564 6.84911C214.42 6.55412 214.204 6.40663 213.988 6.25914C213.772 6.11165 213.412 6.0379 212.98 6.0379C212.548 6.0379 212.26 6.03791 211.972 6.11165C211.684 6.1854 211.468 6.25914 211.324 6.25914V5.2267C211.54 5.15296 211.756 5.07922 212.116 5.00547C212.476 4.93172 212.836 4.85798 213.268 4.85798C213.916 4.85798 214.492 4.93172 214.852 5.15296C215.284 5.37419 215.572 5.66918 215.788 5.96416C216.004 6.33289 216.148 6.70161 216.22 7.14408C216.292 7.58656 216.364 8.02903 216.436 8.39776C216.508 8.84023 216.58 9.20896 216.652 9.57769C216.724 9.94642 216.868 10.2414 217.084 10.5364H218.02C218.236 10.5364 218.38 10.5364 218.452 10.6101C218.524 10.6839 218.596 10.8314 218.596 11.0526C218.596 11.3476 218.524 11.4951 218.452 11.5688C218.38 11.6426 218.164 11.6426 217.948 11.6426H210.532C210.1 11.6426 209.884 11.4213 209.884 10.9789C209.884 10.7576 209.956 10.6839 210.028 10.6101C210.1 10.5364 210.316 10.5364 210.532 10.5364H215.5V10.6839ZM212.332 2.94059C212.332 2.71936 212.404 2.49812 212.548 2.35063C212.692 2.20314 212.908 2.12939 213.124 2.12939C213.34 2.12939 213.556 2.20314 213.7 2.35063C213.844 2.49812 213.916 2.71936 213.916 2.94059C213.916 3.16183 213.844 3.38307 213.7 3.53056C213.556 3.67805 213.34 3.75179 213.124 3.75179C212.908 3.75179 212.692 3.67805 212.548 3.53056C212.404 3.38307 212.332 3.16183 212.332 2.94059Z" fill="currentColor"/><path d="M217.805 11.7901C217.589 11.7901 217.445 11.7163 217.373 11.6426C217.301 11.5688 217.229 11.4213 217.229 11.2001C217.229 10.9051 217.301 10.7576 217.373 10.7576C217.445 10.6839 217.661 10.6839 217.877 10.6839H218.957C219.389 10.6839 219.677 10.6101 219.749 10.3889C219.893 10.1677 219.965 9.87268 219.965 9.4302V0.359497H221.261V10.1677C221.261 10.2414 221.333 10.3151 221.405 10.3889C221.477 10.4626 221.549 10.5364 221.693 10.5364C221.837 10.6101 221.909 10.6101 222.053 10.6101C222.197 10.6101 222.269 10.6101 222.413 10.6101H222.845C223.061 10.6101 223.205 10.6101 223.277 10.6839C223.349 10.7576 223.421 10.9051 223.421 11.1263C223.421 11.4213 223.349 11.5688 223.277 11.6426C223.205 11.7163 222.989 11.7163 222.773 11.7163H222.341C222.053 11.7163 221.765 11.6426 221.549 11.5688C221.333 11.4951 221.117 11.2738 220.973 11.0526C220.829 11.2001 220.685 11.3476 220.397 11.4951C220.109 11.6426 219.749 11.7163 219.173 11.7163H217.805V11.7901Z" fill="currentColor"/><path d="M222.629 11.7901C222.413 11.7901 222.269 11.7163 222.197 11.6426C222.125 11.5688 222.053 11.4213 222.053 11.2001C222.053 10.9051 222.125 10.7576 222.197 10.7576C222.269 10.6839 222.485 10.6839 222.701 10.6839H224.645V0.359497H225.941V11.7901H222.629Z" fill="currentColor"/><path d="M242.143 10.6838V5.07914H243.439V11.79H233.142C232.494 11.79 231.918 11.6425 231.558 11.2738C231.126 10.905 230.982 10.3888 230.982 9.57762V6.48031H232.278V9.43013C232.278 9.79886 232.35 10.0938 232.494 10.3151C232.638 10.5363 232.926 10.6838 233.358 10.6838H242.143ZM235.446 3.89922C235.446 3.67798 235.518 3.45674 235.662 3.30925C235.806 3.16176 236.022 3.08801 236.238 3.08801C236.454 3.08801 236.67 3.16176 236.814 3.30925C236.958 3.45674 237.03 3.67798 237.03 3.89922C237.03 4.12045 236.958 4.34169 236.814 4.48918C236.67 4.63667 236.454 4.71042 236.238 4.71042C236.022 4.71042 235.806 4.63667 235.662 4.48918C235.518 4.34169 235.446 4.12045 235.446 3.89922ZM237.462 3.89922C237.462 3.67798 237.534 3.45674 237.678 3.30925C237.822 3.16176 238.039 3.08801 238.255 3.08801C238.471 3.08801 238.687 3.16176 238.831 3.30925C238.975 3.45674 239.047 3.67798 239.047 3.89922C239.047 4.12045 238.975 4.34169 238.831 4.48918C238.687 4.63667 238.471 4.71042 238.255 4.71042C238.039 4.71042 237.822 4.63667 237.678 4.48918C237.534 4.34169 237.462 4.12045 237.462 3.89922Z" fill="currentColor"/><path d="M246.823 0.359497V11.7901H245.527V0.359497H246.823Z" fill="currentColor"/><path d="M250.064 5.07922H251.36V11.4951C251.36 11.9376 251.288 12.38 251.216 12.7488C251.144 13.1175 251 13.4125 250.784 13.7074C250.568 14.0024 250.28 14.2237 249.92 14.3712C249.56 14.5186 249.055 14.5924 248.479 14.5924H248.191V13.4862H248.335C248.983 13.4862 249.416 13.3387 249.632 13.0437C249.848 12.7488 249.992 12.2325 249.992 11.5688V5.07922H250.064Z" fill="currentColor"/><path d="M256.832 11.2001C256.832 11.4951 256.76 11.6426 256.688 11.7163C256.616 11.7901 256.4 11.7901 256.183 11.7901H255.607C254.959 11.7901 254.383 11.6426 254.023 11.2738C253.591 10.9051 253.447 10.3889 253.447 9.57769V0.359497H254.743V9.4302C254.743 9.87268 254.815 10.1677 254.959 10.3889C255.103 10.6101 255.391 10.6839 255.823 10.6839H256.255C256.472 10.6839 256.616 10.6839 256.76 10.7576C256.76 10.8314 256.832 10.9789 256.832 11.2001Z" fill="currentColor"/><path d="M258.344 10.6838C258.2 10.3888 258.056 10.0201 257.984 9.57762C257.84 9.13514 257.768 8.61893 257.768 8.10271C257.768 7.66023 257.84 7.29151 257.984 6.84903C258.128 6.4803 258.344 6.11157 258.632 5.81659C258.92 5.52161 259.28 5.30037 259.64 5.15288C260.072 5.00539 260.504 4.93164 261.08 4.93164C261.656 4.93164 262.16 5.00539 262.592 5.22662C263.025 5.44786 263.313 5.6691 263.601 6.03783C263.817 6.33281 264.033 6.70154 264.105 7.14401C264.249 7.51274 264.249 7.95522 264.249 8.32394C264.249 8.76642 264.177 9.20889 264.033 9.65136C263.889 10.0938 263.673 10.4626 263.457 10.7575C263.169 11.0525 262.88 11.3475 262.52 11.5687C262.16 11.79 261.656 11.8637 261.152 11.8637H256.184C255.968 11.8637 255.824 11.79 255.752 11.7162C255.68 11.6425 255.608 11.495 255.608 11.2738C255.608 10.9788 255.68 10.8313 255.752 10.8313C255.824 10.7575 256.04 10.7575 256.256 10.7575H258.344V10.6838ZM261.008 10.6838C261.368 10.6838 261.656 10.6101 261.872 10.4626C262.088 10.3151 262.304 10.1676 262.448 9.8726C262.592 9.65137 262.736 9.35638 262.809 9.0614C262.881 8.76642 262.88 8.47143 262.88 8.17645C262.88 7.51274 262.736 6.92278 262.376 6.55405C262.088 6.11157 261.584 5.89034 261.008 5.89034C260.792 5.89034 260.504 5.96408 260.288 6.03783C260.072 6.11157 259.856 6.25906 259.712 6.40655C259.568 6.55404 259.424 6.77528 259.28 7.07027C259.136 7.36525 259.136 7.66023 259.136 8.02896C259.136 8.32394 259.136 8.54518 259.208 8.84016C259.28 9.0614 259.28 9.35638 259.352 9.57762C259.424 9.79886 259.496 10.0201 259.568 10.1676C259.64 10.3151 259.712 10.5363 259.784 10.6101H261.008V10.6838Z" fill="currentColor"/><path d="M265.617 11.7901V10.6839H268.785V3.08808H270.081V10.6839H272.889V0.359497H274.185V11.7901H265.617ZM270.945 16.0673H267.777V15.3299H268.497C268.425 15.0349 268.353 14.8874 268.353 14.7399C268.353 14.5924 268.281 14.4449 268.281 14.3712C268.281 13.9287 268.425 13.6337 268.713 13.3387C269.001 13.0437 269.433 12.8962 270.009 12.8962C270.081 12.8962 270.225 12.8962 270.369 12.8962C270.513 12.8962 270.657 12.8962 270.729 12.8962V13.6337C270.657 13.6337 270.585 13.6337 270.513 13.6337C270.441 13.6337 270.369 13.6337 270.297 13.6337C269.937 13.6337 269.649 13.7075 269.433 13.8549C269.217 14.0024 269.145 14.2237 269.145 14.5186C269.145 14.5924 269.145 14.7399 269.217 14.8874C269.217 15.0349 269.289 15.1824 269.361 15.4036H271.017V16.0673H270.945Z" fill="currentColor"/><path d="M277.786 0.359497V11.7901H276.49V0.359497H277.786Z" fill="currentColor"/><path d="M291.035 11.2001C291.035 11.4951 290.963 11.6426 290.891 11.7163C290.819 11.7901 290.603 11.7901 290.387 11.7901H289.739C289.307 11.7901 288.947 11.7163 288.587 11.5688C288.299 11.4214 288.011 11.2001 287.867 10.9051H286.426C285.202 10.9051 284.266 10.6839 283.69 10.1677C283.114 9.65146 282.826 8.98775 282.826 8.02905C282.826 6.92287 283.186 6.11166 283.834 5.59544C284.482 5.07922 285.418 4.85798 286.642 4.85798C286.786 4.85798 286.93 4.85798 287.146 4.85798C287.363 4.85798 287.579 4.85798 287.795 4.93173C288.011 4.93173 288.227 4.93173 288.443 5.00548C288.659 5.00548 288.803 5.07922 288.947 5.07922V9.35647C288.947 9.7252 289.019 10.0202 289.163 10.2414C289.307 10.4627 289.595 10.6102 290.027 10.6102H290.387C290.603 10.6102 290.747 10.6102 290.819 10.6839C290.963 10.8314 291.035 10.9789 291.035 11.2001ZM284.266 7.95531C284.266 8.61902 284.482 9.13524 284.914 9.43022C285.346 9.7252 285.994 9.8727 286.786 9.8727H287.723V6.03791C287.507 6.03791 287.218 5.96417 287.074 5.96417C286.858 5.96417 286.714 5.96417 286.714 5.96417C285.994 5.96417 285.418 6.11166 284.986 6.40664C284.482 6.77537 284.266 7.2916 284.266 7.95531ZM284.41 2.9406C284.41 2.71936 284.482 2.49812 284.626 2.35063C284.77 2.20314 284.986 2.12939 285.202 2.12939C285.418 2.12939 285.634 2.20314 285.778 2.35063C285.922 2.49812 285.994 2.71936 285.994 2.9406C285.994 3.16183 285.922 3.38307 285.778 3.53056C285.634 3.67806 285.418 3.7518 285.202 3.7518C284.986 3.7518 284.77 3.67806 284.626 3.53056C284.482 3.38307 284.41 3.16183 284.41 2.9406ZM286.426 2.9406C286.426 2.71936 286.498 2.49812 286.642 2.35063C286.786 2.20314 287.002 2.12939 287.219 2.12939C287.435 2.12939 287.651 2.20314 287.795 2.35063C287.939 2.49812 288.011 2.71936 288.011 2.9406C288.011 3.16183 287.939 3.38307 287.795 3.53056C287.651 3.67806 287.435 3.7518 287.219 3.7518C287.002 3.7518 286.786 3.67806 286.642 3.53056C286.498 3.38307 286.426 3.16183 286.426 2.9406Z" fill="currentColor"/><path d="M290.459 11.7901C290.243 11.7901 290.099 11.7163 290.027 11.6426C289.955 11.5688 289.883 11.4213 289.883 11.2001C289.883 10.9051 289.955 10.7576 290.027 10.7576C290.099 10.6839 290.315 10.6839 290.531 10.6839H293.051V6.48039H294.347V10.6839H297.083V6.48039H298.379V10.6839H300.036C300.468 10.6839 300.756 10.6101 300.828 10.3889C300.972 10.1677 301.044 9.87269 301.044 9.43022V5.07922H302.34V10.1677C302.34 10.2414 302.412 10.3152 302.484 10.3889C302.556 10.4627 302.628 10.5364 302.772 10.5364C302.916 10.6101 302.988 10.6101 303.132 10.6101C303.276 10.6101 303.348 10.6101 303.492 10.6101H303.924C304.14 10.6101 304.284 10.6101 304.356 10.6839C304.428 10.7576 304.5 10.9051 304.5 11.1264C304.5 11.4213 304.428 11.5688 304.356 11.6426C304.284 11.7163 304.068 11.7163 303.852 11.7163H303.564C303.276 11.7163 302.988 11.6426 302.772 11.5688C302.556 11.4951 302.34 11.2739 302.196 11.0526C302.052 11.2001 301.908 11.3476 301.62 11.4951C301.332 11.6426 300.972 11.7163 300.396 11.7163H290.459V11.7901Z" fill="currentColor"/><path d="M303.78 11.7901C303.564 11.7901 303.42 11.7163 303.348 11.6426C303.276 11.5688 303.204 11.4213 303.204 11.2001C303.204 10.9051 303.276 10.7576 303.348 10.7576C303.42 10.6839 303.636 10.6839 303.852 10.6839H306.588V6.48039H307.884V10.6839H310.62V6.48039H311.916V10.6839H314.581V5.07922H315.877V11.7901H303.78Z" fill="currentColor"/><path d="M323.509 11.79C323.509 12.2325 323.437 12.6012 323.293 12.9699C323.149 13.3387 323.005 13.6337 322.789 13.8549C322.573 14.0761 322.213 14.2974 321.853 14.3711C321.493 14.5186 320.989 14.5924 320.413 14.5924H318.541V13.5599H320.413C321.061 13.5599 321.493 13.4124 321.781 13.1912C322.069 12.8962 322.213 12.4537 322.213 11.8638H321.277C320.485 11.8638 319.837 11.7163 319.333 11.495C318.829 11.2738 318.469 10.9788 318.181 10.6838C317.893 10.3151 317.749 9.94637 317.605 9.57765C317.533 9.20892 317.461 8.84019 317.461 8.47146C317.461 7.95524 317.533 7.51277 317.677 7.07029C317.821 6.62782 318.109 6.25909 318.397 5.96411C318.685 5.66912 319.189 5.44789 319.693 5.22665C320.197 5.07916 320.845 5.00542 321.565 5.00542C321.853 5.00542 322.141 5.00542 322.501 5.07916C322.861 5.07916 323.149 5.15291 323.437 5.15291V10.6838H324.877C325.093 10.6838 325.237 10.6838 325.309 10.7576C325.381 10.8313 325.454 10.9788 325.454 11.2C325.454 11.495 325.381 11.6425 325.309 11.7163C325.237 11.79 325.021 11.79 324.805 11.79H323.509V11.79ZM318.757 8.39772C318.757 8.84019 318.829 9.20892 318.973 9.43016C319.117 9.72514 319.261 9.94638 319.477 10.1676C319.693 10.3151 319.981 10.4626 320.269 10.5363C320.557 10.6101 320.917 10.6838 321.349 10.6838H322.141V6.03785C322.069 6.03785 321.997 6.03785 321.853 6.03785C321.781 6.03785 321.637 6.03785 321.565 6.03785C321.277 6.03785 320.917 6.03786 320.629 6.1116C320.269 6.18535 319.981 6.25909 319.693 6.40658C319.405 6.55407 319.189 6.84905 318.973 7.14404C318.901 7.36527 318.757 7.80775 318.757 8.39772ZM322.717 3.75174H319.045V2.94054H319.909C319.765 2.64555 319.693 2.35057 319.693 2.20308C319.693 2.05559 319.621 1.83435 319.621 1.68686C319.621 1.24439 319.765 0.801909 320.125 0.506926C320.485 0.211943 320.989 0.0644531 321.637 0.0644531C321.709 0.0644531 321.853 0.0644531 321.997 0.0644531C322.141 0.0644531 322.285 0.0644531 322.357 0.0644531V0.80191C322.285 0.80191 322.213 0.80191 322.069 0.80191C321.925 0.80191 321.853 0.80191 321.781 0.80191C321.349 0.80191 320.989 0.875659 320.773 0.949405C320.557 1.0969 320.413 1.31813 320.413 1.76061C320.413 1.9081 320.413 2.05559 320.485 2.20308C320.485 2.35057 320.557 2.57181 320.701 2.86679H322.573V3.75174H322.717Z" fill="currentColor"/><path d="M327.11 10.6838C326.966 10.3888 326.822 10.0201 326.75 9.57762C326.606 9.13514 326.534 8.61893 326.534 8.10271C326.534 7.66023 326.606 7.29151 326.75 6.84903C326.894 6.4803 327.11 6.11157 327.398 5.81659C327.686 5.52161 328.046 5.30037 328.406 5.15288C328.838 5.00539 329.27 4.93164 329.846 4.93164C330.422 4.93164 330.926 5.00539 331.358 5.22662C331.79 5.44786 332.078 5.6691 332.366 6.03783C332.582 6.33281 332.798 6.70154 332.87 7.14401C333.014 7.51274 333.014 7.95522 333.014 8.32394C333.014 8.76642 332.942 9.20889 332.798 9.65136C332.654 10.0938 332.438 10.4626 332.222 10.7575C331.934 11.0525 331.646 11.3475 331.286 11.5687C330.926 11.79 330.422 11.8637 329.918 11.8637H324.95C324.734 11.8637 324.59 11.79 324.518 11.7162C324.446 11.6425 324.374 11.495 324.374 11.2738C324.374 10.9788 324.446 10.8313 324.518 10.8313C324.59 10.7575 324.806 10.7575 325.022 10.7575H327.11V10.6838ZM329.774 10.6838C330.134 10.6838 330.422 10.6101 330.638 10.4626C330.854 10.3151 331.07 10.1676 331.214 9.8726C331.358 9.65137 331.502 9.35638 331.574 9.0614C331.646 8.76642 331.646 8.47143 331.646 8.17645C331.646 7.51274 331.502 6.92278 331.142 6.55405C330.854 6.11157 330.35 5.89034 329.774 5.89034C329.558 5.89034 329.27 5.96408 329.054 6.03783C328.838 6.11157 328.622 6.25906 328.478 6.40655C328.334 6.55404 328.19 6.77528 328.046 7.07027C327.902 7.36525 327.902 7.66023 327.902 8.02896C327.902 8.32394 327.902 8.54518 327.974 8.84016C328.046 9.0614 328.046 9.35638 328.118 9.57762C328.19 9.79886 328.262 10.0201 328.334 10.1676C328.406 10.3151 328.478 10.5363 328.55 10.6101H329.774V10.6838Z" fill="currentColor"/><path d="M131.901 38.6333V26.9077H139.03V28.0876H133.413V31.9962H138.814V33.1761H133.413V37.4533H139.246V38.6333H131.901V38.6333Z" fill="currentColor"/><path d="M152.711 38.6333V33.7661C152.711 33.3974 152.711 33.1024 152.639 32.8074C152.567 32.5124 152.495 32.2912 152.351 32.07C152.207 31.8487 151.991 31.7012 151.775 31.5537C151.559 31.4062 151.199 31.3325 150.839 31.3325C150.407 31.3325 150.119 31.4062 149.831 31.5537C149.543 31.7012 149.327 31.8487 149.183 32.1437C149.039 32.3649 148.895 32.6599 148.823 32.9549C148.751 33.2499 148.751 33.6186 148.751 33.9873V38.5596H147.383V33.8399C147.383 33.4711 147.383 33.1761 147.311 32.8812C147.239 32.5862 147.167 32.2912 147.023 32.07C146.879 31.8487 146.735 31.7012 146.447 31.5537C146.231 31.4062 145.871 31.3325 145.511 31.3325C145.151 31.3325 144.791 31.4062 144.575 31.5537C144.287 31.7012 144.071 31.9225 143.927 32.1437C143.783 32.3649 143.639 32.6599 143.567 33.0287C143.495 33.3236 143.423 33.6924 143.423 33.9873V38.5596H142.054V33.1761C142.054 32.2174 142.054 31.3325 141.982 30.3738H143.351L143.423 31.7012C143.999 30.7425 144.863 30.2263 145.943 30.2263C146.591 30.2263 147.095 30.3738 147.527 30.595C147.959 30.8163 148.247 31.2588 148.535 31.9225C149.111 30.8163 150.047 30.2263 151.343 30.2263C151.919 30.2263 152.351 30.3001 152.711 30.5213C153.071 30.6688 153.359 30.9638 153.575 31.2588C153.791 31.5537 153.935 31.9225 154.007 32.3649C154.079 32.8074 154.151 33.2499 154.151 33.7661V38.5596H152.711V38.6333Z" fill="currentColor"/><path d="M157.392 28.3826V26.9077H158.976V28.3826H157.392ZM157.464 38.6333V30.4475H158.832V38.6333H157.464Z" fill="currentColor"/><path d="M166.249 31.7749C166.105 31.7749 166.033 31.7749 165.889 31.7749C165.097 31.7749 164.521 31.9962 164.16 32.4386C163.872 32.8811 163.656 33.4711 163.656 34.2823V38.707H162.288V32.8811C162.288 32.0699 162.288 31.2587 162.216 30.4475H163.584L163.656 31.7749C163.944 31.2587 164.304 30.9637 164.665 30.7425C165.025 30.5213 165.529 30.4475 166.105 30.4475C166.177 30.4475 166.249 30.4475 166.321 30.4475C166.393 30.4475 166.465 30.4475 166.537 30.4475V31.7749C166.465 31.7749 166.393 31.7749 166.249 31.7749Z" fill="currentColor"/><path d="M173.953 38.6333C173.953 38.4858 173.881 38.2646 173.881 38.0434C173.881 37.8221 173.809 37.6746 173.809 37.4534C173.449 37.9696 173.089 38.2646 172.657 38.4858C172.225 38.7071 171.721 38.7808 171.145 38.7808C170.785 38.7808 170.425 38.7071 170.065 38.6333C169.705 38.5596 169.417 38.4121 169.201 38.1909C168.912 37.9696 168.768 37.7484 168.552 37.4534C168.408 37.1584 168.336 36.7897 168.336 36.3472C168.336 35.7573 168.48 35.241 168.768 34.8723C169.056 34.5036 169.417 34.2086 169.921 34.0611C170.353 33.8399 170.857 33.7661 171.433 33.6924C171.937 33.6186 172.513 33.6186 172.945 33.6186C173.089 33.6186 173.233 33.6186 173.377 33.6186C173.521 33.6186 173.665 33.6186 173.737 33.6186V33.1024C173.737 32.4387 173.593 31.9962 173.377 31.6275C173.089 31.2588 172.657 31.1113 172.009 31.1113C171.505 31.1113 171.145 31.185 170.857 31.4063C170.569 31.6275 170.425 31.9962 170.353 32.5124H168.984C168.984 32.07 169.128 31.7012 169.272 31.4063C169.417 31.1113 169.705 30.89 169.921 30.6688C170.209 30.5213 170.497 30.3738 170.857 30.3001C171.217 30.2263 171.577 30.1526 171.937 30.1526C172.945 30.1526 173.737 30.3738 174.241 30.8163C174.745 31.2588 174.961 31.9962 174.961 33.1024V36.126C174.961 36.6422 174.961 37.1584 175.033 37.6009C175.105 38.0434 175.177 38.3384 175.177 38.5596H173.953V38.6333ZM173.665 34.5773C173.521 34.5773 173.377 34.5773 173.233 34.5773C173.089 34.5773 173.017 34.5773 172.945 34.5773C172.657 34.5773 172.297 34.5773 171.937 34.6511C171.577 34.6511 171.217 34.7986 170.857 34.8723C170.497 35.0198 170.281 35.1673 169.993 35.3885C169.777 35.6098 169.633 35.9785 169.633 36.3472C169.633 36.5685 169.705 36.7897 169.777 37.0109C169.849 37.2322 169.993 37.3797 170.137 37.5271C170.281 37.6746 170.497 37.7484 170.713 37.8221C170.929 37.8959 171.145 37.8959 171.361 37.8959C171.865 37.8959 172.297 37.8221 172.585 37.6009C172.873 37.3797 173.089 37.1584 173.233 36.8634C173.377 36.5685 173.449 36.1997 173.521 35.7573C173.665 35.3885 173.665 34.9461 173.665 34.5773Z" fill="currentColor"/><path d="M180.866 38.7071C180.218 38.7071 179.714 38.5596 179.426 38.2646C179.138 37.9696 178.922 37.4534 178.922 36.7897V31.4063H177.337V30.4476H178.922V28.8252L180.29 28.2352V30.4476H182.09V31.4063H180.29V36.1997C180.29 36.421 180.29 36.6422 180.29 36.8634C180.29 37.0109 180.362 37.1584 180.434 37.3059C180.506 37.3797 180.65 37.5272 180.794 37.5272C180.938 37.6009 181.154 37.6009 181.37 37.6009C181.514 37.6009 181.586 37.6009 181.73 37.6009C181.874 37.6009 181.946 37.6009 182.09 37.5272V38.6333C181.73 38.7071 181.298 38.7071 180.866 38.7071Z" fill="currentColor"/><path d="M185.546 34.7986V34.9461C185.546 35.3148 185.618 35.6835 185.69 36.0522C185.762 36.421 185.906 36.7159 186.122 37.0109C186.338 37.3059 186.554 37.5271 186.842 37.6746C187.13 37.8221 187.49 37.8959 187.923 37.8959C188.499 37.8959 188.931 37.7484 189.291 37.3797C189.651 37.0847 189.867 36.5685 189.939 35.9785H191.235C191.091 36.9372 190.659 37.6746 190.083 38.1171C189.507 38.5596 188.643 38.7808 187.779 38.7808C187.13 38.7808 186.626 38.7071 186.122 38.4858C185.69 38.2646 185.258 37.9696 184.97 37.6009C184.682 37.2322 184.466 36.7897 184.25 36.2735C184.106 35.7573 184.034 35.241 184.034 34.5773C184.034 33.9874 184.106 33.3974 184.25 32.8812C184.394 32.365 184.61 31.9225 184.97 31.48C185.33 31.0375 185.69 30.7426 186.122 30.5213C186.554 30.3001 187.13 30.1526 187.851 30.1526C188.499 30.1526 189.075 30.3001 189.507 30.5213C189.939 30.7426 190.299 31.1113 190.587 31.48C190.875 31.9225 191.019 32.365 191.163 32.8812C191.235 33.3974 191.307 33.9874 191.307 34.5773H185.546V34.7986ZM190.011 33.8399C190.011 33.4711 189.939 33.1762 189.867 32.8812C189.795 32.5862 189.651 32.2912 189.507 32.07C189.363 31.8487 189.147 31.6275 188.859 31.48C188.571 31.3325 188.283 31.2588 187.923 31.2588C187.562 31.2588 187.202 31.3325 186.986 31.48C186.77 31.6275 186.482 31.775 186.266 32.07C186.05 32.2912 185.906 32.5862 185.834 32.8812C185.69 33.1762 185.618 33.5449 185.618 33.8399H190.011Z" fill="currentColor"/><path d="M200.019 36.2735C200.019 36.7159 199.947 37.1584 199.731 37.4534C199.515 37.7484 199.299 38.0434 199.011 38.2646C198.723 38.4858 198.363 38.6333 197.931 38.7071C197.571 38.7808 197.139 38.8546 196.779 38.8546C196.347 38.8546 195.987 38.7808 195.555 38.7071C195.195 38.6333 194.835 38.4858 194.547 38.2646C194.259 38.0434 194.043 37.7484 193.899 37.4534C193.755 37.0847 193.683 36.7159 193.683 36.1997H195.051C195.051 36.7897 195.267 37.1584 195.555 37.4534C195.843 37.7484 196.275 37.8221 196.851 37.8221C197.067 37.8221 197.283 37.8221 197.499 37.7484C197.715 37.6746 197.931 37.6009 198.075 37.5272C198.219 37.3797 198.363 37.3059 198.507 37.0847C198.651 36.9372 198.651 36.7159 198.651 36.421C198.651 36.1997 198.579 36.0522 198.507 35.9047C198.435 35.7573 198.291 35.6098 198.147 35.536C198.003 35.3885 197.787 35.3148 197.571 35.241C197.355 35.1673 197.139 35.0935 196.923 35.0198L196.275 34.8723C195.987 34.7986 195.699 34.7248 195.411 34.5773C195.123 34.4298 194.835 34.3561 194.619 34.1349C194.403 33.9874 194.187 33.7661 194.043 33.4711C193.899 33.2499 193.827 32.8812 193.827 32.5124C193.827 32.07 193.899 31.7012 194.115 31.4063C194.331 31.1113 194.547 30.89 194.835 30.6688C195.123 30.4476 195.483 30.3738 195.843 30.3001C196.203 30.2263 196.563 30.1526 196.923 30.1526C197.355 30.1526 197.715 30.2263 198.075 30.3001C198.435 30.3738 198.723 30.5213 199.011 30.7425C199.299 30.9638 199.515 31.185 199.659 31.48C199.803 31.775 199.875 32.1437 199.947 32.6599H198.579C198.579 32.1437 198.435 31.775 198.147 31.5538C197.859 31.2588 197.499 31.185 196.995 31.185C196.851 31.185 196.635 31.185 196.419 31.2588C196.203 31.3325 196.059 31.4063 195.915 31.48C195.771 31.5538 195.627 31.7012 195.555 31.8487C195.483 31.9962 195.411 32.2175 195.411 32.4387C195.411 32.8074 195.555 33.1024 195.915 33.3236C196.275 33.5449 196.635 33.6924 197.139 33.8399L197.787 33.9874C198.147 34.0611 198.435 34.2086 198.795 34.2823C199.083 34.4298 199.371 34.5773 199.587 34.7248C199.803 34.8723 199.947 35.0935 200.091 35.3885C200.019 35.6098 200.019 35.9047 200.019 36.2735Z" fill="currentColor"/><path d="M216.004 38.6333V33.2498H210.1V38.6333H208.66V26.9077H210.1V31.9962H216.004V26.9077H217.444V38.6333H216.004Z" fill="currentColor"/><path d="M222.053 34.7986V34.9461C222.053 35.3148 222.125 35.6835 222.197 36.0522C222.269 36.421 222.413 36.7159 222.629 37.0109C222.845 37.3059 223.061 37.5271 223.349 37.6746C223.637 37.8221 223.997 37.8959 224.429 37.8959C225.005 37.8959 225.437 37.7484 225.797 37.3797C226.157 37.0847 226.373 36.5685 226.445 35.9785H227.742C227.598 36.9372 227.166 37.6746 226.589 38.1171C226.013 38.5596 225.149 38.7808 224.285 38.7808C223.637 38.7808 223.133 38.7071 222.629 38.4858C222.197 38.2646 221.765 37.9696 221.477 37.6009C221.189 37.2322 220.973 36.7897 220.757 36.2735C220.613 35.7573 220.541 35.241 220.541 34.5773C220.541 33.9874 220.613 33.3974 220.757 32.8812C220.901 32.365 221.117 31.9225 221.477 31.48C221.765 31.1113 222.197 30.7426 222.629 30.5213C223.061 30.3001 223.637 30.1526 224.357 30.1526C225.005 30.1526 225.581 30.3001 226.013 30.5213C226.445 30.7426 226.805 31.1113 227.094 31.48C227.382 31.9225 227.526 32.365 227.67 32.8812C227.742 33.3974 227.814 33.9874 227.814 34.5773H222.053V34.7986ZM226.517 33.8399C226.517 33.4711 226.445 33.1762 226.373 32.8812C226.301 32.5862 226.157 32.2912 226.013 32.07C225.869 31.8487 225.653 31.6275 225.365 31.48C225.077 31.3325 224.789 31.2588 224.429 31.2588C224.069 31.2588 223.709 31.3325 223.493 31.48C223.205 31.6275 222.989 31.775 222.773 32.07C222.557 32.2912 222.413 32.5862 222.341 32.8812C222.197 33.1762 222.125 33.5449 222.125 33.8399H226.517Z" fill="currentColor"/><path d="M235.806 38.6333C235.806 38.4858 235.734 38.2646 235.734 38.0434C235.734 37.8221 235.662 37.6746 235.662 37.4534C235.302 37.9696 234.942 38.2646 234.51 38.4858C234.078 38.7071 233.574 38.7808 232.998 38.7808C232.638 38.7808 232.278 38.7071 231.918 38.6333C231.558 38.5596 231.27 38.4121 231.054 38.1909C230.766 37.9696 230.622 37.7484 230.405 37.4534C230.261 37.1584 230.189 36.7897 230.189 36.3472C230.189 35.7573 230.333 35.241 230.621 34.8723C230.91 34.5036 231.27 34.2086 231.774 34.0611C232.206 33.8399 232.71 33.7661 233.286 33.6924C233.79 33.6186 234.366 33.6186 234.798 33.6186C234.942 33.6186 235.086 33.6186 235.23 33.6186C235.374 33.6186 235.518 33.6186 235.59 33.6186V33.1024C235.59 32.4387 235.446 31.9962 235.23 31.6275C234.942 31.2588 234.51 31.1113 233.862 31.1113C233.358 31.1113 232.998 31.185 232.71 31.4063C232.422 31.6275 232.278 31.9962 232.206 32.5124H230.838C230.838 32.07 230.982 31.7012 231.126 31.4063C231.27 31.1113 231.558 30.89 231.774 30.6688C232.062 30.5213 232.35 30.3738 232.71 30.3001C233.07 30.2263 233.43 30.1526 233.79 30.1526C234.798 30.1526 235.59 30.3738 236.094 30.8163C236.598 31.2588 236.814 31.9962 236.814 33.1024V36.126C236.814 36.6422 236.814 37.1584 236.886 37.6009C236.958 38.0434 237.03 38.3384 237.03 38.5596H235.806V38.6333ZM235.518 34.5773C235.374 34.5773 235.23 34.5773 235.158 34.5773C235.086 34.5773 234.942 34.5773 234.87 34.5773C234.582 34.5773 234.222 34.5773 233.862 34.6511C233.502 34.6511 233.142 34.7986 232.782 34.8723C232.422 35.0198 232.206 35.1673 231.918 35.3885C231.702 35.6098 231.558 35.9785 231.558 36.3472C231.558 36.5685 231.63 36.7897 231.702 37.0109C231.774 37.2322 231.918 37.3797 232.062 37.5271C232.206 37.6746 232.422 37.7484 232.638 37.8221C232.854 37.8959 233.07 37.8959 233.286 37.8959C233.79 37.8959 234.222 37.8221 234.51 37.6009C234.798 37.3797 235.014 37.1584 235.158 36.8634C235.302 36.5685 235.374 36.1997 235.446 35.7573C235.446 35.3885 235.518 34.9461 235.518 34.5773Z" fill="currentColor"/><path d="M240.271 38.6333V26.9077H241.639V38.6333H240.271Z" fill="currentColor"/><path d="M247.543 38.7071C246.895 38.7071 246.391 38.5596 246.103 38.2646C245.743 37.9696 245.599 37.4534 245.599 36.7897V31.4063H244.015V30.4476H245.599V28.8252L246.967 28.2352V30.4476H248.767V31.4063H246.967V36.1997C246.967 36.421 246.967 36.6422 246.967 36.8634C246.967 37.0109 247.039 37.1584 247.111 37.3059C247.183 37.3797 247.327 37.5272 247.471 37.5272C247.615 37.5272 247.831 37.6009 248.047 37.6009C248.191 37.6009 248.263 37.6009 248.407 37.6009C248.551 37.6009 248.623 37.6009 248.767 37.5272V38.6333C248.407 38.7071 247.975 38.7071 247.543 38.7071Z" fill="currentColor"/><path d="M256.832 38.6333V34.061C256.832 33.6923 256.832 33.3973 256.76 33.0286C256.688 32.6599 256.616 32.4386 256.544 32.1437C256.4 31.9224 256.256 31.7012 255.968 31.5537C255.752 31.4062 255.391 31.3325 254.959 31.3325C254.527 31.3325 254.239 31.4062 253.951 31.5537C253.663 31.7012 253.447 31.9224 253.303 32.2174C253.159 32.5124 253.015 32.8074 252.943 33.1761C252.871 33.5448 252.799 33.9136 252.799 34.2823V38.6333H251.431V26.9077H252.799V31.7012C253.087 31.2587 253.447 30.89 253.879 30.6687C254.311 30.4475 254.815 30.3 255.391 30.3C255.896 30.3 256.4 30.3738 256.76 30.5213C257.12 30.6687 257.408 30.89 257.624 31.185C257.84 31.4799 257.984 31.7749 258.128 32.2174C258.2 32.5861 258.272 33.0286 258.272 33.5448V38.6333H256.832Z" fill="currentColor"/><path d="M274.977 35.3885C274.977 35.9785 274.833 36.5684 274.617 36.9372C274.329 37.3796 274.041 37.7484 273.609 38.0434C273.177 38.3383 272.745 38.4858 272.241 38.6333C271.737 38.7808 271.233 38.8546 270.657 38.8546C270.153 38.8546 269.649 38.7808 269.145 38.7071C268.641 38.6333 268.281 38.4121 267.921 38.1171C267.561 37.8221 267.273 37.5271 267.057 37.0847C266.841 36.6422 266.697 36.126 266.625 35.536H268.137C268.137 35.9047 268.209 36.1997 268.353 36.4947C268.497 36.7897 268.713 37.0109 268.929 37.1584C269.145 37.3059 269.433 37.4534 269.721 37.5271C270.009 37.6009 270.369 37.6746 270.657 37.6746C270.945 37.6746 271.305 37.6009 271.593 37.5271C271.881 37.4534 272.241 37.3059 272.457 37.1584C272.745 37.0109 272.961 36.7897 273.105 36.4947C273.249 36.1997 273.321 35.9047 273.321 35.536C273.321 35.241 273.249 34.946 273.105 34.7248C272.961 34.5036 272.817 34.2823 272.601 34.1348C272.385 33.9873 272.169 33.8399 271.881 33.6924C271.593 33.5449 271.305 33.4711 271.017 33.3974L270.009 33.1024C269.577 32.9549 269.217 32.8074 268.785 32.6599C268.425 32.5124 268.065 32.2912 267.705 32.07C267.417 31.8487 267.129 31.5537 266.985 31.185C266.769 30.8163 266.697 30.4476 266.697 29.9313C266.697 29.3414 266.841 28.8251 267.057 28.4564C267.273 28.0877 267.561 27.719 267.993 27.424C268.353 27.129 268.785 26.9815 269.289 26.834C269.793 26.6865 270.225 26.6865 270.729 26.6865C271.233 26.6865 271.665 26.7603 272.097 26.834C272.529 26.9078 272.961 27.129 273.321 27.3502C273.681 27.5715 273.969 27.8665 274.185 28.2352C274.401 28.6039 274.545 29.1201 274.545 29.6363H273.033C273.033 29.2676 272.889 29.0464 272.817 28.7514C272.745 28.4564 272.529 28.3089 272.313 28.1614C272.097 28.0139 271.881 27.9402 271.593 27.8665C271.305 27.7927 271.017 27.7927 270.729 27.7927C270.441 27.7927 270.153 27.7927 269.865 27.8665C269.577 27.9402 269.289 28.0139 269.073 28.2352C268.857 28.3827 268.641 28.6039 268.497 28.8251C268.353 29.0464 268.281 29.3414 268.281 29.7101C268.281 30.0051 268.353 30.2263 268.497 30.3738C268.641 30.595 268.785 30.7425 268.929 30.89C269.145 31.0375 269.361 31.185 269.577 31.2588C269.793 31.3325 270.009 31.48 270.225 31.5537L271.521 31.9962C271.953 32.1437 272.313 32.2912 272.745 32.4387C273.105 32.5862 273.465 32.8074 273.825 33.0287C274.113 33.2499 274.401 33.5449 274.545 33.9136C274.833 34.4298 274.977 34.8723 274.977 35.3885Z" fill="currentColor"/><path d="M278.721 34.7986V34.9461C278.721 35.3148 278.793 35.6835 278.865 36.0522C278.937 36.421 279.081 36.7159 279.297 37.0109C279.513 37.3059 279.729 37.5271 280.017 37.6746C280.305 37.8221 280.665 37.8959 281.097 37.8959C281.673 37.8959 282.105 37.7484 282.465 37.3797C282.825 37.0847 283.041 36.5685 283.113 35.9785H284.41C284.266 36.9372 283.834 37.6746 283.257 38.1171C282.681 38.5596 281.817 38.7808 280.953 38.7808C280.305 38.7808 279.801 38.7071 279.297 38.4858C278.865 38.2646 278.433 37.9696 278.145 37.6009C277.857 37.2322 277.641 36.7897 277.425 36.2735C277.281 35.7573 277.209 35.241 277.209 34.5773C277.209 33.9874 277.281 33.3974 277.425 32.8812C277.569 32.365 277.785 31.9225 278.145 31.48C278.433 31.1113 278.865 30.7426 279.297 30.5213C279.729 30.3001 280.305 30.1526 281.025 30.1526C281.673 30.1526 282.249 30.3001 282.681 30.5213C283.113 30.7426 283.474 31.1113 283.762 31.48C284.05 31.9225 284.194 32.365 284.338 32.8812C284.41 33.3974 284.482 33.9874 284.482 34.5773H278.721V34.7986ZM283.185 33.8399C283.185 33.4711 283.113 33.1762 283.041 32.8812C282.969 32.5862 282.825 32.2912 282.681 32.07C282.537 31.8487 282.321 31.6275 282.033 31.48C281.745 31.3325 281.457 31.2588 281.097 31.2588C280.737 31.2588 280.377 31.3325 280.161 31.48C279.873 31.6275 279.657 31.775 279.441 32.07C279.225 32.2912 279.081 32.5862 279.009 32.8812C278.865 33.1762 278.793 33.5449 278.793 33.8399H283.185Z" fill="currentColor"/><path d="M291.395 31.7749C291.251 31.7749 291.179 31.7749 291.035 31.7749C290.243 31.7749 289.667 31.9962 289.306 32.4386C289.018 32.8811 288.802 33.4711 288.802 34.2823V38.707H287.434V32.8811C287.434 32.0699 287.434 31.2587 287.362 30.4475H288.73L288.802 31.7749C289.09 31.2587 289.45 30.9637 289.811 30.7425C290.171 30.5213 290.675 30.4475 291.251 30.4475C291.323 30.4475 291.395 30.4475 291.467 30.4475C291.539 30.4475 291.611 30.4475 291.683 30.4475V31.7749C291.611 31.7749 291.467 31.7749 291.395 31.7749Z" fill="currentColor"/><path d="M297.659 38.6333H296.219L292.979 30.4475H294.563L297.083 37.2321L299.603 30.4475H301.043L297.659 38.6333Z" fill="currentColor"/><path d="M303.204 28.3826V26.9077H304.788V28.3826H303.204ZM303.276 38.6333V30.4475H304.644V38.6333H303.276Z" fill="currentColor"/><path d="M314.436 37.2322C314.22 37.6009 314.004 37.8959 313.716 38.1171C313.428 38.3383 313.068 38.5596 312.636 38.6333C312.204 38.7808 311.844 38.7808 311.34 38.7808C310.692 38.7808 310.116 38.7071 309.684 38.4858C309.18 38.2646 308.82 37.9696 308.46 37.6009C308.1 37.2322 307.884 36.7897 307.74 36.2735C307.596 35.7573 307.452 35.1673 307.452 34.5773C307.452 33.9136 307.524 33.3974 307.74 32.8074C307.956 32.2175 308.172 31.775 308.46 31.4063C308.82 31.0375 309.18 30.6688 309.684 30.4476C310.188 30.2263 310.764 30.0789 311.412 30.0789C312.348 30.0789 313.068 30.3001 313.644 30.8163C314.22 31.2588 314.58 31.9962 314.652 32.9549H313.284C313.212 32.365 313.068 31.9225 312.708 31.5538C312.348 31.2588 311.916 31.0375 311.34 31.0375C310.836 31.0375 310.476 31.1113 310.116 31.3325C309.828 31.5538 309.54 31.775 309.324 32.07C309.108 32.365 308.964 32.7337 308.892 33.1762C308.82 33.5449 308.748 33.9874 308.748 34.4298C308.748 34.7986 308.82 35.241 308.892 35.6098C308.964 35.9785 309.108 36.3472 309.324 36.6422C309.54 36.9372 309.756 37.2322 310.044 37.3797C310.332 37.5271 310.692 37.6746 311.196 37.6746C311.772 37.6746 312.276 37.5272 312.636 37.1584C312.996 36.7897 313.212 36.3472 313.212 35.6835H314.508H314.58C314.724 36.421 314.652 36.8634 314.436 37.2322Z" fill="currentColor"/><path d="M318.252 34.7986V34.9461C318.252 35.3148 318.324 35.6835 318.396 36.0522C318.468 36.421 318.612 36.7159 318.828 37.0109C319.044 37.3059 319.26 37.5271 319.548 37.6746C319.836 37.8221 320.197 37.8959 320.629 37.8959C321.205 37.8959 321.637 37.7484 321.997 37.3797C322.357 37.0847 322.573 36.5685 322.645 35.9785H323.941C323.797 36.9372 323.365 37.6746 322.789 38.1171C322.213 38.5596 321.349 38.7808 320.485 38.7808C319.836 38.7808 319.332 38.7071 318.828 38.4858C318.396 38.2646 317.964 37.9696 317.676 37.6009C317.388 37.2322 317.172 36.7897 316.956 36.2735C316.812 35.7573 316.74 35.241 316.74 34.5773C316.74 33.9874 316.812 33.3974 316.956 32.8812C317.1 32.365 317.316 31.9225 317.676 31.48C317.964 31.1113 318.396 30.7426 318.828 30.5213C319.26 30.3001 319.836 30.1526 320.557 30.1526C321.205 30.1526 321.781 30.3001 322.213 30.5213C322.645 30.7426 323.005 31.1113 323.293 31.48C323.581 31.9225 323.725 32.365 323.869 32.8812C323.941 33.3974 324.013 33.9874 324.013 34.5773H318.252V34.7986ZM322.717 33.8399C322.717 33.4711 322.645 33.1762 322.573 32.8812C322.501 32.5862 322.357 32.2912 322.213 32.07C322.069 31.8487 321.853 31.6275 321.565 31.48C321.277 31.3325 320.989 31.2588 320.629 31.2588C320.269 31.2588 319.908 31.3325 319.692 31.48C319.404 31.6275 319.188 31.775 318.972 32.07C318.756 32.2912 318.612 32.5862 318.54 32.8812C318.396 33.1762 318.324 33.5449 318.324 33.8399H322.717Z" fill="currentColor"/><path d="M332.726 36.2735C332.726 36.7159 332.654 37.1584 332.438 37.4534C332.222 37.7484 332.006 38.0434 331.718 38.2646C331.43 38.4858 331.07 38.6333 330.638 38.7071C330.278 38.7808 329.846 38.8546 329.486 38.8546C329.054 38.8546 328.694 38.7808 328.262 38.7071C327.902 38.6333 327.542 38.4858 327.254 38.2646C326.966 38.0434 326.75 37.7484 326.606 37.4534C326.462 37.1584 326.39 36.7159 326.39 36.1997H327.758C327.758 36.7897 327.974 37.1584 328.262 37.4534C328.55 37.7484 328.982 37.8221 329.558 37.8221C329.774 37.8221 329.99 37.8221 330.206 37.7484C330.422 37.6746 330.638 37.6009 330.782 37.5272C330.926 37.3797 331.07 37.3059 331.214 37.0847C331.358 36.9372 331.358 36.7159 331.358 36.421C331.358 36.1997 331.286 36.0522 331.214 35.9047C331.142 35.7573 330.998 35.6098 330.854 35.536C330.71 35.3885 330.494 35.3148 330.278 35.241C330.062 35.1673 329.846 35.0935 329.63 35.0198L328.982 34.8723C328.694 34.7986 328.406 34.7248 328.118 34.5773C327.83 34.5036 327.542 34.3561 327.326 34.1349C327.11 33.9874 326.894 33.7661 326.75 33.4711C326.606 33.2499 326.534 32.8812 326.534 32.5124C326.534 32.07 326.606 31.7012 326.822 31.4063C327.038 31.1113 327.254 30.89 327.542 30.6688C327.83 30.4476 328.19 30.3738 328.55 30.3001C328.91 30.2263 329.27 30.1526 329.63 30.1526C330.062 30.1526 330.422 30.2263 330.782 30.3001C331.142 30.3738 331.43 30.5213 331.718 30.7425C332.006 30.9638 332.222 31.185 332.366 31.48C332.51 31.775 332.582 32.1437 332.654 32.6599H331.286C331.286 32.1437 331.142 31.775 330.854 31.5538C330.566 31.2588 330.206 31.185 329.702 31.185C329.558 31.185 329.342 31.185 329.126 31.2588C328.91 31.3325 328.766 31.4063 328.622 31.48C328.478 31.5538 328.334 31.7012 328.19 31.8487C328.118 31.9962 328.046 32.2175 328.046 32.4387C328.046 32.8074 328.19 33.1024 328.55 33.3236C328.91 33.5449 329.27 33.6924 329.774 33.8399L330.422 33.9874C330.782 34.0611 331.07 34.2086 331.43 34.2823C331.718 34.4298 332.006 34.5773 332.222 34.7248C332.438 34.8723 332.582 35.0935 332.726 35.3885C332.87 35.6835 332.726 35.9047 332.726 36.2735Z" fill="currentColor"/></svg>';
+const ICONS = {
+  ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
+  chev:'<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+  house:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>',
+  finger:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>',
+  dna:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10 16 1.5 1.5"/><path d="m14 8-1.5-1.5"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="m16.5 10.5 1 1"/><path d="m17 6-2.891-2.891"/><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="m20 9 .891.891"/><path d="M3.109 14.109 4 15"/><path d="m6.5 12.5 1 1"/><path d="m7 18 2.891 2.891"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>',
+  activity:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>',
+  landmark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>',
+  telescope:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44"/><path d="m13.56 11.747 4.332-.924"/><path d="m16 21-3.105-6.21"/><path d="M16.485 5.94a2 2 0 0 1 1.455-2.174l1.09-.29a1 1 0 0 1 1.32.79l1.5 6a1 1 0 0 1-.76 1.24l-1.09.29a2 2 0 0 1-2.4-1.5z"/><path d="m6.158 8.633 1.114 4.456"/><path d="m8 21 3.105-6.21"/><circle cx="12" cy="13" r="2"/></svg>',
+  chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>',
+  msgs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>',
+  file:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>',
+  cpu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg>',
+  trend:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
+  users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>',
+  scale:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>',
+  brain:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></svg>',
+  heartpulse:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>',
+  monitor:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>',
+  sprout:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>',
+  anchor:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>',
+  vr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"/><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/></svg>',
+  sparkles:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.287-1.288L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.287Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>',
+  trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>',
+  grad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>',
+  menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>'
+};
+const AXCOL = ['#78AC89','#8FB9D9','#C9A7E8','#F2C57C','#F19A8E'];
+const AXICON = ['users','cpu','dna','trophy','grad'];
+const DIMICON = ['heartpulse','brain','shield','monitor'];
+const axCell = (axi,name) => `<span class="axi" style="color:${AXCOL[axi]}">${ICONS[AXICON[axi]]}</span>${esc(name)}`;
+
+
+/* 2027-2029 strategic-cycle projects (codes follow the approved list order) */
+const PROJECTS = {
+ P01:{axis:2,prev:['G16','G20'],ar:'تطوير منظومة التجربة الرقمية الموحدة (تمكين المتعاملين)',en:'Unified digital experience platform (customer empowerment)'},
+ P02:{axis:1,prev:[],ar:'تطوير منظومة التموين والمستودعات الذكية',en:'Smart supply and warehousing system'},
+ P03:{axis:5,prev:['G12','G15'],ar:'تأهيل منشآت المؤسسة لتصبح مراكز تعليمية',en:'Qualifying EHS facilities as educational centres'},
+ P04:{axis:2,prev:['G19'],ar:'تطوير البنية التحتية والأمن السيبراني الداعمة للذكاء الاصطناعي',en:'AI-enabling infrastructure and cybersecurity'},
+ P05:{axis:2,prev:['G21'],ar:'تطوير منصة جمع وتحليل البيانات الضخمة',en:'Big-data collection and analytics platform'},
+ P06:{axis:2,prev:['G08'],ar:'استخدام الذكاء التوليدي في الخدمات الرئيسية',en:'Generative AI in key services'},
+ P07:{axis:1,prev:['G02'],ar:'تعزيز الصحة الفموية والوقاية من أمراض الفم والأسنان',en:'Oral health and dental disease prevention'},
+ P08:{axis:1,prev:['G06'],ar:'مشروع تمكين صحة اليافعين',en:'Adolescent health empowerment'},
+ P09:{axis:1,prev:['G01'],ar:'إطلاق عيادة العمر الصحي المديد',en:'Healthy longevity clinic'},
+ P10:{axis:1,prev:['G03'],ar:'تعزيز ريادة المنظومة الخدمية للصحة النفسية',en:'Leadership of the mental-health service system'},
+ P11:{axis:1,prev:['G01','G02'],ar:'إطلاق مشروع صحة السكان',en:'Population health project'},
+ P12:{axis:3,prev:['G02'],ar:'برنامج السرطان الشامل',en:'Comprehensive cancer programme'},
+ P13:{axis:1,prev:['G03'],ar:'تعزيز الخدمات التخصصية في مجال الرعاية النفسية',en:'Specialised psychiatric care services'},
+ P14:{axis:4,prev:['G13'],ar:'مراكز الامتياز التخصصية',en:'Specialised centres of excellence'},
+ P15:{axis:3,prev:['G21'],ar:'الطب الشخصي (بصمتي العلاجية)',en:'Personalised medicine (My Therapeutic Fingerprint)'},
+ P16:{axis:4,prev:['G18','G04'],ar:'تطبيق نموذج الرعاية الصحية المبنية على القيمة (Value Based Health Care)',en:'Value-Based Health Care model'},
+ P17:{axis:5,prev:['G07'],ar:'تعزيز تميز وكفاءة الخدمات التمريضية',en:'Nursing excellence and efficiency'},
+ P18:{axis:1,prev:['G13'],ar:'تعزيز تطبيقات وممارسات سلامة وتمكين المرضى',en:'Patient safety and empowerment practices'},
+ P19:{axis:2,prev:['G09'],ar:'تطوير المنظومة الذكية لإدارة التبرع بالدم وتعزيز مأمونيته',en:'Smart blood-donation management and safety'},
+ P20:{axis:2,prev:['G10'],ar:'الرعاية الدوائية الذكية عن بعد',en:'Smart remote pharmaceutical care'},
+ P21:{axis:2,prev:['G08'],ar:'مشروع توحيد وتحسين عمليات التصوير التشخيصي',en:'Standardising and improving diagnostic imaging'},
+ P22:{axis:1,prev:['G05'],ar:'تطوير منظومة غياث للمرونة والاستجابة الذكية',en:'"Ghiyath" smart resilience and response system'},
+ P23:{axis:1,prev:['G05'],ar:'تعزيز منظومة الاستجابة الطبية لحوادث المواد الخطرة الملوثة CBRNE',en:'Medical response to hazardous CBRNE incidents'},
+ P24:{axis:1,prev:['G16'],ar:'تطوير خدمات النقل الطبي للمرضى',en:'Medical patient-transport services'},
+ P25:{axis:4,prev:['G14'],ar:'تطوير المرافق الصحية الذكية والمستدامة',en:'Smart and sustainable health facilities'},
+};
+
+/* Transformational projects (11) — by cycle */
+const TPROJECTS = {
+ T01:{cy:'2022-2023',axis:1,sigs:['TRD-07','SIG-10'],ar:'مشروع الصحة النفسية المجتمعية',en:'Community Mental Health Project'},
+ T02:{cy:'2022-2023',axis:2,sigs:['SIG-02','TRD-04'],ar:'مشروع الرعاية الصحية الافتراضية',en:'Virtual Health Care Project'},
+ T03:{cy:'2022-2023',axis:4,sigs:['TRD-03'],ar:'نظام إدارة دورة الإيرادات المتكامل (RCM)',en:'Integrated Revenue Cycle Management System (RCM)'},
+ T04:{cy:'2023-2024',axis:1,sigs:['TRD-04','TRD-09'],ar:'مركز الرعاية الأولية الافتراضي',en:'Virtual Primary Care Center'},
+ T05:{cy:'2023-2024',axis:3,sigs:['TRD-02','SIG-11'],ar:'الطب الشخصي',en:'Personalized Medicine'},
+ T06:{cy:'2024-2025',axis:3,sigs:['TRD-01','TRD-05','TRD-06'],ar:'توظيف الذكاء الاصطناعي في التشخيص الاستباقي لهشاشة العظام',en:'Deploying AI in proactive diagnosis of osteoporosis'},
+ T07:{cy:'2024-2025',axis:1,sigs:['TRD-10','TRD-09'],ar:'برنامج التميز في رعاية مرضى السكري',en:'Excellence Program in Diabetes Patient Care'},
+ T08:{cy:'2024-2025',axis:2,sigs:['SIG-12','TRD-01','SIG-06'],ar:'نظام مراقبة استخدام مضادات الميكروبات بالذكاء الاصطناعي',en:'AI-powered antimicrobial-use monitoring system'},
+ T09:{cy:'2025-2026',axis:3,sigs:['TRD-02','TRD-05'],ar:'الفحص الجيني لحديثي الولادة',en:'Genetic Screening for Newborns'},
+ T10:{cy:'2025-2026',axis:3,sigs:['TRD-01','TRD-05'],ar:'الكشف المبكر عن سرطان الرئة باستخدام الذكاء الاصطناعي',en:'Early Detection of Lung Cancer Using AI'},
+ T11:{cy:'2025-2026',axis:2,sigs:['SIG-02','TRD-04','SIG-05'],ar:'الرعاية العاجلة الافتراضية',en:'Virtual Urgent Care'},
+};
+/* 2023-2026 strategic-cycle projects (codes follow the list order) */
+const GPROJECTS = {
+ G01:{axis:1,sigs:['TRD-05','TRD-06','TRD-10'],ar:'منظومة الصحة العامة',en:'Public health system'},
+ G02:{axis:1,sigs:['TRD-05','TRD-10'],ar:'تطوير برامج الصحة العامة والتطعيمات',en:'Developing public health and vaccination programmes'},
+ G03:{axis:1,sigs:['TRD-07','SIG-10'],ar:'خدمات الصحة النفسية الرقمية',en:'Digital mental health services'},
+ G04:{axis:1,sigs:['TRD-04','TRD-09'],ar:'الرعاية الصحية المتكاملة',en:'Integrated healthcare'},
+ G05:{axis:1,sigs:['SIG-03','SIG-08'],ar:'بناء نظام رقمي لإدارة الأزمات والكوارث والطوارئ',en:'Digital system for managing crises, disasters and emergencies'},
+ G06:{axis:1,sigs:['TRD-05'],ar:'بناء منظومة صحة الطفل واليافعين',en:'Child and adolescent health system'},
+ G07:{axis:5,sigs:['TRD-08'],ar:'تطبيق برنامج ماغنت (MAGNET)',en:'Application of the MAGNET programme'},
+ G08:{axis:2,sigs:['SIG-02'],ar:'تطوير الخدمات الصحية وتبني أحدث التقنيات',en:'Developing healthcare services and adopting the latest technologies'},
+ G09:{axis:2,sigs:['SIG-04'],ar:'بناء القدرات والأنظمة المؤسسية والخدمية للتبرع بالدم ونقله',en:'Institutional and service systems for blood donation and transfusion'},
+ G10:{axis:2,sigs:['TRD-01','SIG-11','SIG-12'],ar:'الابتكار واستخدام التقنيات المتقدمة والذكاء الاصطناعي في الخدمات الصيدلانية',en:'Innovation, advanced technologies and AI in pharmaceutical services'},
+ G11:{axis:1,sigs:['TRD-06'],ar:'إعادة التأهيل والعلاج الطبيعي',en:'Physical therapy rehabilitation'},
+ G12:{axis:5,sigs:['TRD-08','TRD-11'],ar:'تأهيل منشآت المؤسسة لتصبح مراكز تعليمية',en:'Rehabilitating EHS facilities to become educational centres'},
+ G13:{axis:4,sigs:['TRD-03'],ar:'تطوير برامج التميز',en:'Development of excellence programmes'},
+ G14:{axis:4,sigs:['TRD-03'],ar:'الشراكة مع القطاع الخاص وفق متطلبات إطار الشراكة بين القطاعين',en:'Partnership with the private sector under the PPP framework'},
+ G15:{axis:5,sigs:['TRD-08'],ar:'منظومة استقطاب وتطوير الكفاءات الصحية والطبية التخصصية النادرة وتعزيز بيئة العمل',en:'Attracting and developing rare specialised health competencies and enhancing the work environment'},
+ G16:{axis:2,sigs:['SIG-02','TRD-04'],ar:'تطوير منظومة خدمات متكاملة ومرنة',en:'An integrated and flexible service system'},
+ G17:{axis:2,sigs:['SIG-02'],ar:'تعزيز المنظومة الرقمية للتطوير المؤسسي والأداء',en:'Digital system for institutional development and performance'},
+ G18:{axis:4,sigs:['TRD-03','TRD-01'],ar:'التخطيط المالي باستخدام التقنيات الحديثة والذكاء الاصطناعي',en:'Financial planning using modern technologies and AI'},
+ G19:{axis:2,sigs:['SIG-03'],ar:'تأسيس منظومة رفع الجاهزية للتعامل مع الكوارث المرتبطة بأمن المعلومات',en:'Readiness system for information-security disasters'},
+ G20:{axis:2,sigs:['SIG-07','SIG-02'],ar:'تطوير الأنظمة والتطبيقات الرقمية وتعزيز تكاملها',en:'Developing digital systems and applications and enhancing their integration'},
+ G21:{axis:2,sigs:['SIG-07','SIG-05','TRD-11'],ar:'بناء أنظمة عمل لإدارة البيانات الضخمة والبحوث الصحية',en:'Work systems for big-data management and health research'},
+ G22:{axis:5,sigs:['TRD-11'],ar:'تعزيز ثقافة الابتكار المؤسسي',en:'Fostering a culture of institutional innovation'},
+};
+
+/* PESTEL future-shaping drivers — impact x uncertainty (source: UAE Gov Annual Meetings 2019, Future Trends in Society 2031) */
+const DRIVERS = [
+ {id:'tech', x:8,  y:14, hot:1, ic:'cpu', ar:{name:'التكنولوجيا',desc:'الذكاء الاصطناعي والجينوم والأجهزة الذكية والطباعة الحيوية تعيد تشكيل التشخيص والعلاج ونماذج تقديم الخدمة بوتيرة أسرع من قدرة الأنظمة على التكيف.'}, en:{name:'Technology',desc:'AI, genomics, smart devices and bioprinting are reshaping diagnosis, treatment and delivery models faster than systems can adapt.'}, sigs:['TRD-01','SIG-05','SIG-07','SIG-09','SIG-11']},
+ {id:'econ', x:13, y:23, hot:1, ic:'trend', ar:{name:'الاقتصاد',desc:'ضغوط الإنفاق الصحي والتضخم وتحول نماذج التمويل نحو القيمة والمخرجات بدلاً من حجم الخدمات.'}, en:{name:'Economy',desc:'Health-spending pressure, inflation, and funding models shifting towards value and outcomes rather than service volume.'}, sigs:['TRD-03']},
+ {id:'soc',  x:20, y:29, ic:'users', ar:{name:'المجتمع',desc:'الشيخوخة والأمراض المزمنة والصحة النفسية وتغير توقعات الأفراد نحو رعاية شخصية متمركزة حولهم.'}, en:{name:'Society',desc:'Ageing, chronic disease, mental health, and shifting expectations towards personalised, people-centred care.'}, sigs:['TRD-06','TRD-07','TRD-09','TRD-10','SIG-10']},
+ {id:'env',  x:23, y:38, ic:'leaf', ar:{name:'البيئة',desc:'التغير المناخي وموجات الحر والأحداث البيئية المتطرفة تضغط على الصحة العامة واستمرارية المرافق.'}, en:{name:'Environment',desc:'Climate change, heatwaves and extreme environmental events pressure public health and facility continuity.'}, sigs:['TRD-12','SIG-03']},
+ {id:'pol',  x:37, y:30, ic:'landmark', ar:{name:'السياسة',desc:'الأزمات الجيوسياسية المتزامنة وتحولات السياسات الصحية الوطنية والعالمية وأنماط التعاون الدولي.'}, en:{name:'Politics',desc:'Concurrent geopolitical crises, shifts in national and global health policy, and patterns of international cooperation.'}, sigs:['SIG-03','TRD-04']},
+ {id:'leg',  x:56, y:14, ic:'scale', ar:{name:'القانوني',desc:'الأطر التنظيمية للذكاء الاصطناعي والبيانات الصحية والمساءلة السريرية تتحول إلى شرط للتبني والتشغيل.'}, en:{name:'Legal',desc:'Regulatory frameworks for AI, health data and clinical accountability are becoming a condition of adoption and operation.'}, sigs:['SIG-06','SIG-04']},
+
+];
+
+/* Technology x Economy scenarios (econ: 0 low / 1 high, tech: 0 low / 1 high) */
+const SCEN = [
+ {id:'stag', econ:0, tech:0, ic:'anchor', ar:{name:'الجمود السلبي',k:'اقتصاد منخفض × تكنولوجيا منخفضة'}, en:{name:'Negative Stagnation',k:'Low economy \u00d7 low technology'},
+  d:[
+   {ar:{p:['أجسام قوية بسبب اعتماد الأعمال على النشاط الجسمي.'],n:['انتشار أوسع لظاهرة التدخين.','ضعف الرعاية الصحية المقدمة للأمراض المزمنة وأمراض الشيخوخة بسبب ضعف قنوات وإمكانيات تقديم الخدمة.']},en:{p:['Strong bodies, as work depends on physical activity.'],n:['Wider spread of smoking.','Weak care for chronic and geriatric diseases due to limited delivery channels and capabilities.']}},
+   {ar:{p:['التفاعل الأسري والاجتماعي عامل مهم في تعزيز الصحة النفسية والوقاية من الكثير من الأعراض.'],n:['بسبب الضعف الاقتصادي، ربما يؤدي ذلك للضغط النفسي وما ينتج عنه من اكتئاب وتحديات نفسية.']},en:{p:['Family and social interaction strengthens mental health and prevents many symptoms.'],n:['Economic weakness may drive psychological pressure, depression and mental challenges.']}},
+   {ar:{p:['مستوى مناعة جيد وذلك بسبب طبيعة الحياة التي فيها تعرض للطبيعة والبيئة.'],n:['سرعة انتشار الأوبئة بسبب التفاعل الاجتماعي والتجاري النشط.']},en:{p:['Good immunity levels due to a lifestyle exposed to nature and the environment.'],n:['Rapid spread of epidemics due to active social and commercial interaction.']}},
+   {ar:{p:['استمرار المنصات التقليدية (العيادات والمستشفيات) باعتبارها المنصة الأساسية في تقديم الخدمات.','الحضور المباشر هو الطريقة المعتمدة لطلب وتقديم الخدمة.'],n:[]},en:{p:['Traditional platforms (clinics and hospitals) remain the primary service platform.','In-person attendance is the standard way to request and deliver services.'],n:[]}}
+  ]},
+ {id:'nat', econ:1, tech:0, ic:'sprout', ar:{name:'التطور الطبيعي',k:'اقتصاد عالٍ × تكنولوجيا منخفضة'}, en:{name:'Natural Evolution',k:'High economy \u00d7 low technology'},
+  d:[
+   {ar:{p:['استمرار النشاط الجسدي المرتبط بالعمل والحياة (بالرغم من انخفاض معدلاته عن الوضع القائم حالياً).','توفر العلاجات للأمراض السارية والأمراض المزمنة.','ارتفاع لجودة الحياة ومعدل العمر الإنتاجي الافتراضي.','انتشار ثقافة الصحة والمحافظة على العادات الصحية الجيدة.','وجود خيارات الغذاء الصحي وتوافره لفئات المجتمع القادرة.'],n:['زيادة معدلات الأمراض المزمنة وأمراض الشيخوخة.','انتشار الأغذية والمنتجات غير الصحية.']},en:{p:['Work- and life-related physical activity continues (though below current levels).','Treatments available for communicable and chronic diseases.','Higher quality of life and productive life expectancy.','A widespread health culture and good health habits.','Healthy food options available to able community groups.'],n:['Rising chronic and geriatric disease rates.','Spread of unhealthy foods and products.']}},
+   {ar:{p:['انتشار الوعي بأهمية الصحة النفسية والمؤثرات التي تعزز أو تقلل من الحصانة والأعراض المرتبطة بها.','وجود فرص التفاعل المجتمعي والأسري الإيجابي.'],n:['ضعف التوازن بين الحياة العملية والحياة الشخصية الاجتماعية.','زيادة الضغط النفسي وانتشار الأمراض النفسية.']},en:{p:['Widespread awareness of mental health and of what strengthens or weakens resilience.','Opportunities for positive community and family interaction.'],n:['Weak balance between work and personal social life.','Rising psychological pressure and spread of mental illness.']}},
+   {ar:{p:['تطور آليات ومنهجيات عمل إدارة الأوبئة والأمراض المعدية بسرعة واستجابة سريعة.','تطور المعرفة والبحوث الفعّالة للتعامل مع الأمراض المعدية والأوبئة.'],n:['انخفاض مستوى المناعة الفردية من الأوبئة والأمراض.','ظهور وانتشار أوبئة مستجدة.','الأثر الكبير على الأعمال والحياة الاجتماعية في حال الحاجة لإجراءات الحظر والإجراءات الوقائية المختلفة.']},en:{p:['Rapidly evolving epidemic- and infectious-disease-management mechanisms with fast response.','Advancing knowledge and effective research on infectious diseases and epidemics.'],n:['Lower individual immunity to epidemics and disease.','Emergence and spread of new epidemics.','Major impact on business and social life if lockdowns and preventive measures are needed.']}},
+   {ar:{p:['استمرار الممارسات الصحية والعلاقة الحالية بشكل أساسي مع توسع نطاق هذه الخدمات بشكل واسع.','تحول جزئي للخدمات عن بعد والخدمات الذكية في المنظومة الصحية والطبية.','توفر خدمات صحية وعلاجية متخصصة بما يتوافق مع الاحتياجات للمعنيين.','الاعتماد على المنظومة التقليدية بشكل أساسي (الطبيب والممرضة والمستشفى والعيادة) في الخدمات.'],n:['التباين في الوصول للخدمات الصحية والعلاجية بحسب القدرة المادية وبحسب الموقع الجغرافي.','التركيز على الأمراض والممارسات العلاجية وليس الممارسات الوقائية.']},en:{p:['Current health practices and relationships continue, with wide expansion of services.','Partial shift to remote and smart services in the health and medical system.','Specialised health and treatment services matching stakeholder needs.','Core reliance on the traditional system (doctor, nurse, hospital, clinic).'],n:['Unequal access to health and treatment services by financial capacity and geography.','Focus on disease and curative rather than preventive practice.']}}
+  ]},
+ {id:'meta', econ:0, tech:1, ic:'vr', ar:{name:'العالم الافتراضي (ميتافيرس)',k:'اقتصاد منخفض × تكنولوجيا عالية'}, en:{name:'The Virtual World (Metaverse)',k:'Low economy \u00d7 high technology'},
+  d:[
+   {ar:{p:['سهولة الحصول على الخدمات العلاجية والصحة العامة من خلال منصات العمل.','توفر فرص وخيارات الخدمات الاستباقية للصحة الجسدية.','وجود فرص الخدمات الصحية عن بعد والسياحة العلاجية الافتراضية.','زيادة معدلات الأعمال المنتجة لأفراد المجتمع.'],n:['زيادة معدلات الأمراض المزمنة وأمراض الشيخوخة.','قلة النشاط الجسمي بسبب طبيعة العمل ووسائل التنقل والتفاعل الاجتماعي.','زيادة نسبة السمنة والسمنة المفرطة في المجتمعات وما يترتب عليها من تحديات صحية.','انخفاض معدل الخصوبة في المجتمع وانخفاض التعداد السكاني الطبيعي.']},en:{p:['Easy access to treatment and public-health services through work platforms.','Proactive physical-health service options.','Remote health services and virtual medical tourism.','Higher productive-work rates for community members.'],n:['Rising chronic and geriatric disease rates.','Little physical activity due to the nature of work, transport and social interaction.','Rising obesity and severe obesity with their health consequences.','Falling fertility and natural population growth.']}},
+   {ar:{p:['سهولة الحصول على خدمات الصحة النفسية عن بعد وتمكين متابعة التشخيص والدعم الافتراضي.','وجود أدوات وتقنيات تخفيف التوتر مثل السفر الافتراضي.'],n:['زيادة الضغط بسبب تغلغل التقنية لمجمل مناحي الحياة وما يترتب عليه من اضطرابات بالعمل والتغير السريع في جميع المجالات.','انتشار واسع لظواهر اجتماعية مثل الاكتئاب والعزلة وزيادة نسبة الانتحار بين أفراد المجتمع.']},en:{p:['Easy access to remote mental-health services with virtual diagnosis follow-up and support.','Stress-relief tools and technologies such as virtual travel.'],n:['Rising pressure as technology permeates all of life, with work disruption and rapid change everywhere.','Wide spread of social phenomena such as depression, isolation and rising suicide rates.']}},
+   {ar:{p:['العزلة الناتجة عن طبيعة العمل والمنظومة الاجتماعية تقلل من الاختلاط والذي يحد من فرص انتشار الأمراض المعدية.','توفر البيانات الشمولية للأفراد مما يتيح الاستجابة السريعة والاستباقية للتعامل مع الأمراض المعدية.'],n:['فرصة ظهور أوبئة جديدة سواء أمراض جسدية أو نفسية.','ارتفاع الاعتمادية على التكنولوجيا وإدارة البيانات في التعامل مع الأوبئة والعدوى وما يترتب عليها من مخاطر.']},en:{p:['Work- and social-system isolation reduces mixing, limiting infectious-disease spread.','Comprehensive individual data enables fast, proactive response to infectious disease.'],n:['Possible emergence of new epidemics, physical or psychological.','High dependence on technology and data management in handling epidemics, with attendant risks.']}},
+   {ar:{p:['ارتباط الأفراد بمنصات تكنولوجية لتشخيص وفحص ومراقبة المؤشرات الصحية بشكل مستمر.','الخدمات الصحية الاستباقية بناء على تحليل البيانات وتوقع الاحتياجات للأفراد.','القدرة على تقديم الخدمات الصحية والعلاجية عن بعد وانخفاض الحاجة للتفاعل المباشر مع الكادر الصحي أو الطبي أو حتى زيارة العيادة أو الطبيب.'],n:['ضعف القدرة على تنظيم الخدمات الصحية أو العلاجية وتنفيذ الأنظمة والقوانين عليها.','الحاجة لتطوير التنظيم الذي يأخذ بعين الاعتبار البعد التقني في تقديم الخدمات الصحية والعلاجية بشكل مستقل أو شبه مستقل.','صعوبة حفظ خصوصية المريض ومراعاة خياراته، وليس فقط احتياجاته، في التعامل مع حالته الصحية.']},en:{p:['Individuals connected to technology platforms for continuous diagnosis, screening and monitoring of health indicators.','Proactive health services built on data analysis and anticipated needs.','Remote delivery of health and treatment services with little need for direct contact with clinical staff or clinic visits.'],n:['Weak capacity to regulate health and treatment services and enforce systems and laws upon them.','Regulation must account for the technical dimension of independent or semi-independent service delivery.','Difficulty preserving patient privacy and honouring their choices, not only their needs.']}}
+  ]},
+ {id:'smart', econ:1, tech:1, hot:1, ic:'sparkles', ar:{name:'الازدهار الذكي',k:'اقتصاد عالٍ × تكنولوجيا عالية'}, en:{name:'Smart Prosperity',k:'High economy \u00d7 high technology'},
+  d:[
+   {ar:{p:['زيادة العمل الافتراضي.','سهولة الحصول على العلاجات وتوفر خيارات الغذاء الصحي.','توسع توفر الخدمات الصحية الاستباقية.','توفّر خيارات وأجهزة الدعم والتعويض الجسمي.'],n:['زيادة معدلات الأمراض المزمنة وأمراض الشيخوخة.','زيادة نسبة السمنة والسمنة المفرطة في المجتمعات وما يترتب عليها من تحديات صحية.','انتشار الأغذية والمنتجات غير الصحية.']},en:{p:['More virtual work.','Easy access to treatments and healthy food options.','Wider proactive health services.','Availability of physical support and prosthetic devices.'],n:['Rising chronic and geriatric disease rates.','Rising obesity and severe obesity with their health consequences.','Spread of unhealthy foods and products.']}},
+   {ar:{p:['انتشار الوعي بأهمية الصحة النفسية والمؤثرات التي تعزز أو تقلل من الحصانة والأعراض المرتبطة بها.','توسع قنوات تشخيص وتقديم خدمات الصحة النفسية لفئات المجتمع.'],n:['توسع انتشار الأمراض النفسية التي يتم التعامل معها (بسبب العوامل البيئية أو بسبب الوعي).','زيادة القلق الاجتماعي وانتشار ظاهرة الانتحار.','انتشار ظواهر سلبية في المجتمع مرتبطة بالعزلة والتعاطي.']},en:{p:['Widespread mental-health awareness and of what strengthens or weakens resilience.','Wider channels for diagnosing and delivering mental-health services to community groups.'],n:['Wider spread of treated mental illness (environmental factors or awareness).','Rising social anxiety and spread of suicide.','Negative social phenomena linked to isolation and substance use.']}},
+   {ar:{p:['انخفاض فرص انتشار الأمراض المعدية والأوبئة.','جاهزية منظومة التعامل مع الأوبئة والأمراض المعدية دون التأثير الكبير على منظومة الحياة والأعمال.','الاستجابة السريعة والاستباقية للتعامل مع الأمراض المعدية والأوبئة بتنسيق محلي ودولي كبير.','توفر البيانات الكبرى التي تمكن من معرفة عميقة واستباقية للأمراض المعدية والأوبئة.'],n:['انخفاض مستوى المناعة الفردية من الأوبئة والأمراض.']},en:{p:['Lower chances of infectious-disease and epidemic spread.','System readiness to handle epidemics without major impact on life and business.','Fast, proactive response with strong local and international coordination.','Big data enabling deep, proactive knowledge of infectious diseases and epidemics.'],n:['Lower individual immunity to epidemics and disease.']}},
+   {ar:{p:['سهولة تعريف الحاجة للخدمة الصحية بشكل استباقي وشمولي يركز على الشخص والمجتمع.','سهولة تقديم الخدمة عن بعد وبالحد الأدنى من الحاجة للتفاعل المباشر.','تعدد أماكن تقديم الخدمة (غير محصورة بالعيادات والمستشفيات).','الاستفادة من القدرات الذكية (غير البشرية) في تقديم العديد من الخدمات الصحية.'],n:['إمكانية الحصول على الخدمة من جهات وأفراد خارج منظومة التنظيم والترخيص (حتى من خارج الدولة).','صعوبة الحفاظ على الخصوصية للمرضى والمتعاملين مع المنظومة الصحية.']},en:{p:['Health needs identified proactively and holistically, focused on person and community.','Easy remote delivery with minimal need for direct interaction.','Multiple delivery settings (not limited to clinics and hospitals).','Smart (non-human) capabilities delivering many health services.'],n:['Services obtainable from providers outside the regulation and licensing system (even from outside the country).','Difficulty maintaining privacy for patients and customers of the health system.']}}
+  ]},
+];
+/* Source studies & reports (linked in the drawer) */
+const REF = {
+  nam:  {t:'National Academy of Medicine (2025) — Generative AI in Health and Medicine', u:'https://nap.nationalacademies.org/catalog/28907/generative-artificial-intelligence-in-health-and-medicine-opportunities-and-responsibilities'},
+  iqvia:{t:'IQVIA Institute (2025) — Digital Health Trends 2025', u:'https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/digital-health-trends-2025'},
+  nhs:  {t:'UK Government (2025) — Fit for the Future: 10 Year Health Plan for England', u:'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future'},
+  wef:  {t:'World Economic Forum (2025) — The 3 megatrends that will shape the future of health', u:'https://www.weforum.org/stories/2025/01/the-3-megatrends-that-will-shape-the-future-of-health/'},
+  oecd: {t:'OECD (2025) — Health at a Glance 2025', u:'https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e.html'},
+  hhs:  {t:'U.S. HHS (2025) — Strategic Plan for the Use of AI in Health (AAMC summary)', u:'https://www.aamc.org/advocacy-policy/washington-highlights/hhs-releases-strategic-plan-use-ai-health-care'},
+  who:  {t:'WHO (2021) — Global Patient Safety Action Plan 2021\u20132030', u:'https://www.who.int/publications/i/item/9789240032705'},
+  amr:  {t:'WHO — Antimicrobial Resistance Fact Sheet', u:'https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance'},
+  glass:{t:'WHO (2025) — Global Antibiotic Resistance Surveillance Report (GLASS)', u:'https://www.who.int/publications/i/item/9789240116337'},
+  amrai:{t:'Antibiotics (2025) — AI and Machine Learning in Antimicrobial Stewardship: A Narrative Review', u:'https://pmc.ncbi.nlm.nih.gov/articles/PMC11851606/'},
+  ipchs:{t:'WHO (2016) — Framework on Integrated People-Centred Health Services', u:'https://www.who.int/news/item/28-05-2016-world-health-assembly-adopts-framework-on-integrated-people-centred-health-services'},
+  ncd:  {t:'WHO — Noncommunicable Diseases Fact Sheet', u:'https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases'},
+  mntl: {t:'WHO — Mental Disorders Fact Sheet', u:'https://www.who.int/news-room/fact-sheets/detail/mental-disorders'},
+  clim: {t:'WHO — Climate Change and Health Fact Sheet', u:'https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health'},
+  phub: {t:'WHO Hub for Pandemic and Epidemic Intelligence (Berlin)', u:'https://pandemichub.who.int/'},
+  aidd: {t:'Annual Review of Pharmacology (2024) — AI for Drug Discovery: Are We There Yet?', u:'https://www.annualreviews.org/doi/10.1146/annurev-pharmtox-040323-040828'},
+  nmed: {t:'Nature Medicine (2025) — Artificial intelligence in drug development', u:'https://www.nature.com/articles/s41591-024-03434-4'},
+  bio:  {t:'Nature Biotechnology — 3D Bioprinting of Tissues and Organs', u:'https://www.nature.com/articles/nbt.2958'},
+  nihr: {t:'NIHR — Embedding a Research Culture: research-active hospitals have better outcomes', u:'https://www.nihr.ac.uk/career-development/health-and-care-research-introduction/embed-a-research-culture'},
+};
+
+
+/* ---------------------------------------------------------
+   FUTURE SIGNALS REGISTER
+   type: trend | signal      axis: 1..5      horizon: 1 near (2027–29) · 2 mid (2030–35) · 3 far (2036–41)
+   code/proj: linked 2027–2029 project (only for items already translated to projects)
+   link: linked 2041 priority (for items not yet tied to a project)
+   ind / why / met: early signals, why it matters, watch metrics
+   --------------------------------------------------------- */
+const SIGNALS = [
+  {id:'TRD-01',type:'trend', axis:2, horizon:1, proj:['P22','P06','P21'], refs:[REF.nam],
+   ar:{name:'الذكاء الاصطناعي المساعد (Agentic)',desc:'وكلاء ذكاء اصطناعي ينفذون مهاماً متسلسلة باستقلالية داخل المنظومة الصحية، ويندمجون في سير العمل السريري والإداري: التوثيق، ودعم القرار، والفرز، وتحليلات الصحة العامة.',ind:'الاستراتيجيات الوطنية تنتقل من التجريب إلى النشر التشغيلي؛ والأكاديمية الوطنية للطب تحدد تخفيف العبء الإداري ودعم سير العمل والمعلومات الموجهة للمريض كحالات استخدام ذات أولوية.',why:'الفرصة في الإنتاجية والوصول، لكن التطبيق يعتمد على الإشراف البشري والشفافية وضبط التحيز والخصوصية ووضوح المساءلة.',met:['التبني في سير العمل الروتيني','معدلات التجاوز والخطأ','التحيز الموثق','الوقت المحرر للأطباء','المتطلبات التنظيمية والتعويض']},
+   en:{name:'Agentic AI',desc:'AI agents that autonomously execute multi-step tasks across the health system and embed in clinical and administrative workflows: documentation, decision support, triage and public-health analytics.',ind:'National strategies are shifting from experimentation to operational deployment; the National Academy of Medicine names workflow augmentation, administrative-burden reduction and patient-facing information as priority use cases.',why:'The opportunity is productivity and access, but implementation depends on human oversight, transparency, bias control, privacy and clear accountability.',met:['Adoption in routine workflows','Override / error rates','Documented bias','Clinician time saved','Reimbursement and regulatory requirements']}},
+  {id:'SIG-01',type:'signal',axis:2, horizon:1, proj:['P06'], ar:{name:'التضليل الصحي بالذكاء الاصطناعي',desc:'انتشار محتوى صحي مضلّل مولَّد آلياً يؤثر في ثقة المرضى وسلوكهم الصحي، ويرفع الحاجة إلى مصادر رسمية موثوقة.'},
+   en:{name:'AI-generated health misinformation',desc:'The spread of machine-generated misleading health content that erodes patient trust and behaviour, raising the need for trusted official sources.'}},
+  {id:'SIG-02',type:'signal',axis:2, horizon:1, proj:['P01'], ar:{name:'التحول نحو الرقمي',desc:'تحول توقعات المتعاملين نحو خدمات رقمية أولاً، متكاملة عبر القنوات وسلسة من الحجز حتى المتابعة.'},
+   en:{name:'The shift to digital',desc:'Customer expectations moving to digital-first, omnichannel services that are seamless from booking to follow-up.'}},
+  {id:'SIG-03',type:'signal',axis:1, horizon:2, proj:['P23','P22','P02','P25'], ar:{name:'تعدد الأزمات واستمرارية الأعمال',desc:'تزامن الأزمات المناخية والوبائية والجيوسياسية يضغط على استمرارية الخدمات الصحية ويستدعي جاهزية استجابة متعددة الأخطار.'},
+   en:{name:'Polycrisis & business continuity',desc:'Overlapping climate, epidemic and geopolitical crises pressure service continuity and call for multi-hazard response readiness.'}},
+  {id:'SIG-04',type:'signal',axis:1, horizon:1, proj:['P18','P19'], refs:[REF.who],
+   ar:{name:'خطة سلامة المرضى العالمية',desc:'التوجه العالمي نحو تصفير الضرر القابل للتجنب وتمكين المرضى كشركاء في سلامتهم.'},
+   en:{name:'Global Patient Safety Action Plan',desc:'The global push towards zero avoidable harm and empowering patients as partners in their own safety.'}},
+  {id:'TRD-02',type:'trend', axis:3, horizon:2, proj:['P15','P12'], refs:[REF.nhs],
+   ar:{name:'الطب الدقيق والجينوم',desc:'انخفاض كلفة التسلسل الجيني وتوسع العلاجات المبنية على الملف الجيني للفرد، واتجاه الجينوم والوقاية الدقيقة نحو التطبيق على مستوى السكان.',ind:'خطة إنجلترا العشرية تسمّي الجينوم أحد خمس تقنيات تحويلية، وتقترح تسلسل حديثي الولادة والبالغين، ودرجات المخاطر متعددة الجينات، والاستخدام الوقائي على مستوى السكان.',why:'الإشارة أقوى على مستوى البنية التحتية والسياسات؛ وتبقى الفائدة السريرية والموافقة والعدالة والتفسير وقدرة العلاج اللاحق حالات عدم يقين حاسمة.',met:['تغطية التسلسل','الفائدة السريرية المثبتة','قابلية التصرف','نماذج الموافقة وحوكمة البيانات','تفاوت الفائدة بين الأصول والفئات']},
+   en:{name:'Precision medicine & genomics',desc:'Falling sequencing costs, treatments built on an individual\'s genetic profile, and genomics and precision prevention moving towards population-scale implementation.',ind:'England\'s 10-year plan names genomics as one of five transformative technologies and proposes newborn and adult sequencing, polygenic risk scoring and population-level preventive use.',why:'The signal is strongest at infrastructure and policy level; clinical utility, consent, equity, interpretation and downstream treatment capacity remain decisive uncertainties.',met:['Sequencing coverage','Validated clinical utility','Actionability','Consent and data-governance models','Differential benefit across groups']}},
+  {id:'TRD-03',type:'trend', axis:4, horizon:2, proj:['P16','P14'], refs:[REF.oecd, REF.iqvia],
+   ar:{name:'الرعاية القائمة على القيمة',desc:'تحول نماذج التمويل والدفع نحو المخرجات الصحية المحققة بدلاً من حجم الخدمات، مع تحول استدامة المنظومة والقيمة مقابل المال إلى قيد أقوى على تبني التقنيات.',ind:'OECD: متوسط الإنفاق الصحي 9.3% من الناتج المحلي في 2024، وتراجع إنفاق الوقاية إلى 3% من إجمالي الإنفاق الصحي في 2023 بعد الجائحة؛ ويربط نمو الإنفاق والكوادر بالشيخوخة والتقنية وارتفاع التوقعات.',why:'التقنيات التي لا تثبت تحسناً في النتائج أو تخفيفاً للعبء أو فعالية كلفة موثوقة ستواجه تبنياً أبطأ حتى لو كانت مبهرة تقنياً.',met:['التكلفة الإجمالية للرعاية','الإنتاجية','الأثر على الميزانية','حصة الوقاية','الزمن حتى تحقق الفائدة','قرارات المشتريات والتعويض']},
+   en:{name:'Value-based care',desc:'Funding and payment models shifting towards health outcomes rather than volume, as health-system sustainability and value-for-money become stronger adoption constraints.',ind:'OECD reports average health spending of 9.3% of GDP in 2024 and prevention spending falling back to 3% of total health expenditure in 2023; it links further spending and workforce growth to ageing, technology and rising expectations.',why:'Technologies that cannot demonstrate outcome improvement, workload relief or credible cost-effectiveness will face slower uptake even when technically impressive.',met:['Total cost of care','Productivity','Budget impact','Prevention share','Time-to-benefit','Procurement and reimbursement decisions']}},
+  {id:'TRD-04',type:'trend', axis:1, horizon:2, proj:['P20','P01','P24'], refs:[REF.nhs],
+   ar:{name:'انتقال الرعاية من المستشفى إلى المجتمع والمنزل والقنوات الرقمية',desc:'تحول أنشطة الرعاية خارج أسوار المستشفى نحو الفرق المجتمعية، والرعاية المنزلية، والمراقبة المستمرة، والوصول الرقمي أولاً، مع بقاء المستشفيات للرعاية التخصصية.',link:'تعزيز خدمات الرعاية الأولية والوصول إليها',ind:'خطة إنجلترا العشرية تعتمد صراحة ثلاثة تحولات: من المستشفى إلى المجتمع، ومن الورقي إلى الرقمي، ومن العلاج إلى الوقاية، وتصف فرق الأحياء والرعاية المنزلية والوصول الرقمي أولاً.',why:'يحسّن الوصول ويحرر المستشفيات للرعاية التخصصية، لكنه يتطلب إعادة تصميم التمويل وأدوار الكوادر ومسارات التصعيد وتبادل بيانات موثوق.',met:['حصة النشاط خارج المستشفيات','استخدام المراقبة المنزلية','الإدخالات القابلة للتجنب','قدرة الكوادر المجتمعية','استمرارية الرعاية بين مقدمي الخدمة']},
+   en:{name:'Care moves from hospitals to community, home and digital settings',desc:'Care activity shifting beyond hospital walls towards neighbourhood teams, home care, continuous monitoring and digital-first access, with hospitals reserved for specialist care.',link:'Strengthening primary care services and access',ind:'England\'s 10-year plan explicitly prioritises three shifts — hospital to community, analogue to digital, sickness to prevention — and describes neighbourhood teams, home care and digital-first access.',why:'Improves access and reserves hospitals for specialist care, but requires redesigned funding, workforce roles, escalation pathways and reliable data exchange.',met:['Share of activity outside hospitals','Home-monitoring use','Avoidable admissions','Community workforce capacity','Continuity across providers']}},
+  {id:'TRD-05',type:'trend', axis:3, horizon:2, proj:['P11','P09','P07','P08'], refs:[REF.nhs],
+   ar:{name:'الوقاية والتنبؤ بالمخاطر في صميم استراتيجية المنظومة الصحية',desc:'انتقال السياسات نحو نماذج تنبؤية ووقائية: مراقبة مستمرة، وتحديد المخاطر على مستوى السكان، وفحص وتدخل مبكر.',link:'الصحة التنبؤية للسكان',ind:'اقتراح خدمة صحة سكانية جينومية وبنية وقائية أوسع، مع التوسع في الفحص والتدخل المبكر.',why:'تعتمد القيمة على ما إذا كان الكشف المبكر يغيّر النتائج بكلفة مقبولة دون توسيع الفجوات بسبب تفاوت الوصول أو تحيز نماذج المخاطر.',met:['نسبة الفحص وعوائده','نطاق العلاج الوقائي','فجوات العمر المتوقع المعدل صحياً','عبء النتائج الإيجابية الكاذبة','النتائج حسب الفئات']},
+   en:{name:'Prevention and risk prediction become central to health-system strategy',desc:'Policy moving towards predictive and preventive models: continuous monitoring, population-risk identification, screening and earlier intervention.',link:'Predictive population health',ind:'A proposed genomics population-health service and broader preventive infrastructure, with expanded screening and earlier intervention.',why:'The value case depends on whether earlier detection changes outcomes at acceptable cost without widening inequalities through uneven access or biased risk models.',met:['Screening uptake and yield','Preventive-treatment reach','Health-adjusted life-expectancy gaps','False-positive burden','Outcomes by subgroup']}},
+  {id:'TRD-06',type:'trend', axis:1, horizon:3, proj:['P09','P11'], refs:[REF.wef, REF.oecd],
+   ar:{name:'الشيخوخة والأمراض المزمنة تعيد تشكيل الطلب والكوادر ونماذج الرعاية',desc:'محرك بنيوي طويل المدى: تعدد الأمراض المزمنة وشيخوخة السكان يرفعان الطلب على رعاية طولية منسقة قائمة على المنزل والمجتمع.',link:'برامج الصحة العامة والوقائية المتكاملة',ind:'المنتدى الاقتصادي العالمي: نحو 80% من البالغين فوق 65 لديهم مرض مزمن واحد على الأقل؛ OECD: نحو وظيفة من كل تسع في الصحة والرعاية الاجتماعية، مع توقع ارتفاع الطلب مع الشيخوخة والتغير التقني.',why:'ستحتاج المنظومات إلى رعاية طولية منسقة قائمة على المنزل والمجتمع بدلاً من الاعتماد على العلاج المتقطع في المستشفيات.',met:['الطلب على الرعاية طويلة الأمد','انتشار تعدد الأمراض','الشواغر والاحتفاظ بالكوادر','عبء مقدمي الرعاية','الإنفاق لكل مسن']},
+   en:{name:'Ageing and chronic disease reshape demand, workforce and care models',desc:'A long-term structural driver: multimorbidity and population ageing raise demand for longitudinal, coordinated, home- and community-based care.',link:'Integrated public health and preventive programmes',ind:'WEF: nearly 80% of adults over 65 have at least one chronic condition; OECD: about one in nine jobs is in health or social care, with demand expected to rise with ageing and technological change.',why:'Health systems will need more longitudinal, coordinated and home/community-based care rather than relying mainly on episodic hospital treatment.',met:['Long-term-care demand','Multimorbidity prevalence','Workforce vacancy and retention','Caregiver burden','Spending per older adult']}},
+  {id:'SIG-05',type:'signal',axis:3, horizon:2, proj:['P20','P05'], refs:[REF.nhs, REF.wef],
+   ar:{name:'الأجهزة القابلة للارتداء والمراقبة السلبية جزء من الرعاية الطولية الروتينية',desc:'مراقبة مستمرة للعلامات الحيوية، وكشف السقوط، ودعم الالتزام الدوائي، وتواصل استباقي تصبح جزءاً من الرعاية الوقائية والمزمنة وما بعد الحادة.',link:'العلاجات الرقمية والذكية',ind:'خطة إنجلترا تستهدف جعل الأجهزة القابلة للارتداء معياراً في الرعاية الوقائية والمزمنة وما بعد الحادة بحلول 2035.',why:'تعتمد الفائدة السريرية على جودة الإشارة والالتزام وإرهاق التنبيهات وملكية البيانات، وما إذا كانت المراقبة تقلل التدهور فعلاً بدل توليد مزيد من البيانات.',met:['التزام المرضى','معدل التنبيهات القابلة للتنفيذ','خفض دخول المستشفى','الإنذارات الكاذبة','الوصول للأجهزة حسب المنطقة']},
+   en:{name:'Wearables and passive monitoring become part of routine longitudinal care',desc:'Continuous vital-sign monitoring, fall detection, medication support and proactive outreach becoming part of preventive, chronic and post-acute care.',link:'Digital and smart therapeutics',ind:'England\'s plan aims to make wearables standard in preventive, chronic and post-acute treatment by 2035.',why:'Clinical benefit depends on signal quality, adherence, alert fatigue, data ownership and whether monitoring reduces deterioration rather than merely generating more data.',met:['Patient adherence','Actionable-alert rate','Hospitalisation reduction','False alarms','Device access by geography']}},
+  {id:'TRD-07',type:'trend', axis:1, horizon:1, proj:['P10','P13'], refs:[REF.nhs],
+   ar:{name:'الصحة النفسية قدرة أساسية وأولوية وقائية في المنظومة الصحية',desc:'انتقال الصحة النفسية من العلاج التخصصي فقط إلى دعم أبكر وأوسع توزيعاً عبر المدارس والرعاية الأولية وأماكن العمل والقنوات الرقمية.',link:'منظومة الصحة النفسية المجتمعية',ind:'خطط المنظومات الصحية الحديثة تدرج طوارئ الصحة النفسية والدعم المدرسي والصحة النفسية ضمن أولويات الجودة المبكرة.',why:'ينتقل الطلب إلى المدارس والرعاية الأولية وأماكن العمل والقنوات الرقمية، ما يرفع الحاجة إلى نماذج الرعاية المتدرجة ونتائج قابلة للقياس.',met:['أوقات الانتظار','التغطية في المدارس والرعاية الأولية','دخول حالات الأزمات','التفاعل الرقمي','عدالة الوصول','قدرة الكوادر']},
+   en:{name:'Mental health becomes a mainstream capacity and prevention priority',desc:'Mental health shifting from specialist-only treatment to earlier, more distributed support across schools, primary care, workplaces and digital channels.',link:'A community mental health system',ind:'Recent health-system plans identify mental-health emergency care, school-based support and mental health among early quality priorities.',why:'Demand is moving upstream into schools, primary care, workplaces and digital channels, increasing the need for stepped-care models and measurable outcomes.',met:['Waiting times','School and primary-care coverage','Crisis admissions','Digital engagement','Equity of access','Workforce capacity']}},
+  {id:'SIG-06',type:'signal',axis:2, horizon:1, proj:['P04','P06'], refs:[REF.nam, REF.hhs],
+   ar:{name:'حوكمة الذكاء الاصطناعي السريري والثقة به بنية تحتية للتبني',desc:'الإشراف البشري والشفافية وضبط التحيز والخصوصية وعدالة الوصول تتحول من نقاش أخلاقي إلى شرط عملي للمشتريات والتشغيل.',link:'الذكاء الاصطناعي في الخدمات الصحية',ind:'الأكاديمية الوطنية للطب تشترط الإشراف البشري والشفافية وضبط التحيز والخصوصية وعدالة الوصول للنشر المسؤول للذكاء الاصطناعي التوليدي؛ ووزارة الصحة الأمريكية أصدرت خطة استراتيجية مخصصة للذكاء الاصطناعي.',why:'تتحول الحوكمة إلى متطلب عملي للسوق والمشتريات، لا مجرد نقاش أخلاقي.',met:['مراقبة النماذج','الإبلاغ عن الحوادث','قابلية التدقيق','معايير المشتريات','ثقة المرضى','الإنفاذ التنظيمي']},
+   en:{name:'Clinical AI governance and trust become adoption infrastructure',desc:'Human oversight, transparency, bias control, privacy and equitable access shifting from an ethics discussion to a practical procurement and operating requirement.',link:'AI in health services',ind:'The National Academy of Medicine emphasises human oversight, transparency, bias control, privacy and equitable access as conditions for responsible generative-AI deployment; HHS has issued a dedicated AI strategic plan.',why:'Governance is becoming a practical market and procurement requirement, not only an ethics discussion.',met:['Model monitoring','Incident reporting','Auditability','Procurement standards','Patient trust','Regulatory enforcement']}},
+  {id:'TRD-08',type:'trend', axis:5, horizon:2, proj:['P03','P17'], refs:[REF.nhs],
+   ar:{name:'إعادة تصميم أدوار الكوادر الصحية حول التقنية والممارسة المتقدمة',desc:'مساعدو ذكاء اصطناعي، ومناهج محدّثة، وتطوير مهني شخصي، ونماذج ممارسة متقدمة، وتقليل الاعتماد على الاستقطاب الدولي.',link:'تأهيل الكوادر الحالية',ind:'خطة إنجلترا تدعو إلى مساعدي ذكاء اصطناعي، ومناهج محدّثة، وتطوير مهني شخصي، ونماذج ممارسة متقدمة، وتقليل الاعتماد على الاستقطاب الدولي.',why:'التقنية وحدها لن تزيل قيود الكوادر؛ القيمة تعتمد على إعادة تصميم المهام والتدريب والإشراف والحدود المهنية.',met:['الوقت المحرر للرعاية','إتمام التدريب','تغييرات نطاق الممارسة','معدلات الشواغر','الاحتفاظ','رفاه الموظفين']},
+   en:{name:'Workforce roles redesigned around technology and advanced practice',desc:'AI assistants, updated curricula, personalised career development, advanced-practice models and reduced dependence on international recruitment.',link:'Upskilling the current workforce',ind:'England\'s plan calls for AI assistants, updated curricula, personalised career development, advanced-practice models and reduced dependence on international recruitment.',why:'Technology will not remove workforce constraints by itself; value depends on redesigning tasks, training, supervision and professional boundaries.',met:['Time released for care','Training completion','Scope-of-practice changes','Vacancy rates','Retention','Staff wellbeing']}},
+  {id:'SIG-07',type:'signal',axis:2, horizon:1, proj:['P05','P01'], refs:[REF.nhs, REF.iqvia],
+   ar:{name:'منظومات بيانات متكاملة يتحكم فيها المريض ومنصات رقمية مبنية على الأدلة',desc:'سجل مريض واحد آمن، وتحكم المريض في بياناته، وسوق أدوات رقمية معتمدة؛ وانتقال الصحة الرقمية من كثرة التطبيقات إلى منصات متكاملة مثبتة الفائدة.',link:'التكامل الرقمي الوطني',ind:'اقتراح سجل مريض واحد آمن وتحكم عبر تطبيق وطني وسوق أدوات رقمية معتمدة؛ وفي الولايات المتحدة أكثر من 300 رمز فوترة للصحة الرقمية منها 117 للتقنيات البرمجية مع تشدد مسارات الاعتماد والتعويض.',why:'تنتقل الميزة من امتلاك أداة منفصلة إلى المشاركة الآمنة في منظومة بيانات ورعاية متصلة؛ وتصبح قابلية التشغيل البيني والفائدة السريرية وفعالية الكلفة مرشحات التبني لا الجدّة وحدها.',met:['معدلات التشغيل البيني','تكرار وصول المريض','اكتمال البيانات','الانسحاب من الموافقة','زمن التكامل','متطلبات الأدلة والتغطية']},
+   en:{name:'Patient-controlled, interoperable data ecosystems and evidence-backed digital platforms',desc:'A single secure patient record, patient control of data and an approved digital-tools marketplace; digital health shifting from app proliferation to integrated, evidence-backed platforms.',link:'National digital integration',ind:'A proposed single secure patient record, national-app control and an approved digital-tools marketplace; in the US, more than 300 digital-health billing codes (117 for software) alongside tightening approval and reimbursement pathways.',why:'Advantage shifts from owning a standalone tool to participating safely in a connected data and care ecosystem; interoperability, clinical benefit and cost-effectiveness become the adoption filters, not novelty alone.',met:['Interoperability rates','Patient-access frequency','Data completeness','Consent opt-out','Integration time','Evidence and coverage requirements']}},
+  {id:'TRD-09',type:'trend', axis:1, horizon:1, proj:['P01','P11','P16'], refs:[REF.ipchs],
+   ar:{name:'الرعاية المتكاملة المتمركزة حول الإنسان',desc:'دمج خدمات الوقاية والعلاج ضمن مسارات منسّقة متمحورة حول الفرد تضمن استمرارية الرعاية عبر مستويات الخدمة، بما يحسّن المخرجات ويقلل الكلفة ويوسّع التغطية.',ind:'إطار منظمة الصحة العالمية للخدمات الصحية المتكاملة المتمركزة حول الإنسان (2016) يدعو لتحول من نظم مصممة حول الأمراض إلى نظم مصممة حول الناس، عبر تمكين المجتمعات وتنسيق الخدمات وإعادة توجيه نموذج الرعاية.',why:'يتطلب ربط قواعد البيانات السريرية والوقائية، وتصميم مسارات رعاية مترابطة تستند إلى البيانات التنبؤية، وتنسيقاً أوثق بين الوقاية والتشخيص والعلاج والتأهيل.',met:['استمرارية الرعاية بين المستويات','إعادة الدخول خلال 30 يوماً','الأخطاء الطبية الضارة','تجربة المتعامل','التغطية الفعلية للفئات المستهدفة']},
+   en:{name:'Integrated, people-centred care',desc:'Merging preventive and curative services into coordinated, person-centred pathways that ensure continuity of care across service levels, improving outcomes, reducing cost and widening coverage.',ind:'The WHO Framework on Integrated People-Centred Health Services (2016) calls for a shift from systems designed around diseases to systems designed around people — empowering communities, coordinating services and reorienting the model of care.',why:'Requires linking clinical and preventive databases, designing connected pathways built on predictive data, and closer coordination across prevention, diagnosis, treatment and rehabilitation.',met:['Continuity across levels of care','30-day readmissions','Harmful medical errors','Customer experience','Effective coverage of target groups']}},
+  {id:'TRD-10',type:'trend', axis:1, horizon:1, proj:['P11','P09'], refs:[REF.ncd],
+   ar:{name:'العبء المتصاعد للأمراض غير السارية وإدارتها الذكية',desc:'الأمراض غير السارية — القلب والسرطان والسكري والجهاز التنفسي — مسؤولة عن نحو ثلاثة أرباع الوفيات عالمياً، ويمكن الوقاية من جزء كبير منها بالكشف المبكر والتدخل السلوكي والمتابعة المستمرة.',ind:'منظمة الصحة العالمية: الأمراض غير السارية تقتل نحو 41 مليون شخص سنوياً، وعوامل الخطورة المشتركة تشمل التبغ والخمول البدني والنظام الغذائي غير الصحي وتلوث الهواء.',why:'خفض الانتشار وتقليل العبء على المرافق يتطلب فحصاً دورياً ذكياً، وسجلات موحدة، ورعاية افتراضية للمزمنين، وتدخلاً سلوكياً مدعوماً بالتطبيقات والأجهزة الذكية.',met:['انتشار عوامل الخطورة','معدل الكشف المبكر','ضبط مؤشرات السكري والضغط','الوفيات المبكرة دون 70 عاماً','استخدام الرعاية الافتراضية للمزمنين']},
+   en:{name:'The rising NCD burden and its smart management',desc:'Noncommunicable diseases — cardiovascular, cancer, diabetes and chronic respiratory — cause roughly three quarters of global deaths; a large share is preventable through early detection, behavioural intervention and continuous follow-up.',ind:'WHO: NCDs kill about 41 million people each year; shared risk factors include tobacco, physical inactivity, unhealthy diets and air pollution.',why:'Reducing prevalence and facility burden requires smart periodic screening, unified registries, virtual care for chronic patients, and behavioural intervention supported by apps and smart devices.',met:['Risk-factor prevalence','Early-detection rate','Diabetes and blood-pressure control','Premature deaths under 70','Virtual-care use for chronic patients']}},
+  {id:'TRD-11',type:'trend', axis:5, horizon:1, proj:['P03'], refs:[REF.nihr],
+   ar:{name:'دمج البحث والابتكار في الممارسة الصحية',desc:'تحول المنشآت الصحية إلى بيئات نشطة بحثياً وابتكارياً: حاضنات ومسرّعات داخلية، ومنصات موحدة لإدارة الأبحاث، وكراسٍ بحثية في الطب التنبؤي والذكاء الاصطناعي وصحة المجتمع.',ind:'أدلة متراكمة على أن المستشفيات النشطة بحثياً تحقق نتائج أفضل للمرضى: وفيات معدّلة أقل، وثقة أعلى بالكوادر، حتى للمرضى غير المشاركين في التجارب.',why:'دمج الأبحاث في الممارسات اليومية يرفع كفاءة النظم، ويحسّن سلامة المرضى، ويعزز استقطاب الكوادر والاحتفاظ بها.',met:['عدد الدراسات النشطة','نسبة الكوادر المشاركة في البحث','التمويل البحثي','النشر العلمي','تحويل الأبحاث إلى ممارسات']},
+   en:{name:'Embedding research and innovation in health practice',desc:'Health facilities becoming research- and innovation-active environments: internal incubators and accelerators, unified research-management platforms, and endowed chairs in predictive medicine, medical AI and community health.',ind:'Accumulating evidence that research-active hospitals achieve better patient outcomes: lower adjusted mortality and higher confidence in staff, even for patients not enrolled in trials.',why:'Embedding research in daily practice raises system efficiency, improves patient safety and strengthens talent attraction and retention.',met:['Active studies','Share of staff engaged in research','Research funding','Scientific publication','Research translated into practice']}},
+  {id:'TRD-12',type:'trend', axis:1, horizon:2, proj:['P25','P22'], refs:[REF.clim],
+   ar:{name:'التغير المناخي والمنظومة الصحية الذكية مناخياً',desc:'التغير المناخي مضاعِف للتهديدات الصحية: موجات الحر والفيضانات والجفاف ترفع الوفيات والأمراض المعدية وغير السارية، وتضغط على البنية التحتية والكوادر الصحية.',ind:'منظمة الصحة العالمية تصنّف التغير المناخي تهديداً يقوّض المحددات البيئية والاجتماعية للصحة، وتدعم بناء منظومات صحية مرنة مناخياً ومنخفضة الكربون.',why:'يتطلب مرافق صحية مستدامة، وإنذاراً مبكراً للموجات الحرارية والأوبئة المرتبطة بالمناخ، وخفض البصمة الكربونية للمنظومة الصحية.',met:['جاهزية المرافق للأحداث المناخية','البصمة الكربونية للمنظومة','حالات الأمراض المرتبطة بالحرارة','استمرارية الخدمة أثناء الأحداث','كفاءة الطاقة والمياه']},
+   en:{name:'Climate change and the climate-smart health system',desc:'Climate change is a health-threat multiplier: heatwaves, floods and drought raise mortality, infectious and noncommunicable disease, and strain health infrastructure and workforce.',ind:'WHO classifies climate change as a threat undermining the environmental and social determinants of health, and supports building climate-resilient, low-carbon health systems.',why:'Requires sustainable health facilities, early warning for heatwaves and climate-linked epidemics, and reducing the health system\'s carbon footprint.',met:['Facility readiness for climate events','System carbon footprint','Heat-related illness cases','Service continuity during events','Energy and water efficiency']}},
+  {id:'SIG-08',type:'signal',axis:1, horizon:1, proj:['P05','P11'], refs:[REF.phub],
+   ar:{name:'الاستخبارات الوبائية بالذكاء الاصطناعي',desc:'أنظمة رصد تعتمد الذكاء الاصطناعي والمصادر المفتوحة لاكتشاف التفشيات مبكراً، وربط المختبرات ببيانات الجينوم، وتمكين الإبلاغ المجتمعي الرقمي عن الأعراض.',ind:'مركز منظمة الصحة العالمية للاستخبارات الوبائية والجائحية في برلين يدعم أكثر من 150 دولة، ونظامه EIOS يمسح المصادر المفتوحة لحظياً بالذكاء الاصطناعي لاكتشاف التهديدات الصحية.',why:'الانتقال من الرصد التقليدي إلى نهج استباقي تنبؤي يقلّص زمن اكتشاف التفشي ويسرّع الاستجابة الوبائية ويعزز الجاهزية الوطنية.',met:['زمن اكتشاف التفشي','تغطية الرصد الجينومي','معدل الإبلاغ المجتمعي الرقمي','دقة الإنذارات','زمن الاستجابة']},
+   en:{name:'AI-powered epidemic intelligence',desc:'Surveillance systems using AI and open sources to detect outbreaks early, link laboratories to genomic data, and enable digital community symptom reporting.',ind:'The WHO Hub for Pandemic and Epidemic Intelligence in Berlin supports more than 150 countries; its EIOS system scans open sources in real time with AI to identify public health threats.',why:'Moving from traditional surveillance to a proactive, predictive approach shortens outbreak-detection time, speeds epidemic response and strengthens national readiness.',met:['Outbreak-detection time','Genomic-surveillance coverage','Digital community reporting rate','Alert accuracy','Response time']}},
+  {id:'SIG-09',type:'signal',axis:3, horizon:3, proj:['P14'], refs:[REF.bio],
+   ar:{name:'الطباعة الحيوية ثلاثية الأبعاد والطب التجديدي',desc:'طباعة أنسجة حيوية من خلايا المريض نفسه لأغراض الترقيع والزراعة: الجلد والغضاريف والأوعية اليوم، وأنسجة أكثر تعقيداً مستقبلاً، بما يقلل رفض الزراعة وقوائم الانتظار.',ind:'مراجعات علمية محكّمة توثق تقدم طباعة الأنسجة متعددة الخلايا وتطبيقاتها الجراحية والتعليمية، مع بقاء التروية الوعائية والاندماج مع النسيج المضيف تحديات رئيسية.',why:'فرصة لمراكز الامتياز (الحروق وزراعة الأعضاء) ولتوفير أدوات ومستلزمات طبية فورية بالطباعة ثلاثية الأبعاد في حالات الطوارئ.',met:['التطبيقات السريرية المعتمدة','كلفة الإنتاج','قوائم انتظار الزراعة','نتائج الترقيع','الأطر التنظيمية']},
+   en:{name:'3D bioprinting and regenerative medicine',desc:'Printing living tissue from the patient\'s own cells for grafting and transplantation: skin, cartilage and vessels today, more complex tissue in future — reducing rejection and waiting lists.',ind:'Peer-reviewed reviews document progress in multi-cellular tissue printing and its surgical and educational applications, with vascularisation and host-tissue integration as key remaining challenges.',why:'An opportunity for centres of excellence (burns, transplantation) and for producing immediate medical supplies via 3D printing in emergencies.',met:['Approved clinical applications','Production cost','Transplant waiting lists','Graft outcomes','Regulatory frameworks']}},
+  {id:'SIG-10',type:'signal',axis:1, horizon:2, proj:['P10','P13'], refs:[REF.mntl],
+   ar:{name:'العلاجات الرقمية والتعديل العصبي للصحة النفسية',desc:'استشارات نفسية رقمية معززة بالذكاء الاصطناعي، ومحفزات بصرية وسمعية لتخفيف التوتر، وأجهزة قابلة للارتداء للتعديل العصبي غير الجراحي، مع تخصيص العلاج بتحليل الاستجابات لحظياً.',ind:'منظمة الصحة العالمية: نحو واحد من كل ثمانية أشخاص يعيش باضطراب نفسي، ومعظمهم لا يصل إلى رعاية فعالة — ما يوسّع دور الحلول الرقمية في سد الفجوة.',why:'يخفض الوصمة ويوسّع الوصول، لكن فعاليته تعتمد على الأدلة السريرية وخصوصية البيانات والتكامل مع مسارات الرعاية المتدرجة.',met:['التفاعل الرقمي والاستمرارية','النتائج السريرية المقاسة','أوقات الانتظار','سد فجوة العلاج','سلامة البيانات وخصوصيتها']},
+   en:{name:'Digital therapeutics and neuromodulation for mental health',desc:'AI-augmented digital counselling, visual and auditory stimuli for stress relief, and wearable non-invasive neuromodulation devices, with treatment personalised through real-time response analysis.',ind:'WHO: about one in eight people lives with a mental disorder, and most lack access to effective care — expanding the role of digital solutions in closing the gap.',why:'Reduces stigma and widens access, but effectiveness depends on clinical evidence, data privacy, and integration with stepped-care pathways.',met:['Digital engagement and retention','Measured clinical outcomes','Waiting times','Treatment-gap closure','Data safety and privacy']}},
+  {id:'SIG-11',type:'signal',axis:3, horizon:2, proj:['P15','P20'], refs:[REF.aidd, REF.nmed],
+   ar:{name:'الذكاء الاصطناعي في اكتشاف الأدوية والصيدلة الذكية',desc:'الذكاء الاصطناعي التوليدي يحلل التراكيب الجزيئية ويتنبأ بفعالية المركبات، ما يقلّص زمن وكلفة تطوير العلاجات ويُدخل مركبات مصممة آلياً إلى التجارب السريرية.',ind:'مراجعات محكّمة (2024) توثق دخول عدة مركبات مكتشفة بالذكاء الاصطناعي إلى التجارب السريرية عبر الكيمياء التوليدية والتعلم الآلي والتحسين متعدد الخصائص.',why:'ينعكس على المؤسسة في الصيدلة الذكية، والوصول المبكر للعلاجات المخصصة، وربط الملف الجيني للمريض بالخيارات الدوائية.',met:['المركبات المكتشفة آلياً في التجارب','زمن تطوير العلاجات','كلفة التطوير','اعتمادات الجهات التنظيمية','التطبيقات الصيدلانية المؤسسية']},
+   en:{name:'AI in drug discovery and smart pharmacy',desc:'Generative AI analyses molecular structures and predicts compound efficacy, shortening therapy development time and cost and bringing machine-designed compounds into clinical trials.',ind:'Peer-reviewed reviews (2024) document several AI-discovered compounds entering clinical trials through generative chemistry, machine learning and multi-property optimisation.',why:'Translates for EHS into smart pharmacy, earlier access to personalised therapies, and linking the patient\'s genomic profile to medication choices.',met:['AI-discovered compounds in trials','Therapy development time','Development cost','Regulatory approvals','Institutional pharmacy applications']}},
+  {id:'SIG-12',type:'signal',axis:1, horizon:1, proj:['P20','P05'], refs:[REF.amr, REF.glass, REF.amrai],
+   ar:{name:'مقاومة مضادات الميكروبات والترشيد المدعوم بالذكاء الاصطناعي',desc:'تحوّل مقاومة المضادات الميكروبية إلى تهديد صحي متسارع، ونشوء منصات ذكاء اصطناعي ترصد الاستهلاك وتتنبأ بأنماط المقاومة وتدعم قرار وصف المضاد في الوقت الحقيقي.',ind:'منظمة الصحة العالمية: ارتباط المقاومة البكتيرية بأكثر من 4.7 مليون وفاة عالمياً في 2021، ومقاومة واحدة من كل ست عدوى بكتيرية مؤكدة مخبرياً في 2023؛ ومراجعات محكّمة توثق فاعلية نماذج التعلم الآلي في تحسين ملاءمة الوصف والالتزام بالأدلة الإرشادية.',why:'الترشيد المدعوم بالبيانات يخفض الاستهلاك غير المبرر ويبطئ تطور المقاومة، لكن فاعليته تتوقف على جودة البيانات المخبرية وشفافية النماذج ووضوح المساءلة عند دعم قرار الوصف.',met:['استهلاك المضادات (DDD لكل 1000 مريض-يوم)','نسبة الوصف الملائم','معدلات المقاومة للجراثيم سالبة الغرام','الالتزام بالأدلة الإرشادية','دقة نماذج التنبؤ']},
+   en:{name:'Antimicrobial resistance and AI-driven stewardship',desc:'Antimicrobial resistance is accelerating as a health threat, while AI platforms emerge to monitor consumption, predict resistance patterns and support real-time antimicrobial prescribing decisions.',ind:'WHO: bacterial AMR was associated with more than 4.7 million deaths globally in 2021, and about one in six laboratory-confirmed bacterial infections was resistant in 2023; peer-reviewed reviews document machine-learning models improving prescribing appropriateness and guideline adherence.',why:'Data-driven stewardship lowers unjustified consumption and slows resistance, but its effectiveness depends on laboratory data quality, model transparency and clear accountability when supporting prescribing decisions.',met:['Antimicrobial consumption (DDD per 1,000 patient-days)','Appropriate-prescribing rate','Gram-negative resistance rates','Guideline adherence','Predictive-model accuracy']}},
+];
+
+const T = {
+ar:{
+  dir:'rtl',
+  org:'مؤسسة الإمارات للخدمات الصحية', dept:'إدارة الاستراتيجية والمستقبل',
+  nav:{home:'الرادار',drv:'المحركات والسيناريوهات',asp:'تطلعات 2041',mx:'سجل الإشارات',prj:'المشاريع'},
+  cta2031:'نحن الإمارات 2031', link2031:'https://wetheuae.ae/ar',
+  ctaSI:'منصة الذكاء الاستراتيجي', ctaSIshort:'الذكاء الاستراتيجي', linkSI:'https://intelligence.wetheuae.ae/home',
+  prev:'الصفحة السابقة', next:'الصفحة التالية',
+  hero:{
+    eyebrow:'منظومة الجاهزية للمستقبل — سجل الإشارات المستقبلية',
+    h1:'رادار المستقبل الصحي 2041',
+    lead:'نرصد الإشارات والاتجاهات الناشئة في القطاع الصحي، ونحوّلها إلى سيناريوهات مستقبلية، ثم إلى تطلعات وتوجهات المؤسسة لعام 2041 ومشاريع تنفيذية في الدورة الاستراتيجية 2027-2029.',
+    b1:'استكشف المحركات والسيناريوهات', b2:'نحن الإمارات 2031',
+    hint:'اضغط على أي إشارة في الرادار لتتبع مسارها حتى التطلعات والمشروع',
+    legend:['اتجاه (TRD)','إشارة (SIG)'],
+    rings:['2027–2029','2030–2035','2036–2041'],
+    sectors:['مجتمع صحي','منظومة ذكية','رعاية دقيقة','تنافسية وشراكات','كوادر مستدامة']
+  },
+  drv:{h:'المحركات والسيناريوهات المستقبلية', p:'ستة محركات كلية (PESTEL) موزعة حسب درجة التأثير ودرجة الغموض، ومن تقاطع المحركين الأعلى تأثيراً وغموضاً — التكنولوجيا والاقتصاد — تُبنى أربعة سيناريوهات مستقبلية للقطاع الصحي.',
+    mh:'توصيف المحركات الموجهة للمستقبل',
+    ax:{y:'درجة التأثير',x:'درجة الغموض',lv:['عالي','متوسط','منخفض']},
+    hot:'الأعلى تأثيراً وغموضاً: التكنولوجيا والاقتصاد', lbl:{imp:'درجة التأثير',unc:'درجة الغموض',sig:'الإشارات والتوجهات المرتبطة'},
+    src:'المصدر: الاجتماعات السنوية لحكومة دولة الإمارات العربية المتحدة 2019 — التوجهات المستقبلية في المجتمع 2031'},
+  scn:{h:'السيناريوهات المستقبلية: التكنولوجيا × الاقتصاد', p:'أربعة سيناريوهات مبنية على تقاطع مستوى التطور التكنولوجي مع مستوى الازدهار الاقتصادي. اختر ربعاً لقراءة تداعياته الإيجابية والسلبية على الأبعاد الأربعة.',
+    ax:{x:'التكنولوجيا',y:'الاقتصاد',lo:'منخفض',hi:'عالي'}, dim:'البعد', pos:'التداعيات الإيجابية', neg:'التداعيات السلبية', hot:'سيناريو التقاطع الأعلى (اقتصاد عالٍ × تكنولوجيا عالية)',
+    dims:['الصحة الجسمية','الصحة النفسية','المناعة والعدوى وانتشار الأوبئة','منصات وممارسات تقديم الخدمات']},
+  asp:{h:'تطلعات وتوجهات المؤسسة 2041', p:'ننطلق من قناعة أن صحة الإنسان أساس ازدهار الأوطان، وأن الجاهزية للمستقبل ليست خياراً بل ضرورة حتمية.',
+    statement:'تسعى المؤسسة لبناء نموذج إماراتي متقدم للرعاية الصحية، قائم على المنزل والمجتمع، يدعمه الذكاء الاصطناعي والجينوم، ويضع الوقاية وجودة حياة الإنسان في صميم كل قرار صحي، مع ضمان رعاية متكاملة ومستمرة.',
+    focusH:'مجالات التركيز', axesH:'المحاور الرئيسية الخمسة',
+    focus:[['house','الرعاية الصحية البديلة','رعاية في المنزل أو المجتمع عبر التطبيب عن بعد والأجهزة القابلة للارتداء والرعاية المنزلية الذكية.'],['finger','التوأم الرقمي الصحي','ملف صحي رقمي متكامل لكل فرد يتنبأ بالأمراض قبل ظهورها ويقدّم توصيات مخصصة.'],['dna','الطب الدقيق الشامل','علاجات مبنية على الملف الجيني والبيئي والسلوكي للفرد.'],['shield','منظومة صحية مرنة','قدرات استباقية لمواجهة الأوبئة والتغيرات المناخية والأزمات.'],['activity','الرعاية المتكاملة والمستمرة','رعاية شاملة تغطي جميع مراحل الحياة وتربط الوقائي بالعلاجي والمساند.']],
+    axW:'المحور', axN:['الأول','الثاني','الثالث','الرابع','الخامس'],
+    axes:[
+      {t:'مجتمع صحي ومزدهر',x:'نؤمن بأن صحة المجتمع هي أساس ازدهار الوطن، وسنعمل على تعزيز أنماط الحياة الصحية، والوقاية من الأمراض، والكشف المبكر، ودعم الصحة النفسية، لضمان حياة مديدة ونشطة لأفراد مجتمعنا.',p:[['برامج الصحة العامة والوقائية المتكاملة','برامج وطنية للكشف المبكر عن الأمراض المزمنة والسرطانية والنفسية، وتعزيز أنماط الحياة الصحية والتطعيمات والرصد الوبائي.'],['تعزيز خدمات الرعاية الأولية والوصول إليها','تطوير مراكز الرعاية الأولية وتوسيع خدماتها كمنفذ رئيسي للخدمات الوقائية والعلاجية.'],['منظومة الصحة النفسية المجتمعية','توسيع خدمات الصحة النفسية في الرعاية الأولية، وتطوير الحلول الرقمية، وتقليل الوصمة الاجتماعية.'],['الصحة الواحدة','التكامل بين صحة الإنسان والبيئة لمواجهة الأمراض حيوانية المنشأ ومقاومة المضادات الحيوية والتغير المناخي.']]},
+      {t:'منظومة صحية ذكية',x:'نتبنى التحول الرقمي الشامل، ونوظف الذكاء الاصطناعي، والتوائم الرقمية، والبيانات الضخمة، لتعزيز الكفاءة، ودقة التشخيص، وتجربة المريض، وتحقيق التكامل الصحي على المستوى الوطني.',p:[['التكامل الرقمي الوطني','التكامل الكامل مع المنصة الوطنية الموحدة للبيانات الصحية "رعايتي" وضمان جودة البيانات وسلامتها.'],['الذكاء الاصطناعي في الخدمات الصحية','توظيف الذكاء الاصطناعي التوليدي والتنبؤي والتشخيصي في دعم القرار السريري وأتمتة التوثيق والكشف المبكر.'],['تجربة سلسة للمرضى','خدمات شخصية واستباقية متكاملة عبر مختلف القنوات.'],['الرعاية الصحية عن بُعد','التطبيب عن بُعد، والاستشارات الدوائية عن بُعد، وتوصيل الأدوية، والرعاية المنزلية الذكية.'],['الأمن السيبراني الصحي','حماية البيانات الصحية الحساسة وضمان استمرارية الخدمات والامتثال للمعايير.']]},
+      {t:'رعاية صحية شخصية ودقيقة',x:'نؤمن بأن كل فرد فريد في احتياجاته الصحية، ونعمل على توظيف العلوم الجينومية، والبيانات الضخمة، والذكاء الاصطناعي، لتخصيص الرعاية الصحية وتقديم علاجات دقيقة ومبنية على الأدلة.',p:[['الطب الشخصي والجينومي','توظيف البيانات الجينومية والسريرية والسلوكية والبيئية في تخصيص علاجات الأمراض المزمنة والسرطانية والنادرة.'],['الجواز الجينومي الصحي','ملف جينومي شامل لكل مواطن مدمج مع السجل الصحي الإلكتروني لرعاية وقائية مدى الحياة.'],['الصحة التنبؤية للسكان','دمج البيانات الصحية والبيئية والسلوكية لتوليد رؤى تنبؤية حول اتجاهات الأمراض والأوبئة.'],['العلاجات الرقمية والذكية','التطبيقات العلاجية والواقع الافتراضي والأجهزة القابلة للارتداء لإدارة الأمراض المزمنة والصحة النفسية.']]},
+      {t:'التنافسية والشراكات الفاعلة',x:'نعمل على تعزيز مكانة الدولة كوجهة عالمية للسياحة العلاجية، والبحث الطبي المتقدم، والابتكار الصحي، وتوسيع الشراكات المحلية والدولية، لتحقيق التنافسية والاستدامة المالية.',p:[['مراكز التميز التخصصية','القلب، والأورام، وزراعة الأعضاء، والجراحة الروبوتية، والصحة النفسية، وعلاج الحروق، والطب الجينومي.'],['الاعتمادات الدولية المتخصصة','اعتمادات دولية متقدمة للمنشآت والبرامج لرفع الثقة والتنافسية.'],['الشراكات العالمية','شراكات مع المؤسسات العالمية الرائدة في الأبحاث والتدريب والعلاج والسياحة العلاجية.'],['نموذج الرعاية المبنية على القيمة','أفضل النتائج الصحية مقارنة بالتكلفة المنفقة لتعزيز الجودة ورضا المرضى والكفاءة.'],['السياحة العلاجية','حزم خدمات متكاملة واستهداف أسواق جديدة وتعزيز التسويق العالمي.']]},
+      {t:'كوادر صحية محترفة ومستدامة',x:'نؤمن بأن كوادرنا الصحية هي أغلى ثرواتنا، ونعمل على استقطاب أفضل المواهب العالمية، وتأهيل كوادرنا الحالية في مهارات المستقبل، وتمكين القيادات الشابة، وخلق بيئة عمل جاذبة ومستدامة.',p:[['استقطاب المواهب العالمية','برامج استقطاب في الذكاء الاصطناعي والأمن السيبراني والطب الجينومي واستشراف المستقبل والبحوث الطبية.'],['تأهيل الكوادر الحالية','تدريب مكثف في التقنيات الناشئة بالشراكة مع مبادرة "جاهز" والجامعات.'],['تمكين القيادات الشابة المتخصصة','مهام قيادية للكفاءات الشابة مع خطط تعاقب وظيفي واضحة.'],['المراكز التعليمية والبحثية المعتمدة','تأهيل منشآت المؤسسة لتصبح مراكز تعليمية وبحثية معتمدة بالشراكة مع الجامعات.'],['بيئة عمل جاذبة وصحية','برامج الصحة النفسية والجسدية للموظفين وثقافة الابتكار والتميز.']]}
+    ]
+  },
+  mx:{h:'سجل الإشارات المستقبلية', p:'كل إشارة أو اتجاه في السجل مرتبط بأحد المحاور الخمسة لتطلعات 2041 — وهي الإشارات نفسها المواءمة مع مشاريع الدورتين في صفحة المشاريع. اضغط على أي صف لعرض البطاقة الكاملة ومؤشرات المتابعة والمصادر.',
+    all:'الكل', cols:['العنصر','الإشارة الاستشرافية','التوضيح','المحور'], types:{trend:'اتجاه',signal:'إشارة'}, hz:['قريب 2027–2029','متوسط 2030–2035','بعيد 2036–2041'],
+    noteP:'مشروع في الدورة 2027-2029 (الترقيم بترتيب القائمة المعتمدة)',
+    dr:['نوع العنصر','الأفق الزمني','المحور المرتبط','التوضيح','المسار','الإشارة','مشاريع الدورة 2027-2029','الأولوية المرتبطة في تطلعات 2041','محور 2041','انتقل إلى المحور','الإشارات المبكرة','لماذا يهم المؤسسة','مؤشرات المتابعة'],
+    refsH:'المصادر (دراسات وتقارير)'
+  },
+  prj:{h:'مشاريع الدورتين الاستراتيجيتين والمواءمة', p:'مشاريع الدورات الاستراتيجية والمشاريع التحولية، كل مشروع مواءم مع الإشارات والاتجاهات في سجل الإشارات المستقبلية ومع أحد محاور تطلعات 2041. اضغط على أي مشروع أو إشارة لعرض بطاقتها.',
+    h1:'مشاريع الدورة 2027-2029 ومواءمتها', h2:'مشاريع الدورة 2023-2026 ومواءمتها', h3:'المشاريع التحولية ومواءمتها',
+    lbl:{cyc:'الدورة',sig:'الإشارات والتوجهات المرتبطة',none:'مرتبط بالمحور مباشرة',prev:'امتداد لمشاريع 2023-2026',next:'يستمر في 2027-2029 عبر',ops:'استمر ضمن التشغيل والتحسين المستمر',axis:'المحور',proj:'مشروع',cyc1:'دورة 2023-2026',cyc2:'دورة 2027-2029'}},
+  band:{h:'نحن الإمارات 2031: من رؤية الدولة إلى رعاية الإنسان', p:'تطلعات المؤسسة 2041 خطوة على طريق "نحن الإمارات 2031" ومئوية الإمارات 2071. تعرّف على الرؤية الوطنية ومحاورها الأربعة من مصدرها.', b1:'زيارة موقع نحن الإمارات 2031', b2:'العودة إلى الرادار'}
+},
+en:{
+  dir:'ltr',
+  org:'Emirates Health Services', dept:'Strategy & Future Department',
+  nav:{home:'Radar',drv:'Drivers & Scenarios',asp:'Aspirations 2041',mx:'Signals register',prj:'Projects'},
+  cta2031:'We the UAE 2031', link2031:'https://wetheuae.ae/en',
+  ctaSI:'Strategic Intelligence Platform', ctaSIshort:'Strategic Intelligence', linkSI:'https://intelligence.wetheuae.ae/home',
+  prev:'Previous page', next:'Next page',
+  hero:{
+    eyebrow:'Future Readiness System — Future Signals Register',
+    h1:'Health Future Radar 2041',
+    lead:'We track emerging signals and trends in the health sector, turn them into future scenarios, and translate them into EHS aspirations for 2041 and executable projects in the 2027–2029 strategic cycle.',
+    b1:'Explore the drivers & scenarios', b2:'We the UAE 2031',
+    hint:'Click any signal on the radar to trace its path to the aspirations and project',
+    legend:['Trend (TRD)','Signal (SIG)'],
+    rings:['2027–2029','2030–2035','2036–2041'],
+    sectors:['Healthy society','Smart system','Precision care','Competitiveness','Workforce']
+  },
+  drv:{h:'Future-shaping drivers & scenarios', p:'Six macro (PESTEL) drivers positioned by degree of impact and uncertainty; from the intersection of the two highest-impact, highest-uncertainty drivers — Technology and the Economy — four future scenarios for the health sector are built.',
+    mh:'Profiling the future-shaping drivers',
+    ax:{y:'Degree of impact',x:'Degree of uncertainty',lv:['High','Medium','Low']},
+    hot:'Highest impact and uncertainty: Technology and the Economy', lbl:{imp:'Degree of impact',unc:'Degree of uncertainty',sig:'Linked signals & trends'},
+    src:'Source: UAE Government Annual Meetings 2019 — Future Trends in Society 2031'},
+  scn:{h:'Future scenarios: Technology \u00d7 Economy', p:'Four scenarios built on the intersection of technological advancement and economic prosperity. Pick a quadrant to read its positive and negative implications across the four dimensions.',
+    ax:{x:'Technology',y:'Economy',lo:'Low',hi:'High'}, dim:'Dimension', pos:'Positive implications', neg:'Negative implications', hot:'The high\u2013high intersection scenario (high economy \u00d7 high technology)',
+    dims:['Physical health','Mental health','Immunity, infection & epidemics','Service-delivery platforms & practices']},
+  asp:{h:'EHS Aspirations & Directions 2041', p:'We start from the conviction that human health is the foundation of national prosperity, and that future readiness is not an option but an imperative.',
+    statement:'EHS aspires to build an advanced Emirati healthcare model — rooted in the home and the community, powered by artificial intelligence and genomics — that places prevention and quality of life at the heart of every health decision, while ensuring integrated and continuous care.',
+    focusH:'Focus areas', axesH:'The five key axes',
+    focus:[['house','Alternative healthcare','Care at home or in the community through telemedicine, wearables and smart home care.'],['finger','The digital health twin','An integrated digital health profile for every individual that predicts disease and personalises recommendations.'],['dna','Comprehensive precision medicine','Treatments built on each individual\'s genetic, environmental and behavioural profile.'],['shield','A resilient health system','Proactive capabilities to confront pandemics, climate change and crises.'],['activity','Integrated and continuous care','Comprehensive care across every stage of life, linking preventive, therapeutic and supportive services.']],
+    axW:'Axis', axN:['1','2','3','4','5'],
+    axes:[
+      {t:'A healthy and thriving society',x:'We believe the health of the community is the foundation of the nation\'s prosperity. We will promote healthy lifestyles, disease prevention, early detection and mental health support to ensure a long and active life for members of our community.',p:[['Integrated public health and preventive programmes','National programmes for early detection of chronic diseases, cancer and mental health conditions; healthy lifestyles, immunisation and surveillance.'],['Strengthening primary care services and access','Developing primary care centres and expanding their scope as the main gateway to preventive and therapeutic services.'],['A community mental health system','Expanding mental health services in primary care, developing digital solutions and reducing stigma.'],['One Health','Integrating human and environmental health to address zoonotic diseases, antimicrobial resistance and climate change.']]},
+      {t:'A smart health system',x:'We embrace comprehensive digital transformation and harness AI, digital twins and big data to enhance efficiency, diagnostic accuracy and patient experience, and to achieve health integration at the national level.',p:[['National digital integration','Full integration with the unified national health data platform "Riayati", ensuring data quality and integrity.'],['AI in health services','Generative, predictive and diagnostic AI in clinical decision support, automated documentation and early detection.'],['A seamless patient experience','Personalised, proactive and integrated services across all channels.'],['Remote healthcare','Telemedicine, remote pharmaceutical consultations, medication delivery and smart home care.'],['Health cybersecurity','Protecting sensitive health data, ensuring continuity and complying with standards.']]},
+      {t:'Personalised and precision healthcare',x:'We believe every individual is unique in their health needs. We harness genomic sciences, big data and AI to personalise healthcare and deliver precise, evidence-based treatments.',p:[['Personalised and genomic medicine','Genomic, clinical, behavioural and environmental data to personalise treatment for chronic, cancer and rare diseases.'],['The genomic health passport','A comprehensive genomic profile for every citizen, integrated with the electronic health record, for lifelong preventive care.'],['Predictive population health','Integrating health, environmental and behavioural data to generate predictive insights into disease and epidemic trends.'],['Digital and smart therapeutics','Therapeutic applications, virtual reality and wearables for chronic disease and mental health management.']]},
+      {t:'Competitiveness and effective partnerships',x:'We work to strengthen the UAE\'s position as a global destination for medical tourism, advanced medical research and health innovation, and to expand local and international partnerships for competitiveness and financial sustainability.',p:[['Specialised centres of excellence','Cardiology, oncology, organ transplantation, robotic surgery, mental health, burns and genomic medicine.'],['Specialised international accreditations','Advanced international accreditations for facilities and programmes to raise confidence and competitiveness.'],['Global partnerships','Partnerships with leading global institutions in research, training, treatment and medical tourism.'],['The value-based care model','Best health outcomes relative to cost, enhancing quality, patient satisfaction and efficiency.'],['Medical tourism','Integrated service packages, new markets and global marketing.']]},
+      {t:'A professional and sustainable health workforce',x:'We believe our health workforce is our most valuable asset. We attract the best global talent, upskill our workforce in the skills of the future, empower young leaders and create an attractive, sustainable work environment.',p:[['Attracting global talent','Talent programmes in AI, cybersecurity, genomic medicine, foresight and medical research.'],['Upskilling the current workforce','Intensive training in emerging technologies with the "Jahiz" initiative and universities.'],['Empowering specialised young leaders','Leadership roles for young talent with clear succession plans.'],['Accredited academic and research centres','Qualifying EHS facilities as accredited academic and research centres in partnership with universities.'],['An attractive and healthy work environment','Staff mental and physical health programmes and a culture of innovation and excellence.']]}
+    ]
+  },
+  mx:{h:'Future Signals Register', p:'Every signal or trend in the register is linked to one of the five axes of the 2041 aspirations, then to a project in the 2027–2029 strategic cycle or to the priority it serves. Click a row for the full path and watch metrics.',
+    all:'All', cols:['Item','Foresight signal','Description','Axis'], types:{trend:'Trend',signal:'Signal'}, hz:['Near 2027–2029','Mid 2030–2035','Far 2036–2041'],
+    noteP:'Project in the 2027–2029 cycle (numbered by the approved list order)',
+    dr:['Item type','Time horizon','Linked axis','Description','Path','Signal','2027–2029 cycle projects','Linked 2041 priority','2041 axis','Go to axis','Early signals','Why it matters to EHS','Watch metrics'],
+    refsH:'Sources (studies & reports)'
+  },
+  prj:{h:'Projects of the two strategic cycles and their alignment', p:'Strategic-cycle projects and transformational projects, each aligned with the signals and trends of the Future Signals Register and with one of the 2041 axes. Click any project or signal for its card.',
+    h1:'2027–2029 projects and their alignment', h2:'2023–2026 projects and their alignment', h3:'Transformational projects and their alignment',
+    lbl:{cyc:'Cycle',sig:'Linked signals & trends',none:'Linked directly to the axis',prev:'Continues 2023–2026 projects',next:'Continues in 2027–2029 through',ops:'Continued within operations and continuous improvement',axis:'Axis',proj:'Project',cyc1:'2023–2026 cycle',cyc2:'2027–2029 cycle'}},
+  band:{h:'We the UAE 2031: from the nation\'s vision to human-centred care', p:'EHS aspirations 2041 are a step on the road to "We the UAE 2031" and UAE Centennial 2071. Explore the national vision and its four pillars at the source.', b1:'Visit the We the UAE 2031 website', b2:'Back to the radar'}
+}
+};
+
+/* =========================================================
+   STATE · ROUTER · RENDER
+   ========================================================= */
+const PAGES = ['home','drv','asp','mx','prj'];
+let L = localStorage.getItem('ehs-lang') || 'ar';
+let state = {axis:0, filter:0, drv:0, qs:3, open:new Set([0]), tiers:new Set([2])};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+const t = () => T[L];
+const route = () => { const h=location.hash.replace('#/','').replace('#',''); return PAGES.includes(h)?h:'home'; };
+const sig = id => SIGNALS.find(x=>x.id===id);
+
+function render(){
+  const c = t(), pg = route();
+  document.documentElement.lang = L; document.documentElement.dir = c.dir;
+  document.documentElement.style.setProperty('--dirEnd', c.dir==='rtl'?'left':'right');
+  document.title = (pg==='home'?c.hero.h1:c[pg].h) + ' — ' + c.org;
+  $('#nav').innerHTML = `<div class="wrap">
+    <a class="brand" href="#/home" aria-label="${esc(c.org)}">${LOGO}</a>
+    <div class="tabs-nav" id="links">${PAGES.map(id=>`<a href="#/${id}" class="${pg===id?'on':''}">${esc(c.nav[id])}</a>`).join('')}</div>
+    <div class="tools">
+      <button class="burger" id="burger" aria-label="menu">${ICONS.menu}</button>
+      <div class="lang" role="group"><button class="${L==='ar'?'on':''}" data-lang="ar">عربي</button><button class="${L==='en'?'on':''}" data-lang="en">EN</button></div>
+      <a class="btn p" href="${c.link2031}" target="_blank" rel="noopener">${esc(c.cta2031)}${ICONS.ext}</a>
+      <a class="btn o si" href="${c.linkSI}" target="_blank" rel="noopener">${esc(c.ctaSIshort)}${ICONS.ext}</a>
+    </div>
+  </div>`;
+  const body = {home,drv:driversPage,asp:aspirations,mx:register,prj:projectsPage}[pg](c);
+  $('#app').innerHTML = (pg==='home'?'':pagehead(c,pg)) + body + pager(c,pg);
+  $('#tail').innerHTML = band(c);
+  bind();
+}
+function pagehead(c,pg){ const s=c[pg]; return `<div class="pagehead"><div class="wrap"><div><div class="k">${esc(c.hero.eyebrow)}</div><h1>${esc(s.h)}</h1></div><p>${esc(s.p)}</p></div></div>`; }
+function pager(c,pg){ const i=PAGES.indexOf(pg); const prev=PAGES[i-1], next=PAGES[i+1];
+  const lbl = id => id==='home'?c.hero.h1:c[id].h;
+  return `<div class="wrap"><div class="pager">${prev?`<a href="#/${prev}"><small>${esc(c.prev)}</small><b>${esc(lbl(prev))}</b></a>`:''}${next?`<a class="next" href="#/${next}"><small>${esc(c.next)}</small><b>${esc(lbl(next))}</b></a>`:''}</div></div>`; }
+
+/* ---------- home: hero + radar ---------- */
+function polar(deg, r){ const a=(deg-90)*Math.PI/180; return [300+r*Math.cos(a), 300+r*Math.sin(a)]; }
+function radar(c){
+  const R=[92,172,252], n=5;
+  let s = `<svg class="radar" viewBox="0 0 600 600" role="img" aria-label="radar">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="50%"><stop offset="0" stop-color="#78AC89" stop-opacity=".22"/><stop offset="1" stop-color="#78AC89" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sw" gradientUnits="userSpaceOnUse" x1="300" y1="300" x2="300" y2="40"><stop offset="0" stop-color="#78AC89" stop-opacity="0"/><stop offset="1" stop-color="#78AC89" stop-opacity=".55"/></linearGradient>
+    <clipPath id="cp"><circle cx="300" cy="300" r="252"/></clipPath>
+  </defs>
+  <circle cx="300" cy="300" r="252" fill="url(#rg)"/>`;
+  for(let i=0;i<n;i++){
+    const a0=i*72, a1=(i+1)*72; const [x0,y0]=polar(a0,252),[x1,y1]=polar(a1,252);
+    s+=`<path d="M300 300 L${x0} ${y0} A252 252 0 0 1 ${x1} ${y1} Z" fill="${AXCOL[i]}" fill-opacity=".045"/>`;
+    s+=`<line x1="300" y1="300" x2="${x0}" y2="${y0}" stroke="rgba(183,220,196,.28)" stroke-width="1"/>`;
+    const m=a0+36, flip=(m>95&&m<265);
+    const [ax0,ay0]=polar(flip?m+34:m-34, flip?286:272), [ax1,ay1]=polar(flip?m-34:m+34, flip?286:272);
+    s+=`<path id="secarc${i}" d="M ${ax0.toFixed(1)} ${ay0.toFixed(1)} A ${flip?286:272} ${flip?286:272} 0 0 ${flip?0:1} ${ax1.toFixed(1)} ${ay1.toFixed(1)}" fill="none"/>`;
+    s+=`<text class="seclbl"><textPath href="#secarc${i}" startOffset="50%" text-anchor="middle">${esc(c.hero.sectors[i])}</textPath></text>`;
+  }
+  R.forEach((r,i)=>{ s+=`<circle cx="300" cy="300" r="${r}" fill="none" stroke="rgba(183,220,196,${.55-i*.12})" stroke-width="${i===2?1.4:1}" ${i<2?'stroke-dasharray="3 5"':''}/>`; });
+  R.forEach((r,i)=>{ const y=300-r; s+=`<g class="ringtag"><rect x="264" y="${y-9}" width="72" height="18" rx="9"/><text x="300" y="${y+4}" text-anchor="middle" style="direction:ltr;unicode-bidi:isolate">${c.hero.rings[i]}</text></g>`; });
+  s+=`<circle cx="300" cy="300" r="4" fill="#B7DCC4"/>`;
+  const [sx,sy]=polar(0,252), [ex,ey]=polar(40,252);
+  s+=`<g class="sweep" clip-path="url(#cp)"><path d="M300 300 L${sx} ${sy} A252 252 0 0 1 ${ex} ${ey} Z" fill="url(#sw)" opacity=".9" transform="rotate(-40 300 300)"/><line x1="300" y1="300" x2="300" y2="48" stroke="#B7DCC4" stroke-width="1.5"/></g>`;
+  // blips: angle spread within the sector, radius by horizon (with small per-item offset to avoid overlap)
+  const byAxis={}; SIGNALS.forEach(g=>{(byAxis[g.axis]=byAxis[g.axis]||[]).push(g)});
+  const RAD=[74,140,216];
+  SIGNALS.forEach(g=>{
+    const grp=byAxis[g.axis], k=grp.indexOf(g), step=Math.min(16, 64/Math.max(1,grp.length-1));
+    const ang=(g.axis-1)*72+36+(k-(grp.length-1)/2)*step;
+    const rad=RAD[g.horizon-1]+((k%3)-1)*18;
+    const [x,y]=polar(ang,rad); const col=g.type==='trend'?'#B7DCC4':g.type==='live'?LIVE_COL:'#F2C57C';
+    s+=`<g class="blip" data-id="${g.id}" tabindex="0" role="button" aria-label="${esc(g[L].name)}">
+      <circle class="halo" cx="${x}" cy="${y}" r="6" fill="${col}" style="animation-delay:${(ang/360*8).toFixed(2)}s"/>
+      <circle class="core" cx="${x}" cy="${y}" r="5.5" fill="${col}" stroke="#0F1E2E" stroke-width="2"/>
+      <text class="lbl" x="${x}" y="${y-13}" text-anchor="middle">${g.id}</text>
+    </g>`;
+  });
+  return s+`</svg>`;
+}
+function home(c){ const h=c.hero; return `<header class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow"><i></i>${esc(h.eyebrow)}</div>
+    <h1>${esc(h.h1)}</h1>
+    <p class="lead">${esc(h.lead)}</p>
+    <div class="acts"><a class="btn p" href="#/drv">${esc(h.b1)}</a><a class="btn o" href="${c.link2031}" target="_blank" rel="noopener">${esc(h.b2)}${ICONS.ext}</a><a class="btn o" href="${c.linkSI}" target="_blank" rel="noopener">${esc(c.ctaSI)}${ICONS.ext}</a></div>
+  </div>
+  <div>
+    <div class="radarbox">${radar(c)}</div>
+    <div class="legend"><span><em style="color:#B7DCC4">${ICONS.trend}</em>${esc(h.legend[0])}</span><span><em style="color:#F2C57C">${ICONS.activity}</em>${esc(h.legend[1])}</span>${LIVE_INFO.n?`<span><em style="color:${LIVE_COL}">${ICONS.activity}</em>${esc(L==='ar'?'إشارة حيّة':'Live signal')}</span>`:''}</div>
+    <p class="hint">${esc(h.hint)}</p>${liveNote()}
+  </div>
+</div></header>`; }
+
+/* ---------- drivers matrix ---------- */
+function lvOf(v){ return v<33.3?0:v<66.6?1:2; }
+function drvPanel(c){ const d=c.drv, g=DRIVERS[state.drv];
+  return `<div class="fade"><div class="dph"><span class="ich ${g.hot?'gold':''}">${ICONS[g.ic]}</span><div><div class="k">${esc(d.lbl.imp)}: ${esc(d.ax.lv[lvOf(g.y)])} · ${esc(d.lbl.unc)}: ${esc(d.ax.lv[lvOf(g.x)])}</div>
+  <h3>${esc(g[L].name)}</h3></div></div><p class="story">${esc(g[L].desc)}</p></div>`; }
+function driversPage(c){ const d=c.drv;
+  return `<section class="dark"><div class="wrap">
+  <div class="scen">
+    <div>
+      <div class="pmx">
+        <div class="ylab"><b>${esc(d.ax.y)}</b></div>
+        <div class="yticks">${d.ax.lv.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+        <div class="plot">
+          <i class="gl v" style="inset-inline-start:33.33%"></i><i class="gl v" style="inset-inline-start:66.66%"></i>
+          <i class="gl h" style="top:33.33%"></i><i class="gl h" style="top:66.66%"></i>
+          ${DRIVERS.map((g,i)=>`<button class="dstar ${g.hot?'hot':''} ${state.drv===i?'on':''}" style="inset-inline-end:${g.x}%;top:${g.y}%" data-drv="${i}"><b>${esc(g[L].name)}</b><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></button>`).join('')}
+        </div>
+        <div class="xticks">${[d.ax.lv[2],d.ax.lv[1],d.ax.lv[0]].map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+        <div class="xlab"><b>${esc(d.ax.x)}</b></div>
+        <div class="mleg"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>${esc(d.hot)}</div>
+      </div>
+      <p class="msrc">${esc(d.src)}</p>
+    </div>
+    <div class="spanel" id="dpanel" style="min-height:380px">${drvPanel(c)}</div>
+  </div>
+</div></section>
+<section class="dark" style="padding-top:0"><div class="wrap">
+  <h2 class="sub">${esc(c.scn.h)}</h2>
+  <p style="color:rgba(255,255,255,.72);max-width:70ch;line-height:1.8;margin-bottom:36px">${esc(c.scn.p)}</p>
+  <div class="qmx">
+    <div class="axline y"><i></i><span class="hi">${esc(c.scn.ax.hi)}</span><b>${esc(c.scn.ax.y)}</b><span class="lo">${esc(c.scn.ax.lo)}</span></div>
+    <div class="quad">${[1,3,0,2].map(i=>{const it=SCEN[i]; return `<button class="q ${it.hot?'hotq':''} ${state.qs===i?'on':''}" data-qs="${i}"><span class="ich sm ${it.hot?'gold':''}">${ICONS[it.ic]}</span><h3>${esc(it[L].name)}</h3></button>`}).join('')}</div>
+    <div></div>
+    <div class="axline x"><i></i><span class="lo">${esc(c.scn.ax.lo)}</span><b>${esc(c.scn.ax.x)}</b><span class="hi">${esc(c.scn.ax.hi)}</span></div>
+  </div>
+  <div class="mleg" style="margin-top:6px"><i class="hotdot"></i>${esc(c.scn.hot)}</div>
+  <div id="qtable">${qTable(c)}</div>
+</div></section>`; }
+function qTable(c){ const it=SCEN[state.qs];
+  return `<div class="qtbl fade">
+  <div class="qhd"><div>${esc(c.scn.dim)}</div><div>${esc(c.scn.pos)}</div><div>${esc(c.scn.neg)}</div></div>
+  ${it.d.map((dm,i)=>`<div class="qrow"><div class="qdim"><span class="dimi">${ICONS[DIMICON[i]]}</span>${esc(c.scn.dims[i])}</div>
+    <div class="qc"><ul>${dm[L].p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="qc">${dm[L].n.length?`<ul class="neg">${dm[L].n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<span class="qnone">\u2014</span>`}</div>
+  </div>`).join('')}</div>`; }
+
+/* ---------- aspirations ---------- */
+function axisPanel(c){ const a=c.asp, ax=a.axes[state.axis]; return `<div class="axis fade"><div><div style="font-size:13px;color:var(--green-d);font-weight:600;margin-bottom:10px">${esc(a.axW)} ${esc(a.axN[state.axis])}</div><div class="dph light"><span class="ich" style="color:${AXCOL[state.axis]};background:${AXCOL[state.axis]}22">${ICONS[AXICON[state.axis]]}</span><h3>${esc(ax.t)}</h3></div><p class="txt">${esc(ax.x)}</p></div>
+  <div class="pri">${ax.p.map(([h,p],i)=>`<div><b>${i+1}</b><span><h4>${esc(h)}</h4><p>${esc(p)}</p></span></div>`).join('')}</div></div>`; }
+function aspirations(c){ const a=c.asp; return `<section><div class="wrap">
+  <div class="statement"><p>${esc(a.statement)}</p><div class="wm">2041</div></div>
+  <h2 class="sub">${esc(a.focusH)}</h2>
+  <div class="focus">${a.focus.map(([ic,h,p])=>`<div class="fc"><div class="ic">${ICONS[ic]}</div><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`).join('')}</div>
+</div></section><section class="alt" id="axes"><div class="wrap">
+  <h2 class="sub">${esc(a.axesH)}</h2>
+  <div class="tabs" id="tabs">${a.axes.map((x,i)=>`<button class="${state.axis===i?'on':''}" data-axis="${i}"><span class="n">${ICONS[AXICON[i]]}</span>${esc(x.t)}</button>`).join('')}</div>
+  <div id="axpanel">${axisPanel(c)}</div>
+</div></section>`; }
+
+/* ---------- register ---------- */
+function register(c){ const m=c.mx, a=c.asp;
+  const rows=SIGNALS.filter(g=>!state.filter||g.axis===state.filter);
+  return `<section><div class="wrap">
+  <div class="filters"><button class="${state.filter===0?'on':''}" data-f="0">${esc(m.all)}</button>${a.axes.map((x,i)=>`<button class="${state.filter===i+1?'on':''}" data-f="${i+1}"><span class="axi" style="color:${state.filter===i+1?'#fff':AXCOL[i]}">${ICONS[AXICON[i]]}</span>${esc(x.t)}</button>`).join('')}</div>
+  <div class="tbl"><div class="hd">${m.cols.map(x=>`<div>${esc(x)}</div>`).join('')}</div>
+  ${rows.map(g=>`<button class="row" data-open="${g.id}"><div class="id">${g.id}<small>${g.type==='trend'?ICONS.trend:ICONS.activity}${esc(typeLbl(m,g))}</small></div><div class="sg"><b class="pname">${esc(g[L].name)}</b>${g.isNew?`<span class="newtag">${esc(L==='ar'?'جديد':'New')}</span>`:''}</div><div class="ds">${esc(g[L].desc)}</div><div class="ax">${axCell(g.axis-1, a.axes[g.axis-1].t)}</div></button>`).join('')}
+  </div>
+</div></section>`; }
+
+/* ---------- projects ---------- */
+function projectsPage(c){ const pl=c.prj.lbl, a=c.asp;
+  const chips = sigs => sigs.length?sigs.map(g=>`<button class="schip" data-open="${g.id}"><span class="ti">${g.type==='trend'?ICONS.trend:ICONS.activity}</span><b>${g.id}</b>${esc(g[L].name)}</button>`).join(''):`<span class="pline dim">${esc(pl.none)}</span>`;
+  const rows=Object.entries(PROJECTS).filter(([pid,pr])=>!state.filter||pr.axis===state.filter);
+  const grows=Object.entries(GPROJECTS).filter(([gid,gp])=>!state.filter||gp.axis===state.filter);
+  const trows=Object.entries(TPROJECTS).filter(([tid,tp])=>!state.filter||tp.axis===state.filter);
+  const hd = `<div class="hd pgrid">${[pl.proj,'',pl.sig,pl.axis].map(x=>`<div>${esc(x)}</div>`).join('')}</div>`;
+  return `<section><div class="wrap">
+  <div class="filters"><button class="${state.filter===0?'on':''}" data-f="0">${esc(c.mx.all)}</button>${a.axes.map((x,i)=>`<button class="${state.filter===i+1?'on':''}" data-f="${i+1}"><span class="axi" style="color:${state.filter===i+1?'#fff':AXCOL[i]}">${ICONS[AXICON[i]]}</span>${esc(x.t)}</button>`).join('')}</div>
+  <h2 class="sub">${esc(c.prj.h1)}</h2>
+  <div class="tbl">${hd}
+  ${rows.map(([pid,pr])=>{const sigs=SIGNALS.filter(g=>g.proj.includes(pid));
+    return `<div class="row pgrid" role="button" tabindex="0" data-prj="${pid}"><div class="id">${pid}</div><div class="sg"><b class="pname">${esc(pr[L])}</b></div><div class="pj">${chips(sigs)}</div><div class="ax">${axCell(pr.axis-1, a.axes[pr.axis-1].t)}</div></div>`}).join('')}
+  </div>
+  <h2 class="sub" style="margin-top:64px">${esc(c.prj.h3)}</h2>
+  <div class="tbl"><div class="hd pgrid">${[pl.proj,'',pl.sig,pl.axis].map(x=>`<div>${esc(x)}</div>`).join('')}</div>
+  ${trows.map(([tid,tp])=>{const sigs=tp.sigs.map(sig).filter(Boolean);
+    return `<div class="row pgrid gr"><div class="id">${tid}<small class="cyc">${tp.cy}</small></div><div class="sg"><b class="pname">${esc(tp[L])}</b></div><div class="pj">${chips(sigs)}</div><div class="ax">${axCell(tp.axis-1, a.axes[tp.axis-1].t)}</div></div>`}).join('')}
+  </div>
+  <h2 class="sub" style="margin-top:64px">${esc(c.prj.h2)}</h2>
+  <div class="tbl">${hd}
+  ${grows.map(([gid,gp])=>{const sigs=gp.sigs.map(sig).filter(Boolean);
+    return `<div class="row pgrid gr"><div class="id">${gid}</div><div class="sg"><b class="pname">${esc(gp[L])}</b></div><div class="pj">${chips(sigs)}</div><div class="ax">${axCell(gp.axis-1, a.axes[gp.axis-1].t)}</div></div>`}).join('')}
+  </div>
+</div></section>`; }
+
+function band(c){ const b=c.band; return `<div class="band"><div class="wrap"><div><h2>${esc(b.h)}</h2><p>${esc(b.p)}</p></div>
+  <div class="acts"><a class="btn p" href="${c.link2031}" target="_blank" rel="noopener">${esc(b.b1)}${ICONS.ext}</a><a class="btn o" href="${c.linkSI}" target="_blank" rel="noopener">${esc(c.ctaSI)}${ICONS.ext}</a><a class="btn o" href="#/home">${esc(b.b2)}</a></div></div></div>`; }
+
+/* ---------- drawer ---------- */
+function openDrawer(id){ const g=sig(id); if(!g) return; const c=t(), m=c.mx, ax=c.asp.axes[g.axis-1], d=g[L];
+  const tlinked = Object.entries(TPROJECTS).filter(([tid,tp])=>tp.sigs.includes(g.id));
+  const mid = (g.type==='live') ? '' : `<div class="pj"><b>${esc(m.dr[6])}</b><span class="pjlist">${g.proj.map(cd=>`<button data-prj="${cd}"><b>${cd}</b>${esc(PROJECTS[cd][L])}</button>`).join('')}</span></div>`
+    + (tlinked.length?`<div class="pj"><b>${esc(c.prj.h3)}</b><span class="pjlist gp">${tlinked.map(([tid,tp])=>`<span><b>${tid}</b>${esc(tp[L])}</span>`).join('')}</span></div>`:'') + (d.link?`<div class="pr"><b>${esc(m.dr[7])}</b>${esc(d.link)}</div>`:'');
+  const extra = d.ind ? `<div><h4>${esc(m.dr[10])}</h4><p>${esc(d.ind)}</p></div><div><h4>${esc(m.dr[11])}</h4><p>${esc(d.why)}</p></div><div><h4>${esc(m.dr[12])}</h4><div class="metrics">${d.met.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div></div>` : '';
+  $('#drawer').innerHTML=`<div class="top"><button class="close" id="dclose" aria-label="close">${ICONS.x}</button>
+    <div class="idl"><span class="ti lg">${g.type==='trend'?ICONS.trend:ICONS.activity}</span><b>${g.id}</b>${esc(typeLbl(m,g))}</div><h3>${esc(d.name)}</h3>
+    <div class="meta"><div>${esc(m.dr[0])}<b>${esc(typeLbl(m,g))}</b></div><div>${esc(m.dr[1])}<b>${esc(m.hz[g.horizon-1])}</b></div></div></div>
+  <div class="bd">
+    <div><h4>${esc(m.dr[3])}</h4><p>${esc(d.desc)}</p></div>
+    <div><h4>${esc(m.dr[4])}</h4><div class="flow">
+      <div><b>${esc(m.dr[5])}</b>${esc(d.name)}</div>${mid}
+      <div><b>${esc(m.dr[8])}</b><span style="display:inline-flex;align-items:center;gap:8px"><span class="axi" style="color:${AXCOL[g.axis-1]}">${ICONS[AXICON[g.axis-1]]}</span>${esc(ax.t)}</span></div>
+    </div></div>
+    ${extra}
+    ${g.refs?`<div><h4>${esc(m.refsH)}</h4><div class="refs">${g.refs.map(r=>`<a href="${r.u}" target="_blank" rel="noopener">${ICONS.ext}<span>${esc(r.t)}</span></a>`).join('')}</div></div>`:''}
+    <a class="btn dark" href="#/asp" id="goaxis">${esc(m.dr[9])}</a>
+  </div>`;
+  $('#drawer').classList.add('on'); $('#backdrop').classList.add('on'); $('#drawer').setAttribute('aria-hidden','false');
+  document.querySelectorAll('.blip').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+  $('#dclose').onclick=closeDrawer;
+  $('#goaxis').onclick=()=>{state.axis=g.axis-1; closeDrawer();};
+  bindOpen();
+}
+function openProj(pid){ const pr=PROJECTS[pid]; if(!pr) return; const c=t(), m=c.mx, pl=c.prj.lbl, ax=c.asp.axes[pr.axis-1];
+  const sigs=SIGNALS.filter(g=>g.proj.includes(pid));
+  $('#drawer').innerHTML=`<div class="top"><button class="close" id="dclose" aria-label="close">${ICONS.x}</button>
+    <div class="idl"><b>${pid}</b>${esc(pl.cyc2)}</div><h3>${esc(pr[L])}</h3>
+    <div class="meta"><div>${esc(pl.axis)}<b><span class="axi" style="color:${AXCOL[pr.axis-1]}">${ICONS[AXICON[pr.axis-1]]}</span>${esc(ax.t)}</b></div></div></div>
+  <div class="bd">
+    <div><h4>${esc(pl.sig)}</h4>${sigs.length?`<div class="pjlist">${sigs.map(g=>`<button data-open="${g.id}"><b>${g.id}</b>${esc(g[L].name)}</button>`).join('')}</div>`:`<p>${esc(pl.none)}</p>`}</div>
+    <a class="btn dark" href="#/asp" id="goaxis">${esc(m.dr[9])}</a>
+  </div>`;
+  $('#drawer').classList.add('on'); $('#backdrop').classList.add('on'); $('#drawer').setAttribute('aria-hidden','false');
+  $('#dclose').onclick=closeDrawer;
+  $('#goaxis').onclick=()=>{state.axis=pr.axis-1; closeDrawer();};
+  bindOpen();
+}
+function closeDrawer(){ $('#drawer').classList.remove('on'); $('#backdrop').classList.remove('on'); $('#drawer').setAttribute('aria-hidden','true'); document.querySelectorAll('.blip.on').forEach(b=>b.classList.remove('on')); }
+
+/* ---------- events ---------- */
+function bind(){
+  document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{L=b.dataset.lang; localStorage.setItem('ehs-lang',L); render();});
+  $('#burger').onclick=()=>$('#links').classList.toggle('open');
+  document.querySelectorAll('.blip').forEach(b=>{ b.onclick=()=>openDrawer(b.dataset.id); b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDrawer(b.dataset.id);}}; });
+  document.querySelectorAll('[data-tier]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tier; state.tiers.has(i)?state.tiers.delete(i):state.tiers.add(i); b.classList.toggle('open');});
+  document.querySelectorAll('[data-drv] button').forEach(b=>b.onclick=()=>{const d=b.parentElement,i=+d.dataset.drv; state.open.has(i)?state.open.delete(i):state.open.add(i); d.classList.toggle('open'); b.setAttribute('aria-expanded',d.classList.contains('open'));});
+  document.querySelectorAll('[data-drv]').forEach(b=>b.onclick=()=>{state.drv=+b.dataset.drv; document.querySelectorAll('[data-drv]').forEach(x=>x.classList.toggle('on',x===b)); $('#dpanel').innerHTML=drvPanel(t());});
+  document.querySelectorAll('[data-qs]').forEach(b=>b.onclick=()=>{state.qs=+b.dataset.qs; document.querySelectorAll('[data-qs]').forEach(x=>x.classList.toggle('on',x===b)); $('#qtable').innerHTML=qTable(t());});
+  document.querySelectorAll('[data-axis]').forEach(b=>b.onclick=()=>{state.axis=+b.dataset.axis; document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b)); $('#axpanel').innerHTML=axisPanel(t());});
+  document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{state.filter=+b.dataset.f; render();});
+  bindOpen();
+  $('#backdrop').onclick=closeDrawer;
+}
+function bindOpen(){ document.querySelectorAll('[data-open]').forEach(b=>b.onclick=e=>{e.stopPropagation();openDrawer(b.dataset.open)}); document.querySelectorAll('[data-prj]').forEach(b=>b.onclick=e=>{e.stopPropagation();openProj(b.dataset.prj)}); }
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+window.addEventListener('hashchange',()=>{ closeDrawer(); render(); window.scrollTo({top:0,behavior:'instant'}); });
+
+/* ---------- live signals: Google Sheet (approved tab, published as CSV) -> radar ---------- */
+/* الصق هنا رابط CSV المنشور من تبويب Approved. اتركه فارغاً لتعطيل الإشارات الحيّة. */
+const LIVE_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSI1zZZVSIH0k-IIF3bunTtnvS4gYKXcmstu6Ze8hgk-z8xli6rNpMBlwnGMziX1VbW7J8Z-ED8xeVR/pub?gid=1059386682&single=true&output=csv';
+const LIVE_MAX = 24;
+const LIVE_COL = '#8FB9D9';
+let LIVE_INFO = {n:0, updated:''};
+const typeLbl = (m,g) => m.types[g.type] || (L==='ar' ? 'إشارة حيّة' : 'Live signal');
+const liveNote = () => LIVE_INFO.n ? `<p class="hint">${esc(L==='ar' ? `${LIVE_INFO.n} إشارة حيّة معتمدة، آخر تحديث ${LIVE_INFO.updated}` : `${LIVE_INFO.n} approved live signals, last updated ${LIVE_INFO.updated}`)}</p>` : '';
+
+function parseCSV(txt){
+  txt = String(txt).replace(/^\uFEFF/,'');
+  const rows=[]; let row=[], cur='', q=false;
+  for(let i=0;i<txt.length;i++){
+    const ch=txt[i];
+    if(q){
+      if(ch==='"'){ if(txt[i+1]==='"'){cur+='"';i++;} else q=false; }
+      else cur+=ch;
+    } else if(ch==='"') q=true;
+    else if(ch===','){ row.push(cur); cur=''; }
+    else if(ch==='\n'||ch==='\r'){ if(ch==='\r'&&txt[i+1]==='\n') i++; row.push(cur); cur=''; if(row.some(x=>x!=='')) rows.push(row); row=[]; }
+    else cur+=ch;
+  }
+  row.push(cur); if(row.some(x=>x!=='')) rows.push(row);
+  return rows;
+}
+function liveAxis(theme){
+  const x=String(theme||'').toLowerCase();
+  const exact=[['healthy society','مجتمع صحي'],['smart system','منظومة ذكية'],['precision care','رعاية دقيقة'],['competitiveness','تنافسية'],['workforce','كوادر']];
+  for(let i=0;i<exact.length;i++) if(exact[i].some(k=>x.includes(k))) return i+1;
+  const kw=[
+    [3,/precision|genom|robot|imaging|diagnos|personali[sz]ed|surg|دقيق|جين|روبوت|تشخيص/],
+    [5,/workforce|talent|skill|jobs|training|education|كوادر|مهارات|وظائف|تدريب/],
+    [1,/public health|prevent|population|chronic|ageing|aging|mental|society|مجتمع|وقاية|مزمن/],
+    [4,/partner|polic|regulat|excellence|funding|invest|compet|شراكات|تنظيم|سياس|تميز|تمويل/],
+    [2,/\bai\b|artificial|digital|data|cyber|automation|telehealth|interoperab|ذكاء|رقمي|بيانات/]
+  ];
+  for(const [a,re] of kw) if(re.test(x)) return a;
+  return 2;
+}
+const liveHorizon = h => /near|قريب/i.test(h||'') ? 1 : /far|long|بعيد/i.test(h||'') ? 3 : 2;
+function safeUrl(u){ u=String(u||'').trim(); return /^https?:\/\/[^\s"'<>]+$/i.test(u) ? u : ''; }
+function isoDate(d){ d=String(d||'').trim(); if(/^\d{4}-\d{2}-\d{2}/.test(d)) return d.slice(0,10); const t=Date.parse(d); return isNaN(t)?'':new Date(t).toISOString().slice(0,10); }
+function liveParse(csv){
+  const rows=parseCSV(csv); if(rows.length<2) return [];
+  const head=rows[0].map(h=>h.trim()); const col=n=>head.indexOf(n);
+  const hasStatus=col('Status')>-1, seen=new Set(), out=[];
+  rows.slice(1).forEach((r,i)=>{
+    const g=n=>{ const k=col(n); return k>-1 ? String(r[k]||'').trim() : ''; };
+    if(hasStatus && !/^approved$/i.test(g('Status'))) return;
+    const title=g('Title').slice(0,200), desc=g('Summary').slice(0,700);
+    if(!title) return;
+    const url=safeUrl(g('URL')), key=url||title; if(seen.has(key)) return; seen.add(key);
+    const date=isoDate(g('Date Found'));
+    const idc=g('ID').replace(/[^A-Za-z0-9_-]/g,'').replace(/^SIG-/,'');
+    const src=g('Source').slice(0,120);
+    out.push({ id:'L'+(idc||('x'+i)), type:'live', axis:liveAxis(g('Theme')), horizon:liveHorizon(g('Horizon')), proj:[], date,
+      isNew: !!date && (Date.now()-Date.parse(date))/864e5 <= 7,
+      refs: url ? [{t:(src||url)+(date?(' — '+date):''), u:url}] : undefined,
+      ar:{name:title,desc}, en:{name:title,desc} });
+  });
+  out.sort((a,b)=> (b.date||'').localeCompare(a.date||''));
+  return out.slice(0,LIVE_MAX);
+}
+async function loadLive(){
+  if(!LIVE_CSV_URL) return;
+  try{
+    const ctl=new AbortController(), to=setTimeout(()=>ctl.abort(),12000);
+    const res=await fetch(LIVE_CSV_URL,{cache:'no-store',signal:ctl.signal}); clearTimeout(to);
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const items=liveParse(await res.text());
+    if(!items.length) return;
+    for(let i=SIGNALS.length-1;i>=0;i--) if(SIGNALS[i].type==='live') SIGNALS.splice(i,1);
+    SIGNALS.push(...items);
+    LIVE_INFO={n:items.length, updated:items[0].date||''};
+    render();
+  }catch(e){ console.warn('Live radar feed unavailable; showing the base radar.', e); }
+}
+if(!location.hash) history.replaceState(null,'','#/home');
+render();
+loadLive();
+</script>
+</body>
+</html>
